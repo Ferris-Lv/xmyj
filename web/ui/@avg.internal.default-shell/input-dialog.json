@@ -1,0 +1,474 @@
+{
+  "version": 2,
+  "canvas": {
+    "width": 1920,
+    "height": 1080
+  },
+  "elements": [
+    {
+      "id": "input-dialog-mask",
+      "type": "rect",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "anchor": "c",
+      "selectorId": "vui-4e017d7aedc15081ba5029b32d5458e3",
+      "name": "遮罩",
+      "style": {
+        "fill": "rgba(3, 8, 13, 0.66)",
+        "radius": 0,
+        "backdropBlur": 16,
+        "opacity": 100,
+        "customCss": ""
+      },
+      "animation": {
+        "enter": {
+          "preset": "fade",
+          "durationMs": 300,
+          "delayMs": 0
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 220,
+          "delayMs": 60
+        }
+      }
+    },
+    {
+      "id": "input-dialog-standard",
+      "type": "input-dialog",
+      "rect": {
+        "x": 490,
+        "y": 300,
+        "w": 941,
+        "h": 480
+      },
+      "anchor": "c",
+      "selectorId": "vui-9da2bbcce56552a48d05b00f51d69f56",
+      "name": "输入对话框_玩家姓名",
+      "refId": "input-dialog",
+      "style": {
+        "fontSize": 24,
+        "color": "#f4f8f7",
+        "fill": "rgba(9, 18, 27, 0.96)",
+        "borderColor": "#7fd4c8",
+        "borderWidth": 1,
+        "radius": 18,
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "scale",
+          "durationMs": 380,
+          "delayMs": 70
+        },
+        "exit": {
+          "preset": "shrink",
+          "durationMs": 220,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "variable": "playerName",
+        "valueType": "string",
+        "title": "请告诉我你的名字",
+        "description": "这个名字会在接下来的故事中使用。",
+        "label": "玩家姓名",
+        "showLabel": true,
+        "placeholder": "输入名字",
+        "defaultValue": "",
+        "confirmText": "确认",
+        "requiredText": "请输入名字后再继续",
+        "required": true,
+        "minLength": 0,
+        "maxLength": 20,
+        "step": 1,
+        "dismissible": false
+      },
+      "children": [
+        {
+          "id": "group-mxly3ucm-4255",
+          "type": "group",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1424,
+            "h": 729
+          },
+          "anchor": "c",
+          "selectorId": "vui-51cc231f100646a09e0a82f9a00669dc",
+          "name": "输入框内容模板",
+          "style": {
+            "opacity": 100
+          },
+          "props": {
+            "__smartTemplateKind": "input-content",
+            "__smartTemplateAppearance": "dark",
+            "__smartTemplateSchema": 8
+          },
+          "events": {},
+          "children": [
+            {
+              "id": "image-mxly3ucm-4256",
+              "type": "image",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "w": 1424,
+                "h": 729
+              },
+              "anchor": "c",
+              "selectorId": "vui-3c6ef3ec67914e73a2104fc3c28fe620",
+              "name": "输入框背景",
+              "style": {
+                "radius": 0,
+                "opacity": 100
+              },
+              "props": {
+                "asset": "{{input.background}}",
+                "fit": "fill",
+                "__smartTemplateRole": "input-background"
+              },
+              "events": {}
+            },
+            {
+              "id": "text-mxly3ucm-4257",
+              "type": "text",
+              "rect": {
+                "x": 400,
+                "y": 49,
+                "w": 66,
+                "h": 48
+              },
+              "anchor": "c",
+              "selectorId": "vui-41af55a4e2114be4ab7fe15e6184a173",
+              "name": "标题图标",
+              "style": {
+                "fontSize": 38,
+                "color": "#7fd4c8",
+                "textAlign": "center",
+                "opacity": 100
+              },
+              "props": {
+                "text": "≋",
+                "__smartTemplateRole": "input-title-icon"
+              },
+              "events": {},
+              "hidden": true
+            },
+            {
+              "id": "text-mxly3ucm-4258",
+              "type": "text",
+              "rect": {
+                "x": 0,
+                "y": 49,
+                "w": 1424,
+                "h": 74
+              },
+              "anchor": "c",
+              "selectorId": "vui-a15d256246af458c97bb748c56dd8104",
+              "name": "标题",
+              "style": {
+                "fontSize": 60,
+                "fontWeight": 500,
+                "color": "#f4f8f7",
+                "letterSpacing": 7,
+                "textAlign": "center",
+                "opacity": 100
+              },
+              "props": {
+                "text": "{{input.title}}",
+                "__smartTemplateRole": "input-title"
+              },
+              "events": {}
+            },
+            {
+              "id": "button-mxly3ucm-4259",
+              "type": "button",
+              "rect": {
+                "x": 1331,
+                "y": 49,
+                "w": 62,
+                "h": 62
+              },
+              "anchor": "c",
+              "selectorId": "vui-314c1bc52fd34da7b1ecbf0966400412",
+              "name": "关闭按钮",
+              "style": {
+                "fill": "rgba(8,13,20,.72)",
+                "borderColor": "rgba(170,210,204,.22)",
+                "borderWidth": 1,
+                "radius": 12,
+                "fontSize": 48,
+                "fontWeight": 200,
+                "color": "#e8edf2",
+                "opacity": 100
+              },
+              "props": {
+                "text": "×",
+                "__smartTemplateRole": "input-close"
+              },
+              "events": {}
+            },
+            {
+              "id": "text-mxly3ucm-4260",
+              "type": "text",
+              "rect": {
+                "x": 2,
+                "y": 166,
+                "w": 1422,
+                "h": 60
+              },
+              "anchor": "c",
+              "selectorId": "vui-782b07725f1541d4a0ad2d602b978f11",
+              "name": "说明文字",
+              "style": {
+                "fontSize": 30,
+                "color": "#e8edf2",
+                "letterSpacing": 3,
+                "textAlign": "center",
+                "customCss": "line-height: 1.6;",
+                "opacity": 100
+              },
+              "props": {
+                "text": "{{input.description}}",
+                "__smartTemplateRole": "input-description"
+              },
+              "events": {}
+            },
+            {
+              "id": "rect-mxly3ucm-4261",
+              "type": "rect",
+              "rect": {
+                "x": 272,
+                "y": 244,
+                "w": 880,
+                "h": 1
+              },
+              "anchor": "c",
+              "selectorId": "vui-19cd085500d64b69bab16c4f6c8d36ad",
+              "name": "说明分隔线",
+              "style": {
+                "fill": "rgba(170,210,204,.36)",
+                "opacity": 100
+              },
+              "props": {
+                "__smartTemplateRole": "input-divider"
+              },
+              "events": {}
+            },
+            {
+              "id": "rect-mxly3ucm-4262",
+              "type": "rect",
+              "rect": {
+                "x": 150,
+                "y": 326,
+                "w": 1124,
+                "h": 92
+              },
+              "anchor": "c",
+              "selectorId": "vui-e423c886769b4b9ab77cc438dd853d5f",
+              "name": "输入区背景",
+              "style": {
+                "fill": "rgba(2,8,14,.55)",
+                "borderColor": "#7fd4c8",
+                "borderWidth": 2,
+                "radius": 12,
+                "customCss": "box-shadow: inset 0 1px 12px rgba(0,0,0,.2), 0 0 0 1px rgba(127,212,200,.08);",
+                "opacity": 100
+              },
+              "props": {
+                "__smartTemplateRole": "input-field-surface"
+              },
+              "events": {}
+            },
+            {
+              "id": "text-mxly3ucm-4263",
+              "type": "text",
+              "rect": {
+                "x": 170,
+                "y": 343,
+                "w": 230,
+                "h": 58
+              },
+              "anchor": "c",
+              "selectorId": "vui-f4cd53a28dd04cf4816ebc0b017faa4e",
+              "name": "输入标签",
+              "style": {
+                "fontSize": 28,
+                "color": "#f4f8f7",
+                "letterSpacing": 4,
+                "textAlign": "left",
+                "opacity": 100
+              },
+              "props": {
+                "text": "{{input.label}}",
+                "__smartTemplateRole": "input-label"
+              },
+              "events": {}
+            },
+            {
+              "id": "rect-mxly3ucm-4264",
+              "type": "rect",
+              "rect": {
+                "x": 400,
+                "y": 343,
+                "w": 1,
+                "h": 58
+              },
+              "anchor": "c",
+              "selectorId": "vui-96bb09c62f04430b992d22bf520e15a1",
+              "name": "标签分隔线",
+              "style": {
+                "fill": "rgba(170,210,204,.26)",
+                "opacity": 100
+              },
+              "props": {
+                "__smartTemplateRole": "input-label-divider"
+              },
+              "events": {}
+            },
+            {
+              "id": "rect-mxly3ucm-4265",
+              "type": "rect",
+              "rect": {
+                "x": 401,
+                "y": 328,
+                "w": 871,
+                "h": 88
+              },
+              "anchor": "c",
+              "selectorId": "vui-63a512c5fb7b4acf8664869f451632e8",
+              "name": "输入控件",
+              "style": {
+                "fill": "transparent",
+                "borderColor": "transparent",
+                "borderWidth": 0,
+                "radius": 0,
+                "fontSize": 34,
+                "color": "#f4f8f7",
+                "letterSpacing": 1,
+                "opacity": 100
+              },
+              "props": {
+                "placeholder": "{{input.placeholder}}",
+                "__smartTemplateRole": "input-control"
+              },
+              "events": {}
+            },
+            {
+              "id": "text-mxly3ucm-4266",
+              "type": "text",
+              "rect": {
+                "x": 940,
+                "y": 382,
+                "w": 300,
+                "h": 25
+              },
+              "anchor": "c",
+              "selectorId": "vui-38015c4a53744640a2d4b03357794f41",
+              "name": "校验提示",
+              "style": {
+                "fontSize": 17,
+                "color": "#e98b86",
+                "letterSpacing": 1,
+                "textAlign": "right",
+                "opacity": 100
+              },
+              "props": {
+                "text": "{{input.error}}",
+                "__smartTemplateRole": "input-error"
+              },
+              "events": {}
+            },
+            {
+              "id": "text-mxly3ucm-4267",
+              "type": "text",
+              "rect": {
+                "x": 0,
+                "y": 432,
+                "w": 1424,
+                "h": 28
+              },
+              "anchor": "c",
+              "selectorId": "vui-cc88ad01b50e41c8ba0a8fdeeeb264f8",
+              "name": "字符计数",
+              "style": {
+                "fontSize": 18,
+                "color": "rgba(226,239,237,.62)",
+                "letterSpacing": 3,
+                "textAlign": "center",
+                "opacity": 100
+              },
+              "props": {
+                "text": "{{input.counter}}",
+                "__smartTemplateRole": "input-counter"
+              },
+              "events": {}
+            },
+            {
+              "id": "button-mxly3ucm-4268",
+              "type": "button",
+              "rect": {
+                "x": 774,
+                "y": 603,
+                "w": 272,
+                "h": 72
+              },
+              "anchor": "c",
+              "selectorId": "vui-53cc75c41d744333944442b1617e6da8",
+              "name": "取消按钮",
+              "style": {
+                "fill": "rgba(8,13,20,.72)",
+                "borderColor": "rgba(170,210,204,.24)",
+                "borderWidth": 1,
+                "radius": 30,
+                "fontSize": 28,
+                "color": "#f4f8f7",
+                "letterSpacing": 5,
+                "opacity": 100
+              },
+              "props": {
+                "text": "{{input.cancel}}",
+                "__smartTemplateRole": "input-cancel"
+              },
+              "events": {}
+            },
+            {
+              "id": "button-mxly3ucm-4269",
+              "type": "button",
+              "rect": {
+                "x": 1072,
+                "y": 603,
+                "w": 272,
+                "h": 72
+              },
+              "anchor": "c",
+              "selectorId": "vui-300d0db5bd8348b4aa559550fe0c0c9a",
+              "name": "确认按钮",
+              "style": {
+                "fill": "#5fbbae",
+                "borderColor": "rgba(127,212,200,.9)",
+                "borderWidth": 1,
+                "radius": 30,
+                "fontSize": 28,
+                "color": "#071411",
+                "letterSpacing": 5,
+                "opacity": 100
+              },
+              "props": {
+                "text": "{{input.confirm}}",
+                "__smartTemplateRole": "input-confirm"
+              },
+              "events": {}
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "name": "变量输入对话框"
+}

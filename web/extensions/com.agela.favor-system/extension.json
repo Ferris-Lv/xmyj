@@ -1,0 +1,10 @@
+{
+  "id": "com.agela.favor-system",
+  "name": "轻量信息提示框",
+  "author": "Angela",
+  "version": "0.3.0",
+  "entry": "dist/index.mjs",
+  "hasProgram": true,
+  "sdkVersion": "^1.9.0",
+  "description": "提示玩家进入的场景，听到的音乐，所攻略的美少女的好感度增量"
+}

@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "assetsUrl": "../assets/",
+  "title": "小命要紧-生活经验模拟器",
+  "gameId": "7241a4c2-8434-416c-b533-f2a487aa69e8",
+  "resolution": {
+    "width": 2560,
+    "height": 1440
+  },
+  "graphicsRendering": {
+    "mode": "auto",
+    "fixedScale": 1,
+    "autoMaxScale": 2,
+    "antialias": true,
+    "imageSampling": "auto",
+    "frameRate": 60,
+    "effectQuality": "high"
+  },
+  "backgroundColor": "#000000",
+  "window": {
+    "lockAspectRatio": false,
+    "allowMaximize": true,
+    "allowFullscreen": true,
+    "launchMode": "windowed"
+  },
+  "cursor": {
+    "mode": "system",
+    "image": "",
+    "imagePixelRatio": 1,
+    "imageSize": {
+      "width": 24,
+      "height": 24
+    },
+    "hotspot": {
+      "x": 0,
+      "y": 0
+    },
+    "fallback": "default",
+    "css": "",
+    "cssImagePixelRatio": 1,
+    "cssImageSize": {
+      "width": 24,
+      "height": 24
+    }
+  },
+  "encryption": null,
+  "analytics": {
+    "official": true,
+    "gameVersion": "1.0.0",
+    "operationsKey": "lgs_k2wvvn6crATEvcukK7oYG51vMZi5APyi"
+  }
+}

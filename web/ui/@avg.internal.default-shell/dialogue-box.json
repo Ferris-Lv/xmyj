@@ -1,0 +1,182 @@
+{
+  "version": 2,
+  "canvas": {
+    "width": 1920,
+    "height": 1080
+  },
+  "elements": [
+    {
+      "id": "rect-mu3ltgz4-739",
+      "type": "rect",
+      "rect": {
+        "x": 0,
+        "y": 800,
+        "w": 1920,
+        "h": 280
+      },
+      "anchor": "c",
+      "selectorId": "vui-715cf18b20ba4ae48ea0cf4436d5bc15",
+      "name": "矩形",
+      "style": {
+        "fill": "transparent",
+        "radius": 8,
+        "opacity": 100,
+        "customCss": "background: linear-gradient(to top, rgba(10, 13, 22, 0.8) 0%, rgba(10, 13, 22, 0) 100%);\n"
+      },
+      "props": {},
+      "events": {}
+    },
+    {
+      "id": "dialogue-text",
+      "type": "dialogue-text",
+      "rect": {
+        "x": 339,
+        "y": 900,
+        "w": 1208,
+        "h": 180
+      },
+      "anchor": "tl",
+      "selectorId": "vui-3c5a253f690d5baa9f6e17350c9e6dda",
+      "name": "对白文本",
+      "refId": "dialogue-text",
+      "style": {
+        "fontFamily": "'Source Han Sans', 'PingFang SC', sans-serif",
+        "fontSize": 30,
+        "fontWeight": 500,
+        "color": "#f3ede2",
+        "letterSpacing": 1.2,
+        "textAlign": "left",
+        "opacity": 100
+      },
+      "props": {
+        "lineHeight": 1.75,
+        "textShadows": [
+          {
+            "offsetX": 0,
+            "offsetY": 0,
+            "blur": 1.5,
+            "color": "rgba(0,0,0,0.95)"
+          },
+          {
+            "offsetX": 0,
+            "offsetY": 0,
+            "blur": 3,
+            "color": "rgba(0,0,0,0.7)"
+          },
+          {
+            "offsetX": 1,
+            "offsetY": 2,
+            "blur": 4,
+            "color": "rgba(0,0,0,0.6)"
+          }
+        ],
+        "previewText": "有些故事，会从一个看似普通的夜晚开始。\n而我们，刚好站在它的入口。"
+      }
+    },
+    {
+      "id": "dialogue-name",
+      "type": "dialogue-name",
+      "rect": {
+        "x": 339,
+        "y": 844,
+        "w": 384,
+        "h": 40
+      },
+      "anchor": "tl",
+      "selectorId": "vui-daf7fee0fe34566c9e087d1dc3e65eda",
+      "name": "角色名",
+      "refId": "dialogue-name",
+      "style": {
+        "fontFamily": "'Source Han Sans', 'PingFang SC', sans-serif",
+        "fontSize": 34,
+        "fontWeight": 600,
+        "color": "#ffd88a",
+        "fill": "transparent",
+        "borderColor": "transparent",
+        "borderWidth": 0,
+        "radius": 0,
+        "letterSpacing": 1.36,
+        "textAlign": "left",
+        "opacity": 100
+      },
+      "props": {
+        "backgroundImage": "",
+        "backgroundImageFit": "stretch",
+        "backgroundImagePosition": "center",
+        "backgroundImageRepeat": "no-repeat",
+        "linearGradient": {
+          "enabled": false,
+          "angle": 180,
+          "startColor": "transparent",
+          "endColor": "transparent"
+        },
+        "frameDecoration": {
+          "borderTop": "",
+          "borderRight": "",
+          "borderBottom": "",
+          "borderLeft": "",
+          "borderRadius": "",
+          "boxShadow": ""
+        },
+        "lineHeight": 1.5,
+        "textShadows": [
+          {
+            "offsetX": 0,
+            "offsetY": 0,
+            "blur": 1.5,
+            "color": "rgba(0,0,0,0.95)"
+          },
+          {
+            "offsetX": 0,
+            "offsetY": 0,
+            "blur": 3,
+            "color": "rgba(0,0,0,0.7)"
+          },
+          {
+            "offsetX": 1,
+            "offsetY": 2,
+            "blur": 4,
+            "color": "rgba(0,0,0,0.6)"
+          }
+        ],
+        "previewName": "小满"
+      }
+    },
+    {
+      "id": "dialogue-wait-cursor",
+      "type": "dialogue-wait-cursor",
+      "rect": {
+        "x": 1546.4,
+        "y": 965.6,
+        "w": 28,
+        "h": 28
+      },
+      "anchor": "tl",
+      "selectorId": "vui-c82f3a845fd35cf1a4b0a214363b08d7",
+      "name": "等待提示",
+      "refId": "dialogue-wait-cursor",
+      "style": {
+        "color": "#ffffff",
+        "opacity": 100
+      },
+      "props": {
+        "fixedDefaultRect": {
+          "x": 1546.4,
+          "y": 965.6,
+          "w": 28,
+          "h": 28
+        },
+        "source": "legacy",
+        "imageAsset": "",
+        "shape": "diamond",
+        "accentColor": "#ff3d00",
+        "animation": "rotate",
+        "durationMs": 1000
+      }
+    }
+  ],
+  "dialogueBehavior": {
+    "text_speed": 30
+  },
+  "name": "对话框"
+}

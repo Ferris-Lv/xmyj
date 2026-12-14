@@ -1,0 +1,10 @@
+{
+  "id": "avg.official.speaker-name-color",
+  "name": "角色名字和对话主题色",
+  "author": "愤怒的泡面",
+  "version": "1.1.0",
+  "entry": "dist/index.js",
+  "hasProgram": false,
+  "sdkVersion": ">=1.9.0",
+  "description": "给每个角色配一个专属的名字颜色,该角色说话时对话框上的名字牌就用它自己的颜色显示。支持补充自定义 CSS 做描边、发光等效果;没配过的角色保持原样。"
+}

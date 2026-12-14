@@ -1,0 +1,353 @@
+{
+  "version": 2,
+  "canvas": {
+    "width": 1920,
+    "height": 1080
+  },
+  "elements": [
+    {
+      "id": "message-box-mask",
+      "type": "rect",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "anchor": "c",
+      "selectorId": "vui-e5167d79a93d50a5a4bd9797eb4fa73e",
+      "name": "遮罩",
+      "style": {
+        "fill": "rgba(3, 8, 13, 0.66)",
+        "radius": 0,
+        "backdropBlur": 16,
+        "opacity": 100,
+        "customCss": ""
+      },
+      "animation": {
+        "enter": {
+          "preset": "fade",
+          "durationMs": 300,
+          "delayMs": 0
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 220,
+          "delayMs": 60
+        }
+      }
+    },
+    {
+      "id": "message-box-standard",
+      "type": "message-box",
+      "rect": {
+        "x": 560,
+        "y": 340,
+        "w": 800,
+        "h": 400
+      },
+      "anchor": "c",
+      "selectorId": "vui-43913af94964586e8959136ea0504b8b",
+      "name": "消息框_提示",
+      "refId": "message-box",
+      "style": {
+        "fontSize": 24,
+        "color": "#f4f8f7",
+        "fill": "rgba(9, 18, 27, 0.96)",
+        "borderColor": "#7fd4c8",
+        "borderWidth": 1,
+        "radius": 18,
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "rise",
+          "durationMs": 380,
+          "delayMs": 70
+        },
+        "exit": {
+          "preset": "sink",
+          "durationMs": 220,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "mode": "alert",
+        "title": "提示",
+        "message": "这里显示需要告诉玩家的消息。",
+        "confirmText": "知道了",
+        "cancelText": "取消",
+        "tone": "info",
+        "dismissible": true
+      },
+      "children": [
+        {
+          "id": "group-mxly3uco-4298",
+          "type": "group",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1464,
+            "h": 657
+          },
+          "anchor": "c",
+          "selectorId": "vui-3e60bbca0b84402fb3e88eedc6d0a965",
+          "name": "消息框内容模板",
+          "style": {
+            "opacity": 100
+          },
+          "props": {
+            "__smartTemplateKind": "message-content",
+            "__smartTemplateAppearance": "dark",
+            "__smartTemplateSchema": 5
+          },
+          "events": {},
+          "children": [
+            {
+              "id": "image-mxly3uco-4299",
+              "type": "image",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "w": 1464,
+                "h": 657
+              },
+              "anchor": "c",
+              "selectorId": "vui-ee3be3f2f8764b2d8012d2476852715e",
+              "name": "消息框背景",
+              "style": {
+                "radius": 0,
+                "opacity": 100
+              },
+              "props": {
+                "asset": "{{message.background}}",
+                "fit": "fill",
+                "__smartTemplateRole": "message-background"
+              },
+              "events": {}
+            },
+            {
+              "id": "text-mxly3uco-4300",
+              "type": "text",
+              "rect": {
+                "x": 110,
+                "y": 58,
+                "w": 26,
+                "h": 34
+              },
+              "anchor": "c",
+              "selectorId": "vui-fcb5cd0871b344f7812cd1b2bbcfa665",
+              "name": "消息语义图标",
+              "style": {
+                "fontSize": 22,
+                "fontWeight": 700,
+                "color": "{{message.accent}}",
+                "textAlign": "center",
+                "opacity": 100
+              },
+              "props": {
+                "text": "●",
+                "__smartTemplateRole": "message-title-icon"
+              },
+              "events": {}
+            },
+            {
+              "id": "text-mxly3uco-4301",
+              "type": "text",
+              "rect": {
+                "x": 148,
+                "y": 58,
+                "w": 360,
+                "h": 34
+              },
+              "anchor": "c",
+              "selectorId": "vui-6404c8c750cc44ef9d76d846c96e76c6",
+              "name": "消息语义",
+              "style": {
+                "fontSize": 20,
+                "fontWeight": 700,
+                "color": "{{message.accent}}",
+                "letterSpacing": 5,
+                "textAlign": "left",
+                "opacity": 100
+              },
+              "props": {
+                "text": "{{message.eyebrow}}",
+                "__smartTemplateRole": "message-eyebrow"
+              },
+              "events": {}
+            },
+            {
+              "id": "text-mxly3uco-4302",
+              "type": "text",
+              "rect": {
+                "x": 110,
+                "y": 122,
+                "w": 1244,
+                "h": 70
+              },
+              "anchor": "c",
+              "selectorId": "vui-cf26a58d3a384388a415233ebb1be3fa",
+              "name": "标题",
+              "style": {
+                "fontSize": 48,
+                "fontWeight": 650,
+                "color": "#f4f8f7",
+                "letterSpacing": 1,
+                "textAlign": "left",
+                "opacity": 100
+              },
+              "props": {
+                "text": "{{message.title}}",
+                "__smartTemplateRole": "message-title"
+              },
+              "events": {}
+            },
+            {
+              "id": "button-mxly3uco-4303",
+              "type": "button",
+              "rect": {
+                "x": 1300,
+                "y": 54,
+                "w": 54,
+                "h": 54
+              },
+              "anchor": "c",
+              "selectorId": "vui-3e37c64acd164d0eafe13462f8f82dbb",
+              "name": "关闭按钮",
+              "style": {
+                "fill": "rgba(255,255,255,.04)",
+                "borderColor": "{{message.accent}}",
+                "borderWidth": 1,
+                "radius": 999,
+                "fontSize": 36,
+                "fontWeight": 200,
+                "color": "#f4f8f7",
+                "textAlign": "center",
+                "opacity": 100
+              },
+              "props": {
+                "text": "×",
+                "__smartTemplateRole": "message-close"
+              },
+              "events": {}
+            },
+            {
+              "id": "text-mxly3uco-4304",
+              "type": "text",
+              "rect": {
+                "x": 110,
+                "y": 222,
+                "w": 1244,
+                "h": 88
+              },
+              "anchor": "c",
+              "selectorId": "vui-9c02755494cf4045bf3be781a75290a6",
+              "name": "消息内容",
+              "style": {
+                "fontSize": 28,
+                "color": "rgba(226,239,237,.7)",
+                "letterSpacing": 1,
+                "textAlign": "left",
+                "customCss": "line-height: 1.8;",
+                "opacity": 100
+              },
+              "props": {
+                "text": "{{message.message}}",
+                "__smartTemplateRole": "message-message"
+              },
+              "events": {}
+            },
+            {
+              "id": "text-mxly3uco-4305",
+              "type": "text",
+              "rect": {
+                "x": 110,
+                "y": 330,
+                "w": 1244,
+                "h": 58
+              },
+              "anchor": "c",
+              "selectorId": "vui-6da8c62db4ef4f38a10e765999818b0d",
+              "name": "辅助说明",
+              "style": {
+                "fontSize": 22,
+                "color": "rgba(226,239,237,.7)",
+                "letterSpacing": 1,
+                "textAlign": "left",
+                "customCss": "line-height: 1.55;",
+                "opacity": 100
+              },
+              "props": {
+                "text": "{{message.description}}",
+                "__smartTemplateRole": "message-description"
+              },
+              "events": {}
+            },
+            {
+              "id": "button-mxly3uco-4306",
+              "type": "button",
+              "rect": {
+                "x": 866,
+                "y": 515,
+                "w": 220,
+                "h": 70
+              },
+              "anchor": "c",
+              "selectorId": "vui-644dbdcef8bc4e69948ad0ca90a6b180",
+              "name": "取消按钮",
+              "style": {
+                "fill": "rgba(255,255,255,.04)",
+                "borderColor": "{{message.accent}}",
+                "borderWidth": 1,
+                "radius": 12,
+                "fontSize": 26,
+                "fontWeight": 650,
+                "color": "#f4f8f7",
+                "letterSpacing": 2,
+                "textAlign": "center",
+                "opacity": 100
+              },
+              "props": {
+                "text": "{{message.cancel}}",
+                "__smartTemplateRole": "message-cancel"
+              },
+              "events": {}
+            },
+            {
+              "id": "button-mxly3uco-4307",
+              "type": "button",
+              "rect": {
+                "x": 1110,
+                "y": 515,
+                "w": 244,
+                "h": 70
+              },
+              "anchor": "c",
+              "selectorId": "vui-5cb1ea89173c4b0daa1cc85902c08b9b",
+              "name": "确认按钮",
+              "style": {
+                "fill": "{{message.accent}}",
+                "borderColor": "transparent",
+                "borderWidth": 0,
+                "radius": 12,
+                "fontSize": 26,
+                "fontWeight": 700,
+                "color": "#071411",
+                "letterSpacing": 2,
+                "textAlign": "center",
+                "opacity": 100
+              },
+              "props": {
+                "text": "{{message.confirm}}",
+                "__smartTemplateRole": "message-confirm"
+              },
+              "events": {}
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "name": "标准消息框"
+}

@@ -1,0 +1,44 @@
+{
+  "extensions": [
+    {
+      "id": "avg.internal.default-shell",
+      "manifestPath": "avg.internal.default-shell/manifest.json",
+      "entryPath": "avg.internal.default-shell/dist/index.mjs"
+    },
+    {
+      "id": "avg.official.image-overlay",
+      "manifestPath": "avg.official.image-overlay/extension.json",
+      "entryPath": "avg.official.image-overlay/dist/index.mjs"
+    },
+    {
+      "id": "avg.official.speaker-name-color",
+      "manifestPath": "avg.official.speaker-name-color/extension.json",
+      "entryPath": "avg.official.speaker-name-color/dist/index.js"
+    },
+    {
+      "id": "com.agela.favor-system",
+      "manifestPath": "com.agela.favor-system/extension.json",
+      "entryPath": "com.agela.favor-system/dist/index.mjs"
+    },
+    {
+      "id": "com.angrypowman.character-stickers",
+      "manifestPath": "com.angrypowman.character-stickers/extension.json",
+      "entryPath": "com.angrypowman.character-stickers/dist/index.mjs"
+    },
+    {
+      "id": "com.xts619.action-sfx",
+      "manifestPath": "com.xts619.action-sfx/extension.json",
+      "entryPath": "com.xts619.action-sfx/dist/index.mjs"
+    },
+    {
+      "id": "ink.zenly.ext-27b96b",
+      "manifestPath": "ink.zenly.ext-27b96b/extension.json",
+      "entryPath": "ink.zenly.ext-27b96b/dist/index.mjs"
+    },
+    {
+      "id": "ink.zenly.ext-7a9373",
+      "manifestPath": "ink.zenly.ext-7a9373/extension.json",
+      "entryPath": "ink.zenly.ext-7a9373/dist/index.mjs"
+    }
+  ]
+}

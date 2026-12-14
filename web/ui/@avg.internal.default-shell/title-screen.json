@@ -1,0 +1,640 @@
+{
+  "version": 2,
+  "canvas": {
+    "width": 1920,
+    "height": 1080
+  },
+  "elements": [
+    {
+      "id": "vignette",
+      "type": "rect",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "anchor": "c",
+      "selectorId": "vui-0124e8ad0ce25b87967b512f94959e68",
+      "name": "矩形_暗角遮罩",
+      "style": {
+        "fill": "transparent",
+        "radius": 0,
+        "opacity": 100,
+        "customCss": " pointer-events: none;"
+      },
+      "animation": {
+        "enter": {
+          "preset": "fade",
+          "durationMs": 600,
+          "delayMs": 0
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 260,
+          "delayMs": 160
+        }
+      }
+    },
+    {
+      "id": "top-line",
+      "type": "line",
+      "rect": {
+        "x": 48,
+        "y": 40,
+        "w": 1824,
+        "h": 12
+      },
+      "anchor": "t",
+      "selectorId": "vui-98fddd6b0f505766851cb506d8847c73",
+      "name": "线条_顶部细线",
+      "style": {
+        "color": "rgba(255,255,255,0.14)",
+        "opacity": 60
+      },
+      "animation": {
+        "enter": {
+          "preset": "slide-left",
+          "durationMs": 500,
+          "delayMs": 60
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 160,
+          "delayMs": 100
+        }
+      },
+      "props": {
+        "thickness": 1,
+        "lineStyle": "solid"
+      }
+    },
+    {
+      "id": "version-tag",
+      "type": "text",
+      "rect": {
+        "x": 1536,
+        "y": 52,
+        "w": 320,
+        "h": 24
+      },
+      "anchor": "tr",
+      "selectorId": "vui-6f53f74546765c3c8cce147da03b4257",
+      "name": "v2.0",
+      "style": {
+        "fontSize": 27,
+        "color": "rgba(245,245,247,0.38)",
+        "letterSpacing": 6,
+        "textAlign": "right",
+        "opacity": 100,
+        "customCss": "text-transform: uppercase; font-family: \"JetBrains Mono\", \"SF Mono\", \"Menlo\", \"Monaco\", \"Consolas\", monospace;"
+      },
+      "animation": {
+        "enter": {
+          "preset": "fade",
+          "durationMs": 320,
+          "delayMs": 140
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 160,
+          "delayMs": 100
+        }
+      },
+      "props": {
+        "text": "V2.0"
+      }
+    },
+    {
+      "id": "studio-tag",
+      "type": "text",
+      "rect": {
+        "x": 80,
+        "y": 984,
+        "w": 400,
+        "h": 24
+      },
+      "anchor": "bl",
+      "selectorId": "vui-82ad1e44b4f753ca940d651a2216c3a6",
+      "name": "FerrisLv",
+      "style": {
+        "fontSize": 27,
+        "color": "#d4a574",
+        "letterSpacing": 7,
+        "opacity": 100,
+        "customCss": "text-transform: uppercase; font-family: \"JetBrains Mono\", \"SF Mono\", \"Menlo\", \"Monaco\", \"Consolas\", monospace;"
+      },
+      "animation": {
+        "enter": {
+          "preset": "fade",
+          "durationMs": 360,
+          "delayMs": 220
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 160,
+          "delayMs": 80
+        }
+      },
+      "props": {
+        "text": "Engineerd by FerrisLv"
+      }
+    },
+    {
+      "id": "copyright",
+      "type": "text",
+      "rect": {
+        "x": 1536,
+        "y": 984,
+        "w": 320,
+        "h": 24
+      },
+      "anchor": "br",
+      "selectorId": "vui-f9d039e0362f5a4ebda7b1212cb8633d",
+      "name": "文字_版权",
+      "style": {
+        "fontSize": 25,
+        "color": "rgba(255, 255, 255, 1)",
+        "letterSpacing": 4,
+        "textAlign": "right",
+        "opacity": 70,
+        "customCss": "text-transform: uppercase; font-family: \"JetBrains Mono\", \"SF Mono\", \"Menlo\", \"Monaco\", \"Consolas\", monospace;",
+        "textFill": {
+          "type": "solid"
+        }
+      },
+      "animation": {
+        "enter": {
+          "preset": "fade",
+          "durationMs": 360,
+          "delayMs": 260
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 160,
+          "delayMs": 80
+        }
+      },
+      "props": {
+        "text": "© 2026"
+      }
+    },
+    {
+      "id": "menu-num-1",
+      "type": "text",
+      "rect": {
+        "x": 96,
+        "y": 424,
+        "w": 32,
+        "h": 32
+      },
+      "anchor": "l",
+      "selectorId": "vui-f81d27fe129d5109a1741b86e630c198",
+      "name": "文字_编号01",
+      "style": {
+        "fontSize": 14,
+        "color": "rgba(245,245,247,0.38)",
+        "letterSpacing": 3,
+        "fontWeight": 600,
+        "opacity": 100,
+        "customCss": "font-family: \"JetBrains Mono\", \"SF Mono\", \"Menlo\", \"Monaco\", \"Consolas\", monospace;"
+      },
+      "animation": {
+        "enter": {
+          "preset": "fade",
+          "durationMs": 260,
+          "delayMs": 180
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 140,
+          "delayMs": 80
+        }
+      },
+      "props": {
+        "text": "01"
+      }
+    },
+    {
+      "id": "menu-start",
+      "type": "button",
+      "rect": {
+        "x": 144,
+        "y": 400,
+        "w": 520,
+        "h": 80
+      },
+      "anchor": "l",
+      "selectorId": "vui-1ced3d668e1555c09e4c9b8ef9d643f3",
+      "name": "按钮_开始游戏",
+      "style": {
+        "fontSize": 56,
+        "color": "#f5f5f7",
+        "fill": "transparent",
+        "borderWidth": 0,
+        "fontWeight": 600,
+        "letterSpacing": 1,
+        "textAlign": "left",
+        "opacity": 100,
+        "customCss": "font-family: \"Plus Jakarta Sans\", \"M PLUS Rounded 1c\", \"PingFang SC\", \"Hiragino Sans GB\", \"HarmonyOS Sans\", \"Microsoft YaHei\", -apple-system, BlinkMacSystemFont, sans-serif; justify-content: flex-start; text-shadow: 0 2px 24px rgba(0,0,0,0.8); transition: color .18s cubic-bezier(0.22,1,0.36,1), transform .18s cubic-bezier(0.22,1,0.36,1); &:hover { color: #d4a574; transform: translateX(10px); }",
+        "textStroke": {
+          "mode": "outer",
+          "width": 1,
+          "color": "rgba(0, 0, 0, 0.78)",
+          "outer": {
+            "width": 1,
+            "color": "#111318"
+          }
+        }
+      },
+      "animation": {
+        "enter": {
+          "preset": "slide-left",
+          "durationMs": 420,
+          "delayMs": 200
+        },
+        "exit": {
+          "preset": "slide-left",
+          "durationMs": 200,
+          "delayMs": 80
+        }
+      },
+      "props": {
+        "text": "开始游戏"
+      },
+      "events": {
+        "onClick": {
+          "type": "system.newGame"
+        }
+      }
+    },
+    {
+      "id": "menu-num-2",
+      "type": "text",
+      "rect": {
+        "x": 96,
+        "y": 520,
+        "w": 32,
+        "h": 32
+      },
+      "anchor": "l",
+      "selectorId": "vui-51d9ff985d4c588b8605750458938400",
+      "name": "文字_编号02",
+      "style": {
+        "fontSize": 14,
+        "color": "rgba(245,245,247,0.38)",
+        "letterSpacing": 3,
+        "fontWeight": 600,
+        "opacity": 100,
+        "customCss": "font-family: \"JetBrains Mono\", \"SF Mono\", \"Menlo\", \"Monaco\", \"Consolas\", monospace;"
+      },
+      "animation": {
+        "enter": {
+          "preset": "fade",
+          "durationMs": 260,
+          "delayMs": 250
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 140,
+          "delayMs": 60
+        }
+      },
+      "props": {
+        "text": "02"
+      }
+    },
+    {
+      "id": "menu-load",
+      "type": "button",
+      "rect": {
+        "x": 144,
+        "y": 496,
+        "w": 520,
+        "h": 80
+      },
+      "anchor": "l",
+      "selectorId": "vui-622f05c031b259778336313ac1f72804",
+      "name": "按钮_读取存档",
+      "style": {
+        "fontSize": 56,
+        "color": "#f5f5f7",
+        "fill": "transparent",
+        "borderWidth": 0,
+        "fontWeight": 600,
+        "letterSpacing": 1,
+        "textAlign": "left",
+        "opacity": 100,
+        "customCss": "font-family: \"Plus Jakarta Sans\", \"M PLUS Rounded 1c\", \"PingFang SC\", \"Hiragino Sans GB\", \"HarmonyOS Sans\", \"Microsoft YaHei\", -apple-system, BlinkMacSystemFont, sans-serif; justify-content: flex-start; text-shadow: 0 2px 24px rgba(0,0,0,0.8); transition: color .18s cubic-bezier(0.22,1,0.36,1), transform .18s cubic-bezier(0.22,1,0.36,1); &:hover { color: #d4a574; transform: translateX(10px); }",
+        "textStroke": {
+          "mode": "outer",
+          "width": 1,
+          "color": "rgba(0, 0, 0, 0.78)",
+          "outer": {
+            "width": 1,
+            "color": "#111318"
+          }
+        }
+      },
+      "animation": {
+        "enter": {
+          "preset": "slide-left",
+          "durationMs": 420,
+          "delayMs": 270
+        },
+        "exit": {
+          "preset": "slide-left",
+          "durationMs": 200,
+          "delayMs": 60
+        }
+      },
+      "props": {
+        "text": "读取存档"
+      },
+      "events": {
+        "onClick": {
+          "type": "system.openSlot",
+          "slot": "load"
+        }
+      }
+    },
+    {
+      "id": "menu-num-3",
+      "type": "text",
+      "rect": {
+        "x": 96,
+        "y": 616,
+        "w": 32,
+        "h": 32
+      },
+      "anchor": "l",
+      "selectorId": "vui-22f04f2efbca5b06bce4415cf6a6b86c",
+      "name": "文字_编号03",
+      "style": {
+        "fontSize": 14,
+        "color": "rgba(245,245,247,0.38)",
+        "letterSpacing": 3,
+        "fontWeight": 600,
+        "opacity": 100,
+        "customCss": "font-family: \"JetBrains Mono\", \"SF Mono\", \"Menlo\", \"Monaco\", \"Consolas\", monospace;"
+      },
+      "animation": {
+        "enter": {
+          "preset": "fade",
+          "durationMs": 260,
+          "delayMs": 320
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 140,
+          "delayMs": 40
+        }
+      },
+      "props": {
+        "text": "03"
+      }
+    },
+    {
+      "id": "menu-gallery",
+      "type": "button",
+      "rect": {
+        "x": 144,
+        "y": 592,
+        "w": 520,
+        "h": 80
+      },
+      "anchor": "l",
+      "selectorId": "vui-a0c90516626053f0b457d2dba40093f4",
+      "name": "按钮_鉴赏",
+      "style": {
+        "fontSize": 56,
+        "color": "#f5f5f7",
+        "fill": "transparent",
+        "borderWidth": 0,
+        "fontWeight": 600,
+        "letterSpacing": 1,
+        "textAlign": "left",
+        "opacity": 100,
+        "customCss": "font-family: \"Plus Jakarta Sans\", \"M PLUS Rounded 1c\", \"PingFang SC\", \"Hiragino Sans GB\", \"HarmonyOS Sans\", \"Microsoft YaHei\", -apple-system, BlinkMacSystemFont, sans-serif; justify-content: flex-start; text-shadow: 0 2px 24px rgba(0,0,0,0.8); transition: color .18s cubic-bezier(0.22,1,0.36,1), transform .18s cubic-bezier(0.22,1,0.36,1); &:hover { color: #d4a574; transform: translateX(10px); }",
+        "textStroke": {
+          "mode": "outer",
+          "width": 1,
+          "color": "rgba(0, 0, 0, 0.78)",
+          "outer": {
+            "width": 1,
+            "color": "#111318"
+          }
+        }
+      },
+      "animation": {
+        "enter": {
+          "preset": "slide-left",
+          "durationMs": 420,
+          "delayMs": 340
+        },
+        "exit": {
+          "preset": "slide-left",
+          "durationMs": 200,
+          "delayMs": 40
+        }
+      },
+      "props": {
+        "text": "鉴赏"
+      },
+      "events": {
+        "onClick": {
+          "type": "system.openSlot",
+          "slot": "gallery"
+        }
+      }
+    },
+    {
+      "id": "menu-num-4",
+      "type": "text",
+      "rect": {
+        "x": 96,
+        "y": 712,
+        "w": 32,
+        "h": 32
+      },
+      "anchor": "l",
+      "selectorId": "vui-4ddcc9ad9d545f9d91d38792069c5aaf",
+      "name": "文字_编号04",
+      "style": {
+        "fontSize": 14,
+        "color": "rgba(245,245,247,0.38)",
+        "letterSpacing": 3,
+        "fontWeight": 600,
+        "opacity": 100,
+        "customCss": "font-family: \"JetBrains Mono\", \"SF Mono\", \"Menlo\", \"Monaco\", \"Consolas\", monospace;"
+      },
+      "animation": {
+        "enter": {
+          "preset": "fade",
+          "durationMs": 260,
+          "delayMs": 390
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 140,
+          "delayMs": 20
+        }
+      },
+      "props": {
+        "text": "04"
+      }
+    },
+    {
+      "id": "menu-settings",
+      "type": "button",
+      "rect": {
+        "x": 144,
+        "y": 688,
+        "w": 520,
+        "h": 80
+      },
+      "anchor": "l",
+      "selectorId": "vui-4d5e61600bed58e5a3d26a49f9288bd4",
+      "name": "按钮_设置",
+      "style": {
+        "fontSize": 56,
+        "color": "#f5f5f7",
+        "fill": "transparent",
+        "borderWidth": 0,
+        "fontWeight": 600,
+        "letterSpacing": 1,
+        "textAlign": "left",
+        "opacity": 100,
+        "customCss": "font-family: \"Plus Jakarta Sans\", \"M PLUS Rounded 1c\", \"PingFang SC\", \"Hiragino Sans GB\", \"HarmonyOS Sans\", \"Microsoft YaHei\", -apple-system, BlinkMacSystemFont, sans-serif; justify-content: flex-start; text-shadow: 0 2px 24px rgba(0,0,0,0.8); transition: color .18s cubic-bezier(0.22,1,0.36,1), transform .18s cubic-bezier(0.22,1,0.36,1); &:hover { color: #d4a574; transform: translateX(10px); }",
+        "textStroke": {
+          "mode": "outer",
+          "width": 1,
+          "color": "rgba(0, 0, 0, 0.78)",
+          "outer": {
+            "width": 1,
+            "color": "#111318"
+          }
+        }
+      },
+      "animation": {
+        "enter": {
+          "preset": "slide-left",
+          "durationMs": 420,
+          "delayMs": 410
+        },
+        "exit": {
+          "preset": "slide-left",
+          "durationMs": 200,
+          "delayMs": 20
+        }
+      },
+      "props": {
+        "text": "设置"
+      },
+      "events": {
+        "onClick": {
+          "type": "system.openSlot",
+          "slot": "settings"
+        }
+      }
+    },
+    {
+      "id": "menu-num-5",
+      "type": "text",
+      "rect": {
+        "x": 96,
+        "y": 808,
+        "w": 32,
+        "h": 32
+      },
+      "anchor": "l",
+      "selectorId": "vui-33a6f7d6479752df96265d8b238c2ed9",
+      "name": "文字_编号05",
+      "style": {
+        "fontSize": 14,
+        "color": "rgba(245,245,247,0.38)",
+        "letterSpacing": 3,
+        "fontWeight": 600,
+        "opacity": 100,
+        "customCss": "font-family: \"JetBrains Mono\", \"SF Mono\", \"Menlo\", \"Monaco\", \"Consolas\", monospace;"
+      },
+      "animation": {
+        "enter": {
+          "preset": "fade",
+          "durationMs": 260,
+          "delayMs": 460
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 140,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "text": "05"
+      }
+    },
+    {
+      "id": "menu-exit",
+      "type": "button",
+      "rect": {
+        "x": 144,
+        "y": 784,
+        "w": 520,
+        "h": 80
+      },
+      "anchor": "l",
+      "selectorId": "vui-af8081093f195110b17144f59910a2b5",
+      "name": "按钮_退出",
+      "style": {
+        "fontSize": 56,
+        "color": "#ffffff",
+        "fill": "transparent",
+        "borderWidth": 0,
+        "fontWeight": 600,
+        "letterSpacing": 1,
+        "textAlign": "left",
+        "opacity": 100,
+        "customCss": "font-family: \"Plus Jakarta Sans\", \"M PLUS Rounded 1c\", \"PingFang SC\", \"Hiragino Sans GB\", \"HarmonyOS Sans\", \"Microsoft YaHei\", -apple-system, BlinkMacSystemFont, sans-serif; justify-content: flex-start; text-shadow: 0 2px 24px rgba(0,0,0,0.8); transition: color .18s cubic-bezier(0.22,1,0.36,1), transform .18s cubic-bezier(0.22,1,0.36,1); &:hover { color: #d4a574; transform: translateX(10px); }",
+        "textStroke": {
+          "mode": "outer",
+          "width": 0.75,
+          "color": "#111318",
+          "outer": {
+            "width": 1,
+            "color": "#111318"
+          }
+        },
+        "textShadows": [
+          {
+            "offsetX": 0,
+            "offsetY": 2,
+            "blur": 2,
+            "color": "rgba(0, 0, 0, 0.78)"
+          }
+        ]
+      },
+      "animation": {
+        "enter": {
+          "preset": "slide-left",
+          "durationMs": 420,
+          "delayMs": 480
+        },
+        "exit": {
+          "preset": "slide-left",
+          "durationMs": 200,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "text": "退出"
+      },
+      "events": {
+        "onClick": {
+          "type": "system.exit"
+        }
+      }
+    }
+  ],
+  "name": "标题画面"
+}

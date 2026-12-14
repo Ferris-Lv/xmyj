@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "canvas": {
+    "width": 1920,
+    "height": 1080
+  },
+  "elements": [
+    {
+      "id": "background-mask",
+      "type": "background-mask",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "anchor": "c",
+      "selectorId": "vui-ba87867642195801ba97fdd0644fb39e",
+      "name": "背景遮罩",
+      "refId": "background-mask",
+      "style": {
+        "fill": "transparent",
+        "opacity": 0
+      }
+    },
+    {
+      "id": "paragraph",
+      "type": "paragraph",
+      "rect": {
+        "x": 320,
+        "y": 64,
+        "w": 1280,
+        "h": 952
+      },
+      "anchor": "t",
+      "selectorId": "vui-d988afd375395cfb90662522bfb57100",
+      "name": "整屏段落",
+      "refId": "paragraph",
+      "style": {
+        "fontFamily": "'Songti SC', STSong, SimSun, serif",
+        "fontSize": 29,
+        "fontWeight": 400,
+        "color": "#342b24",
+        "fill": "transparent",
+        "borderColor": "#d0b98f",
+        "borderWidth": 0,
+        "radius": 8,
+        "backdropBlur": 0,
+        "letterSpacing": 1.4,
+        "textAlign": "left",
+        "opacity": 100
+      },
+      "props": {
+        "gap": 30,
+        "lineHeight": 1.9,
+        "inactiveColor": "#746659",
+        "readBehavior": {
+          "mode": "dim",
+          "followMode": "overflow"
+        },
+        "readStyle": {
+          "color": "#746659",
+          "opacity": 82,
+          "filter": {
+            "grayscale": 8,
+            "brightness": 94
+          },
+          "transform": {
+            "y": 1,
+            "scale": 99.5
+          },
+          "transition": {
+            "preset": "settle",
+            "durationMs": 260,
+            "delayMs": 0,
+            "easing": "soft"
+          }
+        },
+        "textPadding": {
+          "top": 68,
+          "right": 88,
+          "bottom": 68,
+          "left": 88
+        },
+        "backgroundImage": "",
+        "backgroundImageFit": "cover",
+        "backgroundImagePosition": "center",
+        "backgroundImageRepeat": "no-repeat",
+        "linearGradient": {
+          "enabled": false,
+          "angle": 180,
+          "startColor": "transparent",
+          "endColor": "transparent"
+        },
+        "frameDecoration": {
+          "borderTop": "",
+          "borderRight": "",
+          "borderBottom": "",
+          "borderLeft": "",
+          "borderRadius": "",
+          "boxShadow": ""
+        },
+        "textShadows": [],
+        "previewParagraphs": [
+          "信纸在窗边压了一夜，边角沾着一点潮湿的月色。",
+          "那些没有寄出的句子，如今读来，竟比当时更接近答案。",
+          "我翻到最后一页，才发现答案一直藏在落款旁。"
+        ],
+        "backdropColor": "transparent",
+        "backdropOpacity": 0
+      }
+    }
+  ],
+  "name": "段落 · 书页叙事"
+}

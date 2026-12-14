@@ -1,0 +1,1553 @@
+{
+  "version": 2,
+  "canvas": {
+    "width": 1920,
+    "height": 1080
+  },
+  "elements": [
+    {
+      "id": "mask",
+      "type": "rect",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "anchor": "c",
+      "selectorId": "vui-ceeffdac163151c7bc09409bd2b6a092",
+      "name": "遮罩",
+      "style": {
+        "fill": "rgba(8, 13, 20, 0.86)",
+        "radius": 0,
+        "backdropBlur": 28,
+        "opacity": 100,
+        "customCss": ""
+      },
+      "animation": {
+        "enter": {
+          "preset": "fade",
+          "durationMs": 420,
+          "delayMs": 0
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 260,
+          "delayMs": 100
+        }
+      }
+    },
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "rect": {
+        "x": 120,
+        "y": 96,
+        "w": 500,
+        "h": 24
+      },
+      "anchor": "tl",
+      "selectorId": "vui-ffb1c2c082a7505791a4dc6ce98aea64",
+      "name": "文字_Settings",
+      "style": {
+        "fontSize": 15,
+        "color": "#7fd4c8",
+        "letterSpacing": 5,
+        "fontFamily": "\"JetBrains Mono\", \"SF Mono\", \"Menlo\", \"Monaco\", \"Consolas\", monospace",
+        "opacity": 100,
+        "customCss": "text-transform: uppercase; text-shadow: 0 0 12px rgba(127,212,200,0.4);"
+      },
+      "animation": {
+        "enter": {
+          "preset": "slide-left",
+          "durationMs": 360,
+          "delayMs": 80
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 160,
+          "delayMs": 60
+        }
+      },
+      "props": {
+        "text": "Settings"
+      }
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "rect": {
+        "x": 118,
+        "y": 122,
+        "w": 800,
+        "h": 80
+      },
+      "anchor": "tl",
+      "selectorId": "vui-9e055b39a7c7572fb9b54fc802a2c22b",
+      "name": "文字_系统设置",
+      "style": {
+        "fontSize": 56,
+        "color": "#e8edf2",
+        "letterSpacing": 2,
+        "fontFamily": "\"M PLUS Rounded 1c\", \"Plus Jakarta Sans\", \"PingFang SC\", \"Hiragino Sans GB\", \"HarmonyOS Sans\", \"Microsoft YaHei\", -apple-system, BlinkMacSystemFont, sans-serif",
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "rise",
+          "durationMs": 460,
+          "delayMs": 120
+        },
+        "exit": {
+          "preset": "sink",
+          "durationMs": 220,
+          "delayMs": 40
+        }
+      },
+      "props": {
+        "text": "系统设置"
+      }
+    },
+    {
+      "id": "title-accent",
+      "type": "rect",
+      "rect": {
+        "x": 120,
+        "y": 212,
+        "w": 72,
+        "h": 4
+      },
+      "anchor": "t",
+      "selectorId": "vui-756dbcc0a69657d1944d5796041d3d83",
+      "name": "玉青短横线",
+      "style": {
+        "fill": "#7fd4c8",
+        "radius": 999,
+        "opacity": 100,
+        "customCss": " box-shadow: 0 0 14px rgba(94,184,212,0.5);"
+      },
+      "animation": {
+        "enter": {
+          "preset": "slide-left",
+          "durationMs": 420,
+          "delayMs": 190
+        },
+        "exit": {
+          "preset": "shrink",
+          "durationMs": 180,
+          "delayMs": 20
+        }
+      }
+    },
+    {
+      "id": "close-btn",
+      "type": "button",
+      "rect": {
+        "x": 1748,
+        "y": 118,
+        "w": 52,
+        "h": 52
+      },
+      "anchor": "tr",
+      "selectorId": "vui-17787acaa6c958229ac36c94700286e6",
+      "name": "按钮_关闭当前界面",
+      "style": {
+        "fontSize": 22,
+        "color": "#dce8f2",
+        "fill": "rgba(120, 150, 180, 0.06)",
+        "borderColor": "rgba(150, 180, 210, 0.14)",
+        "borderWidth": 1,
+        "radius": 10,
+        "backdropBlur": 10,
+        "opacity": 100,
+        "customCss": "box-shadow: inset 0 1px 0 rgba(200,225,245,0.06), 0 4px 14px rgba(4,10,18,0.4); transition: transform 180ms cubic-bezier(0.22,1,0.36,1), background 180ms, border-color 180ms, box-shadow 180ms; &:hover { background: rgba(127,212,200,0.12); border-color: rgba(127,212,200,0.55); box-shadow: 0 0 22px rgba(94,184,212,0.3); transform: rotate(90deg); }"
+      },
+      "animation": {
+        "enter": {
+          "preset": "scale",
+          "durationMs": 320,
+          "delayMs": 200
+        },
+        "exit": {
+          "preset": "shrink",
+          "durationMs": 180,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "text": "✕"
+      },
+      "events": {
+        "onClick": {
+          "type": "ui.close"
+        }
+      }
+    },
+    {
+      "id": "settings-tabs",
+      "type": "tabs",
+      "rect": {
+        "x": 210,
+        "y": 264,
+        "w": 1500,
+        "h": 40
+      },
+      "anchor": "tl",
+      "selectorId": "vui-7193c42865ef5437ad85b77c912333fc",
+      "name": "页签_设置分组",
+      "style": {
+        "fontSize": 15,
+        "color": "#e8edf2",
+        "radius": 8,
+        "opacity": 100,
+        "fontFamily": "\"Plus Jakarta Sans\", \"Noto Sans SC\", \"PingFang SC\", sans-serif"
+      },
+      "animation": {
+        "enter": {
+          "preset": "rise",
+          "durationMs": 380,
+          "delayMs": 220
+        },
+        "exit": {
+          "preset": "sink",
+          "durationMs": 200,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "tabs": [
+          "音量",
+          "文本与播放",
+          "显示"
+        ],
+        "activeIndex": 0,
+        "inactiveColor": "rgba(220,232,242,0.55)",
+        "gap": 8
+      }
+    },
+    {
+      "id": "vol-card",
+      "type": "rect",
+      "rect": {
+        "x": 210,
+        "y": 314,
+        "w": 1500,
+        "h": 316
+      },
+      "anchor": "t",
+      "selectorId": "vui-aca1042d07bc5f659221006395be0099",
+      "name": "矩形_音量卡片",
+      "style": {
+        "fill": "rgba(120,150,180,0.06)",
+        "radius": 12,
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "rise",
+          "durationMs": 340,
+          "delayMs": 80
+        },
+        "exit": {
+          "preset": "sink",
+          "durationMs": 200,
+          "delayMs": 0
+        }
+      },
+      "tab": {
+        "of": "settings-tabs",
+        "index": 0
+      }
+    },
+    {
+      "id": "vol-title",
+      "type": "text",
+      "rect": {
+        "x": 250,
+        "y": 334,
+        "w": 200,
+        "h": 32
+      },
+      "anchor": "t",
+      "selectorId": "vui-f5e32b9808ea5b38af317609e13f18ba",
+      "name": "文字_音量",
+      "style": {
+        "fontSize": 20,
+        "color": "#e8edf2",
+        "letterSpacing": 4,
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "fade",
+          "durationMs": 280,
+          "delayMs": 130
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 160,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "text": "音量"
+      },
+      "tab": {
+        "of": "settings-tabs",
+        "index": 0
+      }
+    },
+    {
+      "id": "vol-master-label",
+      "type": "text",
+      "rect": {
+        "x": 250,
+        "y": 382,
+        "w": 320,
+        "h": 44
+      },
+      "anchor": "t",
+      "selectorId": "vui-d0ca81673103585e9524107c56c0c910",
+      "name": "文字_主音量",
+      "style": {
+        "fontSize": 18,
+        "color": "rgba(220,232,242,0.82)",
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "slide-left",
+          "durationMs": 300,
+          "delayMs": 180
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 160,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "text": "主音量"
+      },
+      "tab": {
+        "of": "settings-tabs",
+        "index": 0
+      }
+    },
+    {
+      "id": "vol-master-slider",
+      "type": "slider",
+      "rect": {
+        "x": 630,
+        "y": 382,
+        "w": 1040,
+        "h": 44
+      },
+      "anchor": "t",
+      "selectorId": "vui-20e67ddef7ae5c96a7500ebf61acd69d",
+      "name": "滑块_主音量",
+      "style": {
+        "fontSize": 18,
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "fade",
+          "durationMs": 320,
+          "delayMs": 200
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 160,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "bind": "masterVolume",
+        "value": 80,
+        "showValue": true
+      },
+      "tab": {
+        "of": "settings-tabs",
+        "index": 0
+      }
+    },
+    {
+      "id": "vol-bgm-label",
+      "type": "text",
+      "rect": {
+        "x": 250,
+        "y": 444,
+        "w": 320,
+        "h": 44
+      },
+      "anchor": "t",
+      "selectorId": "vui-0a47f595939f53a7b2d601b4177552ae",
+      "name": "文字_背景音乐",
+      "style": {
+        "fontSize": 18,
+        "color": "rgba(220,232,242,0.82)",
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "slide-left",
+          "durationMs": 300,
+          "delayMs": 230
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 160,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "text": "背景音乐"
+      },
+      "tab": {
+        "of": "settings-tabs",
+        "index": 0
+      }
+    },
+    {
+      "id": "vol-bgm-slider",
+      "type": "slider",
+      "rect": {
+        "x": 630,
+        "y": 444,
+        "w": 1040,
+        "h": 44
+      },
+      "anchor": "t",
+      "selectorId": "vui-f7813c97caee513092a8f00ef00e2b3a",
+      "name": "滑块_背景音乐音量",
+      "style": {
+        "fontSize": 18,
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "fade",
+          "durationMs": 320,
+          "delayMs": 250
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 160,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "bind": "bgmVolume",
+        "value": 80,
+        "showValue": true
+      },
+      "tab": {
+        "of": "settings-tabs",
+        "index": 0
+      }
+    },
+    {
+      "id": "vol-se-label",
+      "type": "text",
+      "rect": {
+        "x": 250,
+        "y": 506,
+        "w": 320,
+        "h": 44
+      },
+      "anchor": "t",
+      "selectorId": "vui-d4a3d091ba4b5611b976755b9005c396",
+      "name": "文字_音效",
+      "style": {
+        "fontSize": 18,
+        "color": "rgba(220,232,242,0.82)",
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "slide-left",
+          "durationMs": 300,
+          "delayMs": 280
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 160,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "text": "音效"
+      },
+      "tab": {
+        "of": "settings-tabs",
+        "index": 0
+      }
+    },
+    {
+      "id": "vol-se-slider",
+      "type": "slider",
+      "rect": {
+        "x": 630,
+        "y": 506,
+        "w": 1040,
+        "h": 44
+      },
+      "anchor": "t",
+      "selectorId": "vui-1a325dea460d5a939bdf4fc9504963db",
+      "name": "滑块_音效音量",
+      "style": {
+        "fontSize": 18,
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "fade",
+          "durationMs": 320,
+          "delayMs": 300
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 160,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "bind": "seVolume",
+        "value": 80,
+        "showValue": true
+      },
+      "tab": {
+        "of": "settings-tabs",
+        "index": 0
+      }
+    },
+    {
+      "id": "vol-voice-label",
+      "type": "text",
+      "rect": {
+        "x": 250,
+        "y": 568,
+        "w": 320,
+        "h": 44
+      },
+      "anchor": "t",
+      "selectorId": "vui-f37766b552f458df9c3e6f8b850692ad",
+      "name": "文字_语音",
+      "style": {
+        "fontSize": 18,
+        "color": "rgba(220,232,242,0.82)",
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "slide-left",
+          "durationMs": 300,
+          "delayMs": 330
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 160,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "text": "语音"
+      },
+      "tab": {
+        "of": "settings-tabs",
+        "index": 0
+      }
+    },
+    {
+      "id": "vol-voice-slider",
+      "type": "slider",
+      "rect": {
+        "x": 630,
+        "y": 568,
+        "w": 1040,
+        "h": 44
+      },
+      "anchor": "t",
+      "selectorId": "vui-9f779115183f5de0a6a3ed6ed46959ba",
+      "name": "滑块_语音音量",
+      "style": {
+        "fontSize": 18,
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "fade",
+          "durationMs": 320,
+          "delayMs": 350
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 160,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "bind": "voiceVolume",
+        "value": 80,
+        "showValue": true
+      },
+      "tab": {
+        "of": "settings-tabs",
+        "index": 0
+      }
+    },
+    {
+      "id": "text-card",
+      "type": "rect",
+      "rect": {
+        "x": 210,
+        "y": 314,
+        "w": 1500,
+        "h": 310
+      },
+      "anchor": "t",
+      "selectorId": "vui-4d79d2691276529e97a5ff6406516be5",
+      "name": "矩形_文本与播放卡片",
+      "style": {
+        "fill": "rgba(120,150,180,0.06)",
+        "radius": 12,
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "rise",
+          "durationMs": 340,
+          "delayMs": 80
+        },
+        "exit": {
+          "preset": "sink",
+          "durationMs": 200,
+          "delayMs": 0
+        }
+      },
+      "tab": {
+        "of": "settings-tabs",
+        "index": 1
+      }
+    },
+    {
+      "id": "text-title",
+      "type": "text",
+      "rect": {
+        "x": 250,
+        "y": 334,
+        "w": 240,
+        "h": 32
+      },
+      "anchor": "t",
+      "selectorId": "vui-3dfca0f947ea5528ac9b5c315deb2bde",
+      "name": "文字_文本与播放",
+      "style": {
+        "fontSize": 20,
+        "color": "#e8edf2",
+        "letterSpacing": 4,
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "fade",
+          "durationMs": 280,
+          "delayMs": 130
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 160,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "text": "文本与播放"
+      },
+      "tab": {
+        "of": "settings-tabs",
+        "index": 1
+      }
+    },
+    {
+      "id": "speed-label",
+      "type": "text",
+      "rect": {
+        "x": 250,
+        "y": 380,
+        "w": 320,
+        "h": 44
+      },
+      "anchor": "t",
+      "selectorId": "vui-da062ebf8c115f0d861623c6ce9be41e",
+      "name": "文字_文字速度",
+      "style": {
+        "fontSize": 18,
+        "color": "rgba(220,232,242,0.82)",
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "slide-left",
+          "durationMs": 300,
+          "delayMs": 180
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 160,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "text": "文字速度"
+      },
+      "tab": {
+        "of": "settings-tabs",
+        "index": 1
+      }
+    },
+    {
+      "id": "speed-slider",
+      "type": "slider",
+      "rect": {
+        "x": 630,
+        "y": 380,
+        "w": 1040,
+        "h": 44
+      },
+      "anchor": "t",
+      "selectorId": "vui-7843ca7363eb59768505dc62b234cb0d",
+      "name": "滑块_文字速度",
+      "style": {
+        "fontSize": 18,
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "fade",
+          "durationMs": 320,
+          "delayMs": 200
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 160,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "bind": "textSpeed",
+        "value": 50,
+        "showValue": true
+      },
+      "tab": {
+        "of": "settings-tabs",
+        "index": 1
+      }
+    },
+    {
+      "id": "auto-speed-label",
+      "type": "text",
+      "rect": {
+        "x": 250,
+        "y": 442,
+        "w": 320,
+        "h": 44
+      },
+      "anchor": "t",
+      "selectorId": "vui-84e9481c727b587e8fef7859a83453ac",
+      "name": "文字_自动模式速度",
+      "style": {
+        "fontSize": 18,
+        "color": "rgba(220,232,242,0.82)",
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "slide-left",
+          "durationMs": 300,
+          "delayMs": 230
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 160,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "text": "自动模式速度"
+      },
+      "tab": {
+        "of": "settings-tabs",
+        "index": 1
+      }
+    },
+    {
+      "id": "auto-speed-slider",
+      "type": "slider",
+      "rect": {
+        "x": 630,
+        "y": 442,
+        "w": 1040,
+        "h": 44
+      },
+      "anchor": "t",
+      "selectorId": "vui-a567db6ce7fc5eb4a85841e8d0c334e4",
+      "name": "滑块_自动模式速度",
+      "style": {
+        "fontSize": 18,
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "fade",
+          "durationMs": 320,
+          "delayMs": 250
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 160,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "bind": "autoModeTextSpeed",
+        "value": 50,
+        "showValue": true
+      },
+      "tab": {
+        "of": "settings-tabs",
+        "index": 1
+      }
+    },
+    {
+      "id": "skip-label",
+      "type": "text",
+      "rect": {
+        "x": 250,
+        "y": 504,
+        "w": 320,
+        "h": 44
+      },
+      "anchor": "t",
+      "selectorId": "vui-51a6a37b1d7c54698b4ebf4d4536bbd5",
+      "name": "文字_跳过模式",
+      "style": {
+        "fontSize": 18,
+        "color": "rgba(220,232,242,0.82)",
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "slide-left",
+          "durationMs": 300,
+          "delayMs": 280
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 160,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "text": "跳过模式"
+      },
+      "tab": {
+        "of": "settings-tabs",
+        "index": 1
+      }
+    },
+    {
+      "id": "skip-select",
+      "type": "select",
+      "rect": {
+        "x": 630,
+        "y": 502,
+        "w": 320,
+        "h": 48
+      },
+      "anchor": "t",
+      "selectorId": "vui-6e8fce1e6c255b47bf38316c7b57b870",
+      "name": "下拉_跳过模式",
+      "style": {
+        "fontSize": 18,
+        "color": "#e8edf2",
+        "radius": 6,
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "fade",
+          "durationMs": 320,
+          "delayMs": 300
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 160,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "options": [
+          "仅跳过已读",
+          "跳过全部"
+        ],
+        "value": 0,
+        "bind": "skipMode"
+      },
+      "tab": {
+        "of": "settings-tabs",
+        "index": 1
+      }
+    },
+    {
+      "id": "stopvoice-label",
+      "type": "text",
+      "rect": {
+        "x": 250,
+        "y": 562,
+        "w": 320,
+        "h": 44
+      },
+      "anchor": "t",
+      "selectorId": "vui-6a3fb8f5a6b754e88562b7e6cda73292",
+      "name": "文字_下句中断语音",
+      "style": {
+        "fontSize": 18,
+        "color": "rgba(220,232,242,0.82)",
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "slide-left",
+          "durationMs": 300,
+          "delayMs": 330
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 160,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "text": "下句中断语音"
+      },
+      "tab": {
+        "of": "settings-tabs",
+        "index": 1
+      }
+    },
+    {
+      "id": "stopvoice-switch",
+      "type": "switch",
+      "rect": {
+        "x": 630,
+        "y": 560,
+        "w": 96,
+        "h": 48
+      },
+      "anchor": "t",
+      "selectorId": "vui-21b95ca1809d51ff861de3a506d71d45",
+      "name": "开关_下句中断语音",
+      "style": {
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "scale",
+          "durationMs": 280,
+          "delayMs": 350
+        },
+        "exit": {
+          "preset": "shrink",
+          "durationMs": 160,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "bind": "stopVoiceOnNextDialogue",
+        "value": true
+      },
+      "tab": {
+        "of": "settings-tabs",
+        "index": 1
+      }
+    },
+    {
+      "id": "display-card",
+      "type": "rect",
+      "rect": {
+        "x": 210,
+        "y": 314,
+        "w": 1500,
+        "h": 120
+      },
+      "anchor": "t",
+      "selectorId": "vui-2a0da73ac0ad5721af08d265d3180b5d",
+      "name": "矩形_显示卡片",
+      "refId": "display-card",
+      "style": {
+        "fill": "rgba(120,150,180,0.06)",
+        "radius": 12,
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "rise",
+          "durationMs": 340,
+          "delayMs": 80
+        },
+        "exit": {
+          "preset": "sink",
+          "durationMs": 200,
+          "delayMs": 0
+        }
+      },
+      "tab": {
+        "of": "settings-tabs",
+        "index": 2
+      }
+    },
+    {
+      "id": "display-title",
+      "type": "text",
+      "rect": {
+        "x": 250,
+        "y": 332,
+        "w": 200,
+        "h": 30
+      },
+      "anchor": "t",
+      "selectorId": "vui-058a6fc1312e50be96840d0aba018c06",
+      "name": "文字_显示",
+      "refId": "display-title",
+      "style": {
+        "fontSize": 20,
+        "color": "#e8edf2",
+        "letterSpacing": 4,
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "fade",
+          "durationMs": 280,
+          "delayMs": 130
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 160,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "text": "显示"
+      },
+      "tab": {
+        "of": "settings-tabs",
+        "index": 2
+      }
+    },
+    {
+      "id": "display-label",
+      "type": "text",
+      "rect": {
+        "x": 250,
+        "y": 376,
+        "w": 320,
+        "h": 44
+      },
+      "anchor": "t",
+      "selectorId": "vui-834acfac757558a499404ea9a983f47a",
+      "name": "文字_全屏",
+      "refId": "display-label",
+      "style": {
+        "fontSize": 18,
+        "color": "rgba(220,232,242,0.82)",
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "slide-left",
+          "durationMs": 300,
+          "delayMs": 180
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 160,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "text": "全屏"
+      },
+      "tab": {
+        "of": "settings-tabs",
+        "index": 2
+      }
+    },
+    {
+      "id": "display-switch",
+      "type": "switch",
+      "rect": {
+        "x": 630,
+        "y": 374,
+        "w": 96,
+        "h": 48
+      },
+      "anchor": "t",
+      "selectorId": "vui-9217ba74e1de5bfdb196ce308e62203a",
+      "name": "开关_全屏",
+      "refId": "display-switch",
+      "style": {
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "scale",
+          "durationMs": 280,
+          "delayMs": 200
+        },
+        "exit": {
+          "preset": "shrink",
+          "durationMs": 160,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "bind": "fullscreen",
+        "value": false
+      },
+      "tab": {
+        "of": "settings-tabs",
+        "index": 2
+      }
+    },
+    {
+      "id": "language-card",
+      "type": "rect",
+      "rect": {
+        "x": 210,
+        "y": 446,
+        "w": 1500,
+        "h": 80
+      },
+      "anchor": "t",
+      "selectorId": "vui-9324dbb43a385c52a7fb840fcc081ba7",
+      "name": "矩形_语言卡片",
+      "refId": "language-card",
+      "style": {
+        "fill": "rgba(120,150,180,0.06)",
+        "radius": 12,
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "rise",
+          "durationMs": 340,
+          "delayMs": 120
+        },
+        "exit": {
+          "preset": "sink",
+          "durationMs": 200,
+          "delayMs": 0
+        }
+      },
+      "visibleIf": {
+        "logic": "all",
+        "conditions": [
+          {
+            "source": "game",
+            "target": "可选语言数",
+            "valueType": "number",
+            "operator": "gt",
+            "value": 1
+          }
+        ]
+      },
+      "tab": {
+        "of": "settings-tabs",
+        "index": 2
+      }
+    },
+    {
+      "id": "language-label",
+      "type": "text",
+      "rect": {
+        "x": 250,
+        "y": 464,
+        "w": 320,
+        "h": 44
+      },
+      "anchor": "t",
+      "selectorId": "vui-b5b676b1daf753e581f08effd027fe8f",
+      "name": "文字_语言",
+      "refId": "language-label",
+      "style": {
+        "fontSize": 18,
+        "color": "rgba(220,232,242,0.82)",
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "slide-left",
+          "durationMs": 300,
+          "delayMs": 220
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 160,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "text": "语言 Language"
+      },
+      "visibleIf": {
+        "logic": "all",
+        "conditions": [
+          {
+            "source": "game",
+            "target": "可选语言数",
+            "valueType": "number",
+            "operator": "gt",
+            "value": 1
+          }
+        ]
+      },
+      "tab": {
+        "of": "settings-tabs",
+        "index": 2
+      }
+    },
+    {
+      "id": "language-select",
+      "type": "select",
+      "rect": {
+        "x": 630,
+        "y": 462,
+        "w": 320,
+        "h": 48
+      },
+      "anchor": "t",
+      "selectorId": "vui-1ca7e21c194f546ba59e8973fdab2ac6",
+      "name": "下拉_游戏显示语言",
+      "refId": "language-select",
+      "style": {
+        "fontSize": 18,
+        "color": "#e8edf2",
+        "radius": 6,
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "fade",
+          "durationMs": 320,
+          "delayMs": 240
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 160,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "bind": "gameLanguage"
+      },
+      "visibleIf": {
+        "logic": "all",
+        "conditions": [
+          {
+            "source": "game",
+            "target": "可选语言数",
+            "valueType": "number",
+            "operator": "gt",
+            "value": 1
+          }
+        ]
+      },
+      "tab": {
+        "of": "settings-tabs",
+        "index": 2
+      }
+    },
+    {
+      "id": "voice-card",
+      "type": "rect",
+      "rect": {
+        "x": 210,
+        "y": 538,
+        "w": 1500,
+        "h": 80
+      },
+      "anchor": "t",
+      "selectorId": "vui-fc4441c42d835fb29b4e4535d954d4b1",
+      "name": "矩形_配音卡片",
+      "refId": "voice-card",
+      "style": {
+        "fill": "rgba(120,150,180,0.06)",
+        "radius": 12,
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "rise",
+          "durationMs": 340,
+          "delayMs": 160
+        },
+        "exit": {
+          "preset": "sink",
+          "durationMs": 200,
+          "delayMs": 0
+        }
+      },
+      "visibleIf": {
+        "logic": "all",
+        "conditions": [
+          {
+            "source": "game",
+            "target": "可选配音语言数",
+            "valueType": "number",
+            "operator": "gt",
+            "value": 1
+          }
+        ]
+      },
+      "tab": {
+        "of": "settings-tabs",
+        "index": 2
+      }
+    },
+    {
+      "id": "voice-label",
+      "type": "text",
+      "rect": {
+        "x": 250,
+        "y": 556,
+        "w": 320,
+        "h": 44
+      },
+      "anchor": "t",
+      "selectorId": "vui-b5fbaeebca795727af99a018b9e1fe18",
+      "name": "文字_配音",
+      "refId": "voice-label",
+      "style": {
+        "fontSize": 18,
+        "color": "rgba(220,232,242,0.82)",
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "slide-left",
+          "durationMs": 300,
+          "delayMs": 260
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 160,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "text": "配音 Voice"
+      },
+      "visibleIf": {
+        "logic": "all",
+        "conditions": [
+          {
+            "source": "game",
+            "target": "可选配音语言数",
+            "valueType": "number",
+            "operator": "gt",
+            "value": 1
+          }
+        ]
+      },
+      "tab": {
+        "of": "settings-tabs",
+        "index": 2
+      }
+    },
+    {
+      "id": "voice-select",
+      "type": "select",
+      "rect": {
+        "x": 630,
+        "y": 554,
+        "w": 320,
+        "h": 48
+      },
+      "anchor": "t",
+      "selectorId": "vui-90b59abcfd355f7fa66340ae0478cbb7",
+      "name": "下拉_配音语言",
+      "refId": "voice-select",
+      "style": {
+        "fontSize": 18,
+        "color": "#e8edf2",
+        "radius": 6,
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "fade",
+          "durationMs": 320,
+          "delayMs": 280
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 160,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "bind": "voiceLanguage"
+      },
+      "visibleIf": {
+        "logic": "all",
+        "conditions": [
+          {
+            "source": "game",
+            "target": "可选配音语言数",
+            "valueType": "number",
+            "operator": "gt",
+            "value": 1
+          }
+        ]
+      },
+      "tab": {
+        "of": "settings-tabs",
+        "index": 2
+      }
+    },
+    {
+      "id": "reset-btn",
+      "type": "button",
+      "rect": {
+        "x": 210,
+        "y": 1014,
+        "w": 168,
+        "h": 52
+      },
+      "anchor": "b",
+      "selectorId": "vui-4a3e4bd8c55c5a98b42ab08efe74a583",
+      "name": "按钮_恢复默认",
+      "refId": "reset-btn",
+      "style": {
+        "fontSize": 18,
+        "color": "rgba(220,232,242,0.85)",
+        "fill": "rgba(120,150,180,0.06)",
+        "borderColor": "rgba(220,232,242,0.25)",
+        "borderWidth": 1,
+        "radius": 6,
+        "letterSpacing": 4,
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "scale",
+          "durationMs": 300,
+          "delayMs": 300
+        },
+        "exit": {
+          "preset": "shrink",
+          "durationMs": 180,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "text": "恢复默认"
+      },
+      "events": {
+        "onClick": {
+          "type": "config.reset"
+        }
+      }
+    },
+    {
+      "id": "button-mrvvgpma-1",
+      "type": "button",
+      "rect": {
+        "x": 1350,
+        "y": 1014,
+        "w": 168,
+        "h": 52
+      },
+      "anchor": "b",
+      "selectorId": "vui-984ee9d0963352a7a2c10a547b090862",
+      "name": "按钮_退出游戏",
+      "style": {
+        "fontSize": 18,
+        "color": "rgba(220,232,242,0.85)",
+        "fill": "rgba(120,150,180,0.06)",
+        "borderColor": "rgba(220,232,242,0.25)",
+        "borderWidth": 1,
+        "radius": 6,
+        "letterSpacing": 4,
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "scale",
+          "durationMs": 300,
+          "delayMs": 300
+        },
+        "exit": {
+          "preset": "shrink",
+          "durationMs": 180,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "text": "退出游戏"
+      },
+      "events": {
+        "onClick": {
+          "type": "system.exit"
+        }
+      }
+    },
+    {
+      "id": "button-mrvvhi2h-2",
+      "type": "button",
+      "rect": {
+        "x": 1542,
+        "y": 1014,
+        "w": 168,
+        "h": 52
+      },
+      "anchor": "b",
+      "selectorId": "vui-f382d3fbff18595c9a8e57afb3a095eb",
+      "name": "按钮_返回标题",
+      "style": {
+        "fontSize": 18,
+        "color": "rgba(220,232,242,0.85)",
+        "fill": "rgba(120,150,180,0.06)",
+        "borderColor": "rgba(220,232,242,0.25)",
+        "borderWidth": 1,
+        "radius": 6,
+        "letterSpacing": 4,
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "scale",
+          "durationMs": 300,
+          "delayMs": 300
+        },
+        "exit": {
+          "preset": "shrink",
+          "durationMs": 180,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "text": "返回标题画面"
+      },
+      "events": {
+        "onClick": {
+          "type": "system.openSlot",
+          "slot": "title"
+        }
+      }
+    }
+  ],
+  "name": "系统设置"
+}

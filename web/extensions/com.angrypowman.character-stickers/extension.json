@@ -1,0 +1,11 @@
+{
+  "id": "com.angrypowman.character-stickers",
+  "name": "立绘表情贴图",
+  "author": "愤怒的泡面",
+  "version": "0.1.0",
+  "entry": "dist/index.mjs",
+  "hasProgram": true,
+  "sdkVersion": "^2.6.0-beta.1",
+  "description": "为立绘添加表情贴图，支持素材自选、位置微调、动效音效和整套预设。",
+  "permissions": []
+}

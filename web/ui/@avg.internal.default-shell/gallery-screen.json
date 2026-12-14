@@ -1,0 +1,2117 @@
+{
+  "version": 2,
+  "canvas": {
+    "width": 1920,
+    "height": 1080
+  },
+  "elements": [
+    {
+      "id": "mask",
+      "type": "rect",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "anchor": "c",
+      "selectorId": "vui-07ee71a60ae9552b80ff3d37f88f4bc1",
+      "name": "遮罩",
+      "style": {
+        "fill": "rgba(7, 10, 8, 0.94)",
+        "radius": 0,
+        "backdropBlur": 28,
+        "opacity": 100,
+        "customCss": ""
+      },
+      "animation": {
+        "enter": {
+          "preset": "fade",
+          "durationMs": 420,
+          "delayMs": 0
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 220,
+          "delayMs": 80
+        }
+      }
+    },
+    {
+      "id": "grid-overlay",
+      "type": "rect",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "anchor": "c",
+      "selectorId": "vui-da3e64f03730518285d87ef8d694faf3",
+      "name": "装饰_坐标网格",
+      "style": {
+        "fill": "transparent",
+        "radius": 0,
+        "opacity": 100,
+        "customCss": " background-size: 64px 64px; "
+      },
+      "animation": {
+        "enter": {
+          "preset": "fade",
+          "durationMs": 520,
+          "delayMs": 40
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 160,
+          "delayMs": 40
+        }
+      }
+    },
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "rect": {
+        "x": 104,
+        "y": 72,
+        "w": 680,
+        "h": 24
+      },
+      "anchor": "tl",
+      "selectorId": "vui-0d018dd5824e5861822749cfd083d3bb",
+      "name": "文字_档案编号",
+      "style": {
+        "fontSize": 13,
+        "color": "#e3a64b",
+        "letterSpacing": 5,
+        "fontWeight": 700,
+        "fontFamily": "\"JetBrains Mono\", \"SF Mono\", \"Menlo\", monospace",
+        "opacity": 100,
+        "customCss": "text-transform: uppercase; text-shadow: 0 0 14px rgba(227,166,75,0.25);"
+      },
+      "animation": {
+        "enter": {
+          "preset": "slide-left",
+          "durationMs": 360,
+          "delayMs": 70
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 140,
+          "delayMs": 40
+        }
+      },
+      "props": {
+        "text": "ARCHIVE 03 / RECOVERED MATERIALS"
+      }
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "rect": {
+        "x": 100,
+        "y": 102,
+        "w": 820,
+        "h": 72
+      },
+      "anchor": "tl",
+      "selectorId": "vui-8eb71ba161df5f2ea9c548f32d9e89a1",
+      "name": "文字_鉴赏档案库",
+      "style": {
+        "fontSize": 50,
+        "color": "#e7e7da",
+        "letterSpacing": 2,
+        "fontWeight": 760,
+        "fontFamily": "\"M PLUS Rounded 1c\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "opacity": 100,
+        "customCss": "text-shadow: 0 4px 26px rgba(0,0,0,0.6);"
+      },
+      "animation": {
+        "enter": {
+          "preset": "rise",
+          "durationMs": 440,
+          "delayMs": 105
+        },
+        "exit": {
+          "preset": "sink",
+          "durationMs": 200,
+          "delayMs": 20
+        }
+      },
+      "props": {
+        "text": "鉴赏档案库"
+      }
+    },
+    {
+      "id": "status",
+      "type": "text",
+      "rect": {
+        "x": 1270,
+        "y": 86,
+        "w": 470,
+        "h": 56
+      },
+      "anchor": "tr",
+      "selectorId": "vui-fcbe340e717f56d6886d13708b997d36",
+      "name": "文字_终端状态",
+      "style": {
+        "fontSize": 11,
+        "color": "rgba(215,218,202,0.52)",
+        "letterSpacing": 3,
+        "textAlign": "right",
+        "fontFamily": "\"JetBrains Mono\", \"SF Mono\", monospace",
+        "opacity": 100,
+        "customCss": "line-height: 1.8;"
+      },
+      "animation": {
+        "enter": {
+          "preset": "fade",
+          "durationMs": 380,
+          "delayMs": 170
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 140,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "text": "TERMINAL ONLINE  ●\nCLEARANCE / SURVIVOR"
+      }
+    },
+    {
+      "id": "close-btn",
+      "type": "button",
+      "rect": {
+        "x": 1760,
+        "y": 84,
+        "w": 52,
+        "h": 52
+      },
+      "anchor": "tr",
+      "selectorId": "vui-0b36f787f892513fb63bcdf3c0156b67",
+      "name": "按钮_关闭当前界面",
+      "style": {
+        "fontSize": 21,
+        "color": "#e3a64b",
+        "fill": "rgba(227,166,75,0.055)",
+        "borderColor": "rgba(227,166,75,0.32)",
+        "borderWidth": 1,
+        "radius": 4,
+        "opacity": 100,
+        "customCss": "box-shadow: inset 0 0 0 3px rgba(7,10,8,0.8), 0 8px 24px rgba(0,0,0,0.4); transition: background .16s, border-color .16s, transform .16s; &:hover { background: rgba(227,166,75,0.14); border-color: rgba(227,166,75,0.75); transform: rotate(90deg); }"
+      },
+      "animation": {
+        "enter": {
+          "preset": "scale",
+          "durationMs": 300,
+          "delayMs": 190
+        },
+        "exit": {
+          "preset": "shrink",
+          "durationMs": 160,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "text": "×"
+      },
+      "events": {
+        "onClick": {
+          "type": "ui.close"
+        }
+      }
+    },
+    {
+      "id": "gallery-tabs",
+      "type": "tabs",
+      "rect": {
+        "x": 100,
+        "y": 190,
+        "w": 1040,
+        "h": 64
+      },
+      "anchor": "t",
+      "selectorId": "vui-da885dd0738c5f07a8a3a47ec5de12aa",
+      "name": "页签_CG音乐片段",
+      "style": {
+        "fontSize": 17,
+        "color": "#f0eadb",
+        "borderColor": "#e3a64b",
+        "letterSpacing": 3,
+        "radius": 0,
+        "opacity": 100,
+        "customCss": "& [data-visual-ui-tabs-bar] { border-bottom-color: rgba(227,166,75,0.18) !important; }"
+      },
+      "animation": {
+        "enter": {
+          "preset": "slide-left",
+          "durationMs": 420,
+          "delayMs": 180
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 180,
+          "delayMs": 20
+        }
+      },
+      "props": {
+        "tabs": [
+          "影像档案",
+          "音频信号",
+          "剧情记录"
+        ],
+        "activeIndex": 0,
+        "inactiveColor": "rgba(240,234,219,0.55)",
+        "gap": 6
+      }
+    },
+    {
+      "id": "tab-hint",
+      "type": "text",
+      "rect": {
+        "x": 1260,
+        "y": 211,
+        "w": 550,
+        "h": 28
+      },
+      "anchor": "tr",
+      "selectorId": "vui-4ef33599f5305405a6e1d052d6576dbd",
+      "name": "文字_页签提示",
+      "style": {
+        "fontSize": 10,
+        "color": "rgba(209,213,197,0.4)",
+        "letterSpacing": 3,
+        "textAlign": "right",
+        "fontFamily": "\"JetBrains Mono\", monospace",
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "fade",
+          "durationMs": 320,
+          "delayMs": 240
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 140,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "text": "SELECT ARCHIVE TYPE / 点击页签切换鉴赏模式"
+      }
+    },
+    {
+      "id": "cg-gallery",
+      "type": "cg-gallery",
+      "rect": {
+        "x": 100,
+        "y": 290,
+        "w": 1712,
+        "h": 676
+      },
+      "anchor": "c",
+      "selectorId": "vui-caf2c0b761575a639c4a87ad775de172",
+      "name": "智能组件_CG鉴赏",
+      "style": {
+        "radius": 6,
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "rise",
+          "durationMs": 520,
+          "delayMs": 240
+        },
+        "exit": {
+          "preset": "sink",
+          "durationMs": 240,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "sharedSource": "ext:avg.internal.default-shell.unlockedShared",
+        "slotSource": "ext:avg.internal.default-shell.unlockedSlot",
+        "cols": 4,
+        "rows": 2,
+        "gap": 20,
+        "emptyText": "尚未回收任何影像档案",
+        "accentColor": "#e3a64b"
+      },
+      "tab": {
+        "of": "gallery-tabs",
+        "index": 0
+      },
+      "children": [
+        {
+          "id": "group-mxly3uc3-4179",
+          "type": "group",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 320,
+            "h": 210
+          },
+          "anchor": "c",
+          "selectorId": "vui-7d26bdaa8fc84c298ae21180d29cc9cc",
+          "name": "CG 卡片模板",
+          "style": {
+            "opacity": 100
+          },
+          "props": {
+            "__smartTemplateKind": "cg-item",
+            "__smartTemplateAppearance": "dark",
+            "__smartTemplateSchema": 2
+          },
+          "events": {},
+          "children": [
+            {
+              "id": "rect-mxly3uc3-4180",
+              "type": "rect",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "w": 320,
+                "h": 210
+              },
+              "anchor": "c",
+              "selectorId": "vui-efe674b120594adeae33dd85593fc768",
+              "name": "卡片背景",
+              "style": {
+                "fill": "rgba(7, 12, 18, 0.54)",
+                "borderColor": "rgba(150, 180, 210, 0.14)",
+                "borderWidth": 1,
+                "radius": 10,
+                "opacity": 100
+              },
+              "props": {
+                "__smartTemplateRole": "surface"
+              },
+              "events": {}
+            },
+            {
+              "id": "cg-album-mxly3uc3-4181",
+              "type": "cg-album",
+              "rect": {
+                "x": 1,
+                "y": 1,
+                "w": 318,
+                "h": 208
+              },
+              "anchor": "c",
+              "selectorId": "vui-838e5a07f1e54659a9ae0bafc7ea8113",
+              "name": "CG 图片",
+              "style": {
+                "radius": 9,
+                "opacity": 100
+              },
+              "props": {
+                "fit": "cover",
+                "__smartTemplateRole": "cg-image"
+              },
+              "events": {}
+            },
+            {
+              "id": "text-mxly3uc3-4182",
+              "type": "text",
+              "rect": {
+                "x": 14,
+                "y": 14,
+                "w": 86,
+                "h": 24
+              },
+              "anchor": "c",
+              "selectorId": "vui-a7b88b8c6777416b90b6e40373f16193",
+              "name": "CG 序号",
+              "style": {
+                "fontSize": 12,
+                "color": "#e3a64b",
+                "textAlign": "left",
+                "opacity": 100
+              },
+              "props": {
+                "text": "IMG-{{item.index}}",
+                "__smartTemplateRole": "cg-index"
+              },
+              "events": {}
+            },
+            {
+              "id": "text-mxly3uc3-4183",
+              "type": "text",
+              "rect": {
+                "x": 18,
+                "y": 166,
+                "w": 284,
+                "h": 30
+              },
+              "anchor": "c",
+              "selectorId": "vui-5290fa7de1a2453d8660e31587a552b6",
+              "name": "CG 标题",
+              "style": {
+                "fontSize": 16,
+                "fontWeight": 650,
+                "color": "#e8edf2",
+                "textAlign": "left",
+                "opacity": 100
+              },
+              "props": {
+                "text": "{{item.title}}",
+                "__smartTemplateRole": "cg-title"
+              },
+              "events": {}
+            }
+          ]
+        },
+        {
+          "id": "group-mxly3uc3-4184",
+          "type": "group",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 960,
+            "h": 600
+          },
+          "anchor": "c",
+          "selectorId": "vui-e0fcd7a76a0f4c0fbacc776a4cf2b63e",
+          "name": "CG 大图模板",
+          "style": {
+            "opacity": 100
+          },
+          "props": {
+            "__smartTemplateKind": "cg-detail",
+            "__smartTemplateAppearance": "dark",
+            "__smartTemplateSchema": 2
+          },
+          "events": {},
+          "children": [
+            {
+              "id": "rect-mxly3uc3-4185",
+              "type": "rect",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "w": 960,
+                "h": 600
+              },
+              "anchor": "c",
+              "selectorId": "vui-b0b06ce1974f47f5811838ff7ca2a3f9",
+              "name": "大图背景",
+              "style": {
+                "fill": "rgba(4,8,14,.96)",
+                "borderColor": "rgba(150, 180, 210, 0.14)",
+                "borderWidth": 1,
+                "radius": 0,
+                "opacity": 100
+              },
+              "props": {
+                "__smartTemplateRole": "surface"
+              },
+              "events": {}
+            },
+            {
+              "id": "cg-album-mxly3uc3-4186",
+              "type": "cg-album",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "w": 960,
+                "h": 600
+              },
+              "anchor": "c",
+              "selectorId": "vui-976b99a18a8848af9eb0cb03535ef61d",
+              "name": "CG 大图",
+              "style": {
+                "radius": 0,
+                "opacity": 100
+              },
+              "props": {
+                "fit": "contain",
+                "__smartTemplateRole": "cg-detail-image"
+              },
+              "events": {}
+            },
+            {
+              "id": "text-mxly3uc3-4187",
+              "type": "text",
+              "rect": {
+                "x": 40,
+                "y": 535,
+                "w": 760,
+                "h": 43
+              },
+              "anchor": "c",
+              "selectorId": "vui-b11630ab4e664e4785cbfa97ac52709d",
+              "name": "大图标题",
+              "style": {
+                "fontSize": 20,
+                "fontWeight": 650,
+                "color": "#e8edf2",
+                "textAlign": "left",
+                "opacity": 100
+              },
+              "props": {
+                "text": "{{item.title}}",
+                "__smartTemplateRole": "cg-detail-title"
+              },
+              "events": {}
+            },
+            {
+              "id": "button-mxly3uc3-4188",
+              "type": "button",
+              "rect": {
+                "x": 908,
+                "y": 12,
+                "w": 43,
+                "h": 40
+              },
+              "anchor": "c",
+              "selectorId": "vui-15a8173a405b48afae221fc885491a67",
+              "name": "关闭按钮",
+              "style": {
+                "fill": "rgba(7, 12, 18, 0.54)",
+                "borderColor": "rgba(150, 180, 210, 0.14)",
+                "borderWidth": 1,
+                "radius": 10,
+                "opacity": 100,
+                "fontSize": 22,
+                "color": "#e8edf2",
+                "fontWeight": 700,
+                "letterSpacing": 0,
+                "customCss": "transition: transform .12s ease;\n&:hover { transform: scale(1.05); }\n&:active { transform: scale(0.95); }"
+              },
+              "props": {
+                "text": "x",
+                "__smartTemplateRole": "cg-detail-close"
+              },
+              "events": {}
+            }
+          ]
+        },
+        {
+          "id": "group-mxly3uc3-4191",
+          "type": "group",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 180,
+            "h": 36
+          },
+          "anchor": "c",
+          "selectorId": "vui-35c713bf18b24d109e45853ee27de6fa",
+          "name": "分页模板",
+          "style": {
+            "opacity": 100
+          },
+          "props": {
+            "__smartTemplateKind": "cg-pagination",
+            "__smartTemplateAppearance": "dark",
+            "__smartTemplateSchema": 1
+          },
+          "events": {},
+          "children": [
+            {
+              "id": "button-mxly3uc3-4192",
+              "type": "button",
+              "rect": {
+                "x": 0,
+                "y": 3,
+                "w": 36,
+                "h": 30
+              },
+              "anchor": "c",
+              "selectorId": "vui-daa7b6a06a7d411bb9e13cbbe9ab5236",
+              "name": "上一页按钮",
+              "style": {
+                "fill": "rgba(255,255,255,0.035)",
+                "borderColor": "rgba(150,180,210,0.16)",
+                "borderWidth": 1,
+                "radius": 7,
+                "fontSize": 18,
+                "color": "rgba(220,232,242,0.85)",
+                "opacity": 100
+              },
+              "props": {
+                "text": "‹",
+                "__smartTemplateRole": "pagination-previous"
+              },
+              "events": {}
+            },
+            {
+              "id": "text-mxly3uc3-4193",
+              "type": "text",
+              "rect": {
+                "x": 54,
+                "y": 4,
+                "w": 72,
+                "h": 28
+              },
+              "anchor": "c",
+              "selectorId": "vui-ec35061e7eab40fda4b774163206d0c4",
+              "name": "页码",
+              "style": {
+                "fontSize": 13,
+                "color": "rgba(245,245,247,0.7)",
+                "letterSpacing": 2,
+                "textAlign": "center",
+                "opacity": 100
+              },
+              "props": {
+                "text": "{{pagination.current}} / {{pagination.total}}",
+                "__smartTemplateRole": "pagination-label"
+              },
+              "events": {}
+            },
+            {
+              "id": "button-mxly3uc3-4194",
+              "type": "button",
+              "rect": {
+                "x": 144,
+                "y": 3,
+                "w": 36,
+                "h": 30
+              },
+              "anchor": "c",
+              "selectorId": "vui-0dbe82dc507d4994991b1a589c42cb82",
+              "name": "下一页按钮",
+              "style": {
+                "fill": "rgba(255,255,255,0.035)",
+                "borderColor": "rgba(150,180,210,0.16)",
+                "borderWidth": 1,
+                "radius": 7,
+                "fontSize": 18,
+                "color": "rgba(220,232,242,0.85)",
+                "opacity": 100
+              },
+              "props": {
+                "text": "›",
+                "__smartTemplateRole": "pagination-next"
+              },
+              "events": {}
+            }
+          ]
+        },
+        {
+          "id": "group-mxly3uc3-4195",
+          "type": "group",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 24,
+            "h": 360
+          },
+          "anchor": "c",
+          "selectorId": "vui-32b1546290944840b33aa392289c1942",
+          "name": "滚动条模板",
+          "style": {
+            "opacity": 100
+          },
+          "props": {
+            "__smartTemplateKind": "cg-scrollbar",
+            "__smartTemplateAppearance": "dark",
+            "__smartTemplateSchema": 1
+          },
+          "events": {},
+          "children": [
+            {
+              "id": "rect-mxly3uc3-4196",
+              "type": "rect",
+              "rect": {
+                "x": 8,
+                "y": 4,
+                "w": 8,
+                "h": 352
+              },
+              "anchor": "c",
+              "selectorId": "vui-2f7e346b8fca490b95ae196941a64b4a",
+              "name": "滚动条轨道",
+              "style": {
+                "fill": "rgba(150,180,210,0.12)",
+                "borderColor": "rgba(150,180,210,0.16)",
+                "borderWidth": 1,
+                "radius": 999,
+                "opacity": 100
+              },
+              "props": {
+                "__smartTemplateRole": "scrollbar-track"
+              },
+              "events": {}
+            },
+            {
+              "id": "rect-mxly3uc3-4197",
+              "type": "rect",
+              "rect": {
+                "x": 6,
+                "y": 4,
+                "w": 12,
+                "h": 72
+              },
+              "anchor": "c",
+              "selectorId": "vui-ba16ac2126684ee2b82828fa69f73092",
+              "name": "滚动滑块",
+              "style": {
+                "fill": "rgba(220,232,242,0.72)",
+                "radius": 999,
+                "opacity": 100
+              },
+              "props": {
+                "__smartTemplateRole": "scrollbar-thumb"
+              },
+              "events": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "music-gallery",
+      "type": "music-gallery",
+      "rect": {
+        "x": 100,
+        "y": 286,
+        "w": 1712,
+        "h": 680
+      },
+      "anchor": "c",
+      "selectorId": "vui-57eaa4c6d2cd5c14b3a2f81e67ec7b24",
+      "name": "智能组件_音乐鉴赏",
+      "style": {
+        "radius": 6,
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "rise",
+          "durationMs": 520,
+          "delayMs": 240
+        },
+        "exit": {
+          "preset": "sink",
+          "durationMs": 240,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "sharedSource": "ext:avg.internal.default-shell.unlockedMusicShared",
+        "slotSource": "ext:avg.internal.default-shell.unlockedMusicSlot",
+        "emptyText": "尚未截获任何音频信号",
+        "accentColor": "#e3a64b",
+        "showArtist": true,
+        "showDescription": true
+      },
+      "tab": {
+        "of": "gallery-tabs",
+        "index": 1
+      },
+      "children": [
+        {
+          "id": "group-mxly3uc3-4198",
+          "type": "group",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 560,
+            "h": 72
+          },
+          "anchor": "c",
+          "selectorId": "vui-474ea28f870c4bf784bbb83b7d225dbe",
+          "name": "曲目模板",
+          "style": {
+            "opacity": 100
+          },
+          "props": {
+            "__smartTemplateKind": "music-item",
+            "__smartTemplateAppearance": "dark",
+            "__smartTemplateSchema": 1
+          },
+          "events": {},
+          "children": [
+            {
+              "id": "rect-mxly3uc3-4199",
+              "type": "rect",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "w": 560,
+                "h": 72
+              },
+              "anchor": "c",
+              "selectorId": "vui-69e4ac62436c4622b9d152770aca927d",
+              "name": "曲目背景",
+              "style": {
+                "fill": "rgba(7, 12, 18, 0.54)",
+                "borderColor": "rgba(150, 180, 210, 0.14)",
+                "borderWidth": 1,
+                "radius": 10,
+                "opacity": 100
+              },
+              "props": {
+                "__smartTemplateRole": "surface"
+              },
+              "events": {}
+            },
+            {
+              "id": "text-mxly3uc3-4200",
+              "type": "text",
+              "rect": {
+                "x": 16,
+                "y": 18,
+                "w": 42,
+                "h": 30
+              },
+              "anchor": "c",
+              "selectorId": "vui-280291e95fbd4aaba4328d7b83daacbf",
+              "name": "曲目序号",
+              "style": {
+                "fontSize": 13,
+                "color": "rgba(232,237,242,0.52)",
+                "textAlign": "center",
+                "opacity": 100
+              },
+              "props": {
+                "text": "{{track.index}}",
+                "__smartTemplateRole": "track-index"
+              },
+              "events": {}
+            },
+            {
+              "id": "text-mxly3uc3-4201",
+              "type": "text",
+              "rect": {
+                "x": 72,
+                "y": 10,
+                "w": 390,
+                "h": 28
+              },
+              "anchor": "c",
+              "selectorId": "vui-fa0d95d77bce4cc58885c11d65b3cb3f",
+              "name": "曲目名称",
+              "style": {
+                "fontSize": 16,
+                "fontWeight": 650,
+                "color": "#e8edf2",
+                "textAlign": "left",
+                "opacity": 100
+              },
+              "props": {
+                "text": "{{track.title}}",
+                "__smartTemplateRole": "track-title"
+              },
+              "events": {}
+            },
+            {
+              "id": "text-mxly3uc3-4202",
+              "type": "text",
+              "rect": {
+                "x": 72,
+                "y": 40,
+                "w": 390,
+                "h": 20
+              },
+              "anchor": "c",
+              "selectorId": "vui-4d95b3e6cf164133841611ac62b93b67",
+              "name": "艺术家",
+              "style": {
+                "fontSize": 12,
+                "color": "rgba(232,237,242,0.52)",
+                "textAlign": "left",
+                "opacity": 100
+              },
+              "props": {
+                "text": "{{track.artist}}",
+                "__smartTemplateRole": "track-artist"
+              },
+              "events": {}
+            },
+            {
+              "id": "text-mxly3uc3-4203",
+              "type": "text",
+              "rect": {
+                "x": 478,
+                "y": 18,
+                "w": 66,
+                "h": 30
+              },
+              "anchor": "c",
+              "selectorId": "vui-adc58441e16a4fe4b940268d556d468a",
+              "name": "播放状态",
+              "style": {
+                "fontSize": 12,
+                "color": "#e3a64b",
+                "textAlign": "center",
+                "opacity": 100
+              },
+              "props": {
+                "text": "{{track.status}}",
+                "__smartTemplateRole": "track-status"
+              },
+              "events": {}
+            }
+          ]
+        },
+        {
+          "id": "group-mxly3uc3-4204",
+          "type": "group",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 360,
+            "h": 560
+          },
+          "anchor": "c",
+          "selectorId": "vui-e497ef4436c7447c980ae950feb97593",
+          "name": "播放器模板",
+          "style": {
+            "opacity": 100
+          },
+          "props": {
+            "__smartTemplateKind": "music-player",
+            "__smartTemplateAppearance": "dark",
+            "__smartTemplateSchema": 1
+          },
+          "events": {},
+          "children": [
+            {
+              "id": "rect-mxly3uc3-4205",
+              "type": "rect",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "w": 360,
+                "h": 560
+              },
+              "anchor": "c",
+              "selectorId": "vui-05b309702b294c9cb090b07e1d92e4ee",
+              "name": "播放器背景",
+              "style": {
+                "fill": "repeating-linear-gradient(0deg, rgba(230,230,210,0.022) 0 1px, transparent 1px 5px), linear-gradient(155deg, rgba(36,43,34,0.92), rgba(8,12,9,0.98))",
+                "borderColor": "rgba(187,194,174,0.16)",
+                "borderWidth": 1,
+                "radius": 10,
+                "opacity": 100
+              },
+              "props": {
+                "__smartTemplateRole": "surface"
+              },
+              "events": {}
+            },
+            {
+              "id": "text-mxly3uc3-4206",
+              "type": "text",
+              "rect": {
+                "x": 18,
+                "y": 14,
+                "w": 324,
+                "h": 22
+              },
+              "anchor": "c",
+              "selectorId": "vui-f8f3669e89b04c1788b6923652ef3291",
+              "name": "播放状态标题",
+              "style": {
+                "fontSize": 9,
+                "color": "#e3a64b",
+                "textAlign": "left",
+                "opacity": 100,
+                "letterSpacing": 3
+              },
+              "props": {
+                "text": "{{player.status}}",
+                "__smartTemplateRole": "player-eyebrow"
+              },
+              "events": {}
+            },
+            {
+              "id": "text-mxly3uc3-4207",
+              "type": "text",
+              "rect": {
+                "x": 36,
+                "y": 246,
+                "w": 288,
+                "h": 32
+              },
+              "anchor": "c",
+              "selectorId": "vui-54d54bb6550d4ddeae39531c7fb5efc6",
+              "name": "当前曲目",
+              "style": {
+                "fontSize": 20,
+                "fontWeight": 650,
+                "color": "#e8edf2",
+                "textAlign": "center",
+                "opacity": 100
+              },
+              "props": {
+                "text": "{{track.title}}",
+                "__smartTemplateRole": "player-title"
+              },
+              "events": {}
+            },
+            {
+              "id": "text-mxly3uc3-4208",
+              "type": "text",
+              "rect": {
+                "x": 36,
+                "y": 288,
+                "w": 288,
+                "h": 38
+              },
+              "anchor": "c",
+              "selectorId": "vui-e515a8dcac1e4828bfa58cf371894df5",
+              "name": "曲目说明",
+              "style": {
+                "fontSize": 11,
+                "color": "rgba(232,237,242,0.52)",
+                "textAlign": "center",
+                "opacity": 100
+              },
+              "props": {
+                "text": "{{track.description}}",
+                "__smartTemplateRole": "player-description"
+              },
+              "events": {}
+            },
+            {
+              "id": "button-mxly3uc3-4209",
+              "type": "button",
+              "rect": {
+                "x": 99,
+                "y": 347,
+                "w": 42,
+                "h": 42
+              },
+              "anchor": "c",
+              "selectorId": "vui-88e48096896c45b19a127e04f5c00f09",
+              "name": "上一曲按钮",
+              "style": {
+                "fill": "rgba(7, 12, 18, 0.54)",
+                "borderColor": "rgba(150, 180, 210, 0.14)",
+                "borderWidth": 1,
+                "radius": 999,
+                "opacity": 100,
+                "fontSize": 15,
+                "color": "rgba(230,230,218,0.68)"
+              },
+              "props": {
+                "text": "↤",
+                "__smartTemplateRole": "player-previous"
+              },
+              "events": {}
+            },
+            {
+              "id": "button-mxly3uc3-4210",
+              "type": "button",
+              "rect": {
+                "x": 152,
+                "y": 340,
+                "w": 56,
+                "h": 56
+              },
+              "anchor": "c",
+              "selectorId": "vui-be66ffaaf97645bfa4c9cc58b64fbb8a",
+              "name": "播放按钮",
+              "style": {
+                "fill": "rgba(227,166,75,0.12)",
+                "borderColor": "rgba(227,166,75,0.66)",
+                "borderWidth": 1,
+                "radius": 999,
+                "fontSize": 18,
+                "color": "#e3a64b",
+                "opacity": 100
+              },
+              "props": {
+                "text": "{{player.toggle}}",
+                "__smartTemplateRole": "player-toggle"
+              },
+              "events": {}
+            },
+            {
+              "id": "button-mxly3uc3-4211",
+              "type": "button",
+              "rect": {
+                "x": 219,
+                "y": 347,
+                "w": 42,
+                "h": 42
+              },
+              "anchor": "c",
+              "selectorId": "vui-42af3745b7a14d2182e5e2b5b2205ddf",
+              "name": "下一曲按钮",
+              "style": {
+                "fill": "rgba(7, 12, 18, 0.54)",
+                "borderColor": "rgba(150, 180, 210, 0.14)",
+                "borderWidth": 1,
+                "radius": 999,
+                "opacity": 100,
+                "fontSize": 15,
+                "color": "rgba(230,230,218,0.68)"
+              },
+              "props": {
+                "text": "↦",
+                "__smartTemplateRole": "player-next"
+              },
+              "events": {}
+            },
+            {
+              "id": "rect-mxly3uc3-4212",
+              "type": "rect",
+              "rect": {
+                "x": 138.5,
+                "y": 174,
+                "w": 3,
+                "h": 20
+              },
+              "anchor": "c",
+              "selectorId": "vui-9c0838ca57a3464fb391e8e70a1b26e5",
+              "name": "波形条 01",
+              "style": {
+                "fill": "#e3a64b",
+                "radius": 2,
+                "opacity": 100
+              },
+              "props": {
+                "waveformIndex": 0,
+                "__smartTemplateRole": "player-waveform-bar"
+              },
+              "events": {}
+            },
+            {
+              "id": "rect-mxly3uc3-4213",
+              "type": "rect",
+              "rect": {
+                "x": 143.5,
+                "y": 164.5,
+                "w": 3,
+                "h": 39
+              },
+              "anchor": "c",
+              "selectorId": "vui-68c687cae63846bbbf776a570814fa95",
+              "name": "波形条 02",
+              "style": {
+                "fill": "rgba(227,166,75,0.54)",
+                "radius": 2,
+                "opacity": 100
+              },
+              "props": {
+                "waveformIndex": 1,
+                "__smartTemplateRole": "player-waveform-bar"
+              },
+              "events": {}
+            },
+            {
+              "id": "rect-mxly3uc3-4214",
+              "type": "rect",
+              "rect": {
+                "x": 148.5,
+                "y": 155,
+                "w": 3,
+                "h": 58
+              },
+              "anchor": "c",
+              "selectorId": "vui-11b06ffd3a754bda9cd2867c993e3213",
+              "name": "波形条 03",
+              "style": {
+                "fill": "rgba(227,166,75,0.54)",
+                "radius": 2,
+                "opacity": 100
+              },
+              "props": {
+                "waveformIndex": 2,
+                "__smartTemplateRole": "player-waveform-bar"
+              },
+              "events": {}
+            },
+            {
+              "id": "rect-mxly3uc3-4215",
+              "type": "rect",
+              "rect": {
+                "x": 153.5,
+                "y": 171.5,
+                "w": 3,
+                "h": 25
+              },
+              "anchor": "c",
+              "selectorId": "vui-5cb162bcead54f4f94939ec6e5a82b5f",
+              "name": "波形条 04",
+              "style": {
+                "fill": "rgba(227,166,75,0.54)",
+                "radius": 2,
+                "opacity": 100
+              },
+              "props": {
+                "waveformIndex": 3,
+                "__smartTemplateRole": "player-waveform-bar"
+              },
+              "events": {}
+            },
+            {
+              "id": "rect-mxly3uc3-4216",
+              "type": "rect",
+              "rect": {
+                "x": 158.5,
+                "y": 162,
+                "w": 3,
+                "h": 44
+              },
+              "anchor": "c",
+              "selectorId": "vui-403e3e0a5bc64648936f1c070d176350",
+              "name": "波形条 05",
+              "style": {
+                "fill": "#e3a64b",
+                "radius": 2,
+                "opacity": 100
+              },
+              "props": {
+                "waveformIndex": 4,
+                "__smartTemplateRole": "player-waveform-bar"
+              },
+              "events": {}
+            },
+            {
+              "id": "rect-mxly3uc3-4217",
+              "type": "rect",
+              "rect": {
+                "x": 163.5,
+                "y": 152.5,
+                "w": 3,
+                "h": 63
+              },
+              "anchor": "c",
+              "selectorId": "vui-70eed6dbe2164d05b9ce293c98dc8129",
+              "name": "波形条 06",
+              "style": {
+                "fill": "rgba(227,166,75,0.54)",
+                "radius": 2,
+                "opacity": 100
+              },
+              "props": {
+                "waveformIndex": 5,
+                "__smartTemplateRole": "player-waveform-bar"
+              },
+              "events": {}
+            },
+            {
+              "id": "rect-mxly3uc3-4218",
+              "type": "rect",
+              "rect": {
+                "x": 168.5,
+                "y": 169,
+                "w": 3,
+                "h": 30
+              },
+              "anchor": "c",
+              "selectorId": "vui-1260a762028b4b91aa47abe87afffce5",
+              "name": "波形条 07",
+              "style": {
+                "fill": "rgba(227,166,75,0.54)",
+                "radius": 2,
+                "opacity": 100
+              },
+              "props": {
+                "waveformIndex": 6,
+                "__smartTemplateRole": "player-waveform-bar"
+              },
+              "events": {}
+            },
+            {
+              "id": "rect-mxly3uc3-4219",
+              "type": "rect",
+              "rect": {
+                "x": 173.5,
+                "y": 159.5,
+                "w": 3,
+                "h": 49
+              },
+              "anchor": "c",
+              "selectorId": "vui-f8f12ad9fca140f2b69bf3d77eb2b906",
+              "name": "波形条 08",
+              "style": {
+                "fill": "rgba(227,166,75,0.54)",
+                "radius": 2,
+                "opacity": 100
+              },
+              "props": {
+                "waveformIndex": 7,
+                "__smartTemplateRole": "player-waveform-bar"
+              },
+              "events": {}
+            },
+            {
+              "id": "rect-mxly3uc3-4220",
+              "type": "rect",
+              "rect": {
+                "x": 178.5,
+                "y": 150,
+                "w": 3,
+                "h": 68
+              },
+              "anchor": "c",
+              "selectorId": "vui-13481b6c83f04bd3b0d2e552651d8556",
+              "name": "波形条 09",
+              "style": {
+                "fill": "#e3a64b",
+                "radius": 2,
+                "opacity": 100
+              },
+              "props": {
+                "waveformIndex": 8,
+                "__smartTemplateRole": "player-waveform-bar"
+              },
+              "events": {}
+            },
+            {
+              "id": "rect-mxly3uc3-4221",
+              "type": "rect",
+              "rect": {
+                "x": 183.5,
+                "y": 166.5,
+                "w": 3,
+                "h": 35
+              },
+              "anchor": "c",
+              "selectorId": "vui-f16a57d2eceb4cb78eaba5ddb4796b98",
+              "name": "波形条 10",
+              "style": {
+                "fill": "rgba(227,166,75,0.54)",
+                "radius": 2,
+                "opacity": 100
+              },
+              "props": {
+                "waveformIndex": 9,
+                "__smartTemplateRole": "player-waveform-bar"
+              },
+              "events": {}
+            },
+            {
+              "id": "rect-mxly3uc3-4222",
+              "type": "rect",
+              "rect": {
+                "x": 188.5,
+                "y": 157,
+                "w": 3,
+                "h": 54
+              },
+              "anchor": "c",
+              "selectorId": "vui-a6fdbe1864b947a5984cf143fc408cde",
+              "name": "波形条 11",
+              "style": {
+                "fill": "rgba(227,166,75,0.54)",
+                "radius": 2,
+                "opacity": 100
+              },
+              "props": {
+                "waveformIndex": 10,
+                "__smartTemplateRole": "player-waveform-bar"
+              },
+              "events": {}
+            },
+            {
+              "id": "rect-mxly3uc3-4223",
+              "type": "rect",
+              "rect": {
+                "x": 193.5,
+                "y": 173.5,
+                "w": 3,
+                "h": 21
+              },
+              "anchor": "c",
+              "selectorId": "vui-b3963ee4d0e340afaf945f9ffab13406",
+              "name": "波形条 12",
+              "style": {
+                "fill": "rgba(227,166,75,0.54)",
+                "radius": 2,
+                "opacity": 100
+              },
+              "props": {
+                "waveformIndex": 11,
+                "__smartTemplateRole": "player-waveform-bar"
+              },
+              "events": {}
+            },
+            {
+              "id": "rect-mxly3uc3-4224",
+              "type": "rect",
+              "rect": {
+                "x": 198.5,
+                "y": 164,
+                "w": 3,
+                "h": 40
+              },
+              "anchor": "c",
+              "selectorId": "vui-e292793f3775485093b886546d6d810a",
+              "name": "波形条 13",
+              "style": {
+                "fill": "#e3a64b",
+                "radius": 2,
+                "opacity": 100
+              },
+              "props": {
+                "waveformIndex": 12,
+                "__smartTemplateRole": "player-waveform-bar"
+              },
+              "events": {}
+            },
+            {
+              "id": "rect-mxly3uc3-4225",
+              "type": "rect",
+              "rect": {
+                "x": 203.5,
+                "y": 154.5,
+                "w": 3,
+                "h": 59
+              },
+              "anchor": "c",
+              "selectorId": "vui-14b0e429df1f4da6afb7d4c9db6cf24b",
+              "name": "波形条 14",
+              "style": {
+                "fill": "rgba(227,166,75,0.54)",
+                "radius": 2,
+                "opacity": 100
+              },
+              "props": {
+                "waveformIndex": 13,
+                "__smartTemplateRole": "player-waveform-bar"
+              },
+              "events": {}
+            },
+            {
+              "id": "rect-mxly3uc3-4226",
+              "type": "rect",
+              "rect": {
+                "x": 208.5,
+                "y": 171,
+                "w": 3,
+                "h": 26
+              },
+              "anchor": "c",
+              "selectorId": "vui-9c3af5aa384e4fd79aa0041b68c5ef24",
+              "name": "波形条 15",
+              "style": {
+                "fill": "rgba(227,166,75,0.54)",
+                "radius": 2,
+                "opacity": 100
+              },
+              "props": {
+                "waveformIndex": 14,
+                "__smartTemplateRole": "player-waveform-bar"
+              },
+              "events": {}
+            },
+            {
+              "id": "rect-mxly3uc3-4227",
+              "type": "rect",
+              "rect": {
+                "x": 213.5,
+                "y": 161.5,
+                "w": 3,
+                "h": 45
+              },
+              "anchor": "c",
+              "selectorId": "vui-ae224571913d4a269f56570959bf5e07",
+              "name": "波形条 16",
+              "style": {
+                "fill": "rgba(227,166,75,0.54)",
+                "radius": 2,
+                "opacity": 100
+              },
+              "props": {
+                "waveformIndex": 15,
+                "__smartTemplateRole": "player-waveform-bar"
+              },
+              "events": {}
+            },
+            {
+              "id": "rect-mxly3uc3-4228",
+              "type": "rect",
+              "rect": {
+                "x": 218.5,
+                "y": 152,
+                "w": 3,
+                "h": 64
+              },
+              "anchor": "c",
+              "selectorId": "vui-2d1f0a17fe97440e9c11c7274e85e685",
+              "name": "波形条 17",
+              "style": {
+                "fill": "#e3a64b",
+                "radius": 2,
+                "opacity": 100
+              },
+              "props": {
+                "waveformIndex": 16,
+                "__smartTemplateRole": "player-waveform-bar"
+              },
+              "events": {}
+            }
+          ]
+        },
+        {
+          "id": "group-mxly3uc4-4229",
+          "type": "group",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 180,
+            "h": 36
+          },
+          "anchor": "c",
+          "selectorId": "vui-2bd44b8f40e943509c21cd5179f4c365",
+          "name": "分页模板",
+          "style": {
+            "opacity": 100
+          },
+          "props": {
+            "__smartTemplateKind": "music-pagination",
+            "__smartTemplateAppearance": "dark",
+            "__smartTemplateSchema": 1
+          },
+          "events": {},
+          "children": [
+            {
+              "id": "button-mxly3uc4-4230",
+              "type": "button",
+              "rect": {
+                "x": 0,
+                "y": 3,
+                "w": 36,
+                "h": 30
+              },
+              "anchor": "c",
+              "selectorId": "vui-0275dd865a9947088a66ac4ed791416e",
+              "name": "上一页按钮",
+              "style": {
+                "fill": "rgba(255,255,255,0.035)",
+                "borderColor": "rgba(150,180,210,0.16)",
+                "borderWidth": 1,
+                "radius": 7,
+                "fontSize": 18,
+                "color": "rgba(220,232,242,0.85)",
+                "opacity": 100
+              },
+              "props": {
+                "text": "‹",
+                "__smartTemplateRole": "pagination-previous"
+              },
+              "events": {}
+            },
+            {
+              "id": "text-mxly3uc4-4231",
+              "type": "text",
+              "rect": {
+                "x": 54,
+                "y": 4,
+                "w": 72,
+                "h": 28
+              },
+              "anchor": "c",
+              "selectorId": "vui-374df61046d94571a58ddbbf5f40d668",
+              "name": "页码",
+              "style": {
+                "fontSize": 13,
+                "color": "rgba(245,245,247,0.7)",
+                "letterSpacing": 2,
+                "textAlign": "center",
+                "opacity": 100
+              },
+              "props": {
+                "text": "{{pagination.current}} / {{pagination.total}}",
+                "__smartTemplateRole": "pagination-label"
+              },
+              "events": {}
+            },
+            {
+              "id": "button-mxly3uc4-4232",
+              "type": "button",
+              "rect": {
+                "x": 144,
+                "y": 3,
+                "w": 36,
+                "h": 30
+              },
+              "anchor": "c",
+              "selectorId": "vui-8afa5ce4884349ec93be3cf4972111a0",
+              "name": "下一页按钮",
+              "style": {
+                "fill": "rgba(255,255,255,0.035)",
+                "borderColor": "rgba(150,180,210,0.16)",
+                "borderWidth": 1,
+                "radius": 7,
+                "fontSize": 18,
+                "color": "rgba(220,232,242,0.85)",
+                "opacity": 100
+              },
+              "props": {
+                "text": "›",
+                "__smartTemplateRole": "pagination-next"
+              },
+              "events": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fragment-gallery",
+      "type": "fragment-gallery",
+      "rect": {
+        "x": 100,
+        "y": 286,
+        "w": 1712,
+        "h": 680
+      },
+      "anchor": "c",
+      "selectorId": "vui-f5a3790f29fa5d4081e457cf42942566",
+      "name": "智能组件_片段鉴赏",
+      "style": {
+        "radius": 6,
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "rise",
+          "durationMs": 520,
+          "delayMs": 240
+        },
+        "exit": {
+          "preset": "sink",
+          "durationMs": 240,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "sharedSource": "ext:avg.internal.default-shell.unlockedFragmentsShared",
+        "slotSource": "ext:avg.internal.default-shell.unlockedFragmentsSlot",
+        "cols": 3,
+        "rows": 2,
+        "gap": 20,
+        "emptyText": "尚未解密任何剧情记录",
+        "accentColor": "#e3a64b",
+        "showDescription": true
+      },
+      "tab": {
+        "of": "gallery-tabs",
+        "index": 2
+      },
+      "children": [
+        {
+          "id": "group-mxly3uc4-4233",
+          "type": "group",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 360,
+            "h": 260
+          },
+          "anchor": "c",
+          "selectorId": "vui-b66b7ea607004ac9b6d20c2da2b95997",
+          "name": "片段卡片模板",
+          "style": {
+            "opacity": 100
+          },
+          "props": {
+            "__smartTemplateKind": "fragment-item",
+            "__smartTemplateAppearance": "dark",
+            "__smartTemplateSchema": 1
+          },
+          "events": {},
+          "children": [
+            {
+              "id": "rect-mxly3uc4-4234",
+              "type": "rect",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "w": 360,
+                "h": 260
+              },
+              "anchor": "c",
+              "selectorId": "vui-19e366db3694430f87c7460701f74c20",
+              "name": "卡片背景",
+              "style": {
+                "fill": "rgba(7, 12, 18, 0.54)",
+                "borderColor": "rgba(150, 180, 210, 0.14)",
+                "borderWidth": 1,
+                "radius": 10,
+                "opacity": 100
+              },
+              "props": {
+                "__smartTemplateRole": "surface"
+              },
+              "events": {}
+            },
+            {
+              "id": "image-mxly3uc4-4235",
+              "type": "image",
+              "rect": {
+                "x": 1,
+                "y": 1,
+                "w": 358,
+                "h": 150
+              },
+              "anchor": "c",
+              "selectorId": "vui-8d0c1e478e964d28bfc0b1ccd6f95517",
+              "name": "片段封面",
+              "style": {
+                "radius": 9,
+                "opacity": 100
+              },
+              "props": {
+                "asset": "{{item.image}}",
+                "fit": "cover",
+                "__smartTemplateRole": "fragment-image"
+              },
+              "events": {}
+            },
+            {
+              "id": "text-mxly3uc4-4236",
+              "type": "text",
+              "rect": {
+                "x": 14,
+                "y": 14,
+                "w": 90,
+                "h": 24
+              },
+              "anchor": "c",
+              "selectorId": "vui-1081055719bd4c9aa5dc2f51c992446a",
+              "name": "片段序号",
+              "style": {
+                "fontSize": 12,
+                "color": "#e8edf2",
+                "textAlign": "left",
+                "opacity": 100
+              },
+              "props": {
+                "text": "REC-{{item.index}}",
+                "__smartTemplateRole": "fragment-index"
+              },
+              "events": {}
+            },
+            {
+              "id": "text-mxly3uc4-4237",
+              "type": "text",
+              "rect": {
+                "x": 268,
+                "y": 14,
+                "w": 76,
+                "h": 24
+              },
+              "anchor": "c",
+              "selectorId": "vui-dd361628643641a384732bf54f58c635",
+              "name": "播放状态",
+              "style": {
+                "fontSize": 12,
+                "color": "#e3a64b",
+                "textAlign": "right",
+                "opacity": 100
+              },
+              "props": {
+                "text": "重播中",
+                "__smartTemplateRole": "fragment-status"
+              },
+              "events": {}
+            },
+            {
+              "id": "text-mxly3uc4-4238",
+              "type": "text",
+              "rect": {
+                "x": 18,
+                "y": 165,
+                "w": 324,
+                "h": 30
+              },
+              "anchor": "c",
+              "selectorId": "vui-39c47bddd5c442d4b04178397a638dc3",
+              "name": "片段标题",
+              "style": {
+                "fontSize": 16,
+                "fontWeight": 650,
+                "color": "#e8edf2",
+                "textAlign": "left",
+                "opacity": 100
+              },
+              "props": {
+                "text": "{{item.title}}",
+                "__smartTemplateRole": "fragment-title"
+              },
+              "events": {}
+            },
+            {
+              "id": "text-mxly3uc4-4239",
+              "type": "text",
+              "rect": {
+                "x": 18,
+                "y": 204,
+                "w": 324,
+                "h": 38
+              },
+              "anchor": "c",
+              "selectorId": "vui-d3185496b5be44d89f7447fad8af61cf",
+              "name": "片段说明",
+              "style": {
+                "fontSize": 12,
+                "color": "rgba(232,237,242,0.52)",
+                "textAlign": "left",
+                "opacity": 100
+              },
+              "props": {
+                "text": "{{item.description}}",
+                "__smartTemplateRole": "fragment-description"
+              },
+              "events": {}
+            }
+          ]
+        },
+        {
+          "id": "group-mxly3uc4-4240",
+          "type": "group",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 180,
+            "h": 36
+          },
+          "anchor": "c",
+          "selectorId": "vui-217272890d564c159bcf58cae82c9c7f",
+          "name": "分页模板",
+          "style": {
+            "opacity": 100
+          },
+          "props": {
+            "__smartTemplateKind": "fragment-pagination",
+            "__smartTemplateAppearance": "dark",
+            "__smartTemplateSchema": 1
+          },
+          "events": {},
+          "children": [
+            {
+              "id": "button-mxly3uc4-4241",
+              "type": "button",
+              "rect": {
+                "x": 0,
+                "y": 3,
+                "w": 36,
+                "h": 30
+              },
+              "anchor": "c",
+              "selectorId": "vui-d9b7d55fb5894141a009e287d87df1a8",
+              "name": "上一页按钮",
+              "style": {
+                "fill": "rgba(255,255,255,0.035)",
+                "borderColor": "rgba(150,180,210,0.16)",
+                "borderWidth": 1,
+                "radius": 7,
+                "fontSize": 18,
+                "color": "rgba(220,232,242,0.85)",
+                "opacity": 100
+              },
+              "props": {
+                "text": "‹",
+                "__smartTemplateRole": "pagination-previous"
+              },
+              "events": {}
+            },
+            {
+              "id": "text-mxly3uc4-4242",
+              "type": "text",
+              "rect": {
+                "x": 54,
+                "y": 4,
+                "w": 72,
+                "h": 28
+              },
+              "anchor": "c",
+              "selectorId": "vui-15d625de269f4ed6a0a46b7b0442749d",
+              "name": "页码",
+              "style": {
+                "fontSize": 13,
+                "color": "rgba(245,245,247,0.7)",
+                "letterSpacing": 2,
+                "textAlign": "center",
+                "opacity": 100
+              },
+              "props": {
+                "text": "{{pagination.current}} / {{pagination.total}}",
+                "__smartTemplateRole": "pagination-label"
+              },
+              "events": {}
+            },
+            {
+              "id": "button-mxly3uc4-4243",
+              "type": "button",
+              "rect": {
+                "x": 144,
+                "y": 3,
+                "w": 36,
+                "h": 30
+              },
+              "anchor": "c",
+              "selectorId": "vui-0d810db5b8444828895ee72106b9f9ff",
+              "name": "下一页按钮",
+              "style": {
+                "fill": "rgba(255,255,255,0.035)",
+                "borderColor": "rgba(150,180,210,0.16)",
+                "borderWidth": 1,
+                "radius": 7,
+                "fontSize": 18,
+                "color": "rgba(220,232,242,0.85)",
+                "opacity": 100
+              },
+              "props": {
+                "text": "›",
+                "__smartTemplateRole": "pagination-next"
+              },
+              "events": {}
+            }
+          ]
+        },
+        {
+          "id": "group-mxly3uc4-4244",
+          "type": "group",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 24,
+            "h": 360
+          },
+          "anchor": "c",
+          "selectorId": "vui-14aff32102e34968a42e6069c4475e8c",
+          "name": "滚动条模板",
+          "style": {
+            "opacity": 100
+          },
+          "props": {
+            "__smartTemplateKind": "fragment-scrollbar",
+            "__smartTemplateAppearance": "dark",
+            "__smartTemplateSchema": 1
+          },
+          "events": {},
+          "children": [
+            {
+              "id": "rect-mxly3uc4-4245",
+              "type": "rect",
+              "rect": {
+                "x": 8,
+                "y": 4,
+                "w": 8,
+                "h": 352
+              },
+              "anchor": "c",
+              "selectorId": "vui-5b0d6f9d2beb4cc1b6565119cfd0bb42",
+              "name": "滚动条轨道",
+              "style": {
+                "fill": "rgba(150,180,210,0.12)",
+                "borderColor": "rgba(150,180,210,0.16)",
+                "borderWidth": 1,
+                "radius": 999,
+                "opacity": 100
+              },
+              "props": {
+                "__smartTemplateRole": "scrollbar-track"
+              },
+              "events": {}
+            },
+            {
+              "id": "rect-mxly3uc4-4246",
+              "type": "rect",
+              "rect": {
+                "x": 6,
+                "y": 4,
+                "w": 12,
+                "h": 72
+              },
+              "anchor": "c",
+              "selectorId": "vui-0aa387c2e1e940fd84814c42f9993036",
+              "name": "滚动滑块",
+              "style": {
+                "fill": "rgba(220,232,242,0.72)",
+                "radius": 999,
+                "opacity": 100
+              },
+              "props": {
+                "__smartTemplateRole": "scrollbar-thumb"
+              },
+              "events": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "footer-left",
+      "type": "text",
+      "rect": {
+        "x": 102,
+        "y": 1006,
+        "w": 680,
+        "h": 22
+      },
+      "anchor": "bl",
+      "selectorId": "vui-e1756275912a5e47a2c2afce83611dac",
+      "name": "文字_底部操作提示",
+      "style": {
+        "fontSize": 10,
+        "color": "rgba(211,215,200,0.38)",
+        "letterSpacing": 2,
+        "fontFamily": "\"JetBrains Mono\", monospace",
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "fade",
+          "durationMs": 320,
+          "delayMs": 360
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 120,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "text": "ESC / MIDDLE CLICK  返回上一级"
+      }
+    },
+    {
+      "id": "footer-right",
+      "type": "text",
+      "rect": {
+        "x": 1230,
+        "y": 1006,
+        "w": 580,
+        "h": 22
+      },
+      "anchor": "br",
+      "selectorId": "vui-52f6dff498325b9e8fd9d6cd347e58fa",
+      "name": "文字_档案权限",
+      "style": {
+        "fontSize": 10,
+        "color": "rgba(227,166,75,0.46)",
+        "letterSpacing": 3,
+        "textAlign": "right",
+        "fontFamily": "\"JetBrains Mono\", monospace",
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "fade",
+          "durationMs": 320,
+          "delayMs": 390
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 120,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "text": "PROPERTY OF SHELTER NETWORK / LEVEL 03"
+      }
+    }
+  ],
+  "transition": {
+    "exit": {
+      "preset": "fade",
+      "durationMs": 240,
+      "delayMs": 0
+    }
+  },
+  "name": "鉴赏界面"
+}

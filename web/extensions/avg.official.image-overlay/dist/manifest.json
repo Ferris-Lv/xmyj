@@ -1,0 +1,11 @@
+{
+  "id": "avg.official.image-overlay",
+  "name": "图片浮层",
+  "description": "在游戏画面显示图片，适合展示插图、CG、道具特写和提示图等内容。",
+  "author": "LetsGal Studio",
+  "version": "1.0.8",
+  "entry": "dist/index.mjs",
+  "sdkVersion": ">=1.12.0",
+  "riskTier": "safe",
+  "permissions": []
+}

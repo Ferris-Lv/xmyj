@@ -1,0 +1,123 @@
+{
+  "version": 2,
+  "canvas": {
+    "width": 1920,
+    "height": 1080
+  },
+  "elements": [
+    {
+      "id": "background-mask",
+      "type": "background-mask",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "anchor": "c",
+      "selectorId": "vui-990c613e46af5c739de823256c39f398",
+      "name": "背景遮罩",
+      "refId": "background-mask",
+      "style": {
+        "fill": "transparent",
+        "opacity": 0
+      }
+    },
+    {
+      "id": "paragraph",
+      "type": "paragraph",
+      "rect": {
+        "x": 336,
+        "y": 72,
+        "w": 1248,
+        "h": 936
+      },
+      "anchor": "t",
+      "selectorId": "vui-5babe03d9f1352f3816ec467633a5571",
+      "name": "整屏段落",
+      "refId": "paragraph",
+      "style": {
+        "fontFamily": "'Kaiti SC', STKaiti, KaiTi, 'Songti SC', serif",
+        "fontSize": 30,
+        "fontWeight": 400,
+        "color": "#fff8ef",
+        "fill": "transparent",
+        "borderColor": "rgba(255, 225, 205, 0.22)",
+        "borderWidth": 0,
+        "radius": 32,
+        "backdropBlur": 0,
+        "letterSpacing": 1.2,
+        "textAlign": "left",
+        "opacity": 100
+      },
+      "props": {
+        "gap": 30,
+        "lineHeight": 1.82,
+        "inactiveColor": "#dcc6b9",
+        "readBehavior": {
+          "mode": "dim",
+          "followMode": "overflow"
+        },
+        "readStyle": {
+          "color": "#dcc6b9",
+          "opacity": 74,
+          "filter": {
+            "blur": 0.3,
+            "grayscale": 4,
+            "brightness": 96
+          },
+          "transform": {
+            "y": -2,
+            "scale": 99
+          },
+          "transition": {
+            "preset": "settle",
+            "durationMs": 260,
+            "delayMs": 0,
+            "easing": "soft"
+          }
+        },
+        "textPadding": {
+          "top": 64,
+          "right": 72,
+          "bottom": 64,
+          "left": 72
+        },
+        "backgroundImage": "",
+        "backgroundImageFit": "cover",
+        "backgroundImagePosition": "center",
+        "backgroundImageRepeat": "no-repeat",
+        "linearGradient": {
+          "enabled": false,
+          "angle": 180,
+          "startColor": "transparent",
+          "endColor": "transparent"
+        },
+        "frameDecoration": {
+          "borderTop": "",
+          "borderRight": "",
+          "borderBottom": "",
+          "borderLeft": "",
+          "borderRadius": "",
+          "boxShadow": ""
+        },
+        "textShadows": [
+          {
+            "offsetX": 0,
+            "offsetY": 2,
+            "blur": 7,
+            "color": "rgba(45, 24, 20, 0.55)"
+          }
+        ],
+        "previewParagraphs": [
+          "傍晚的风把窗帘吹得鼓起来，也把厨房里的甜香送到了书桌边。",
+          "她在便签背面画了一朵歪歪扭扭的花，然后认真地写下明天见。",
+          "门铃响起时，那张便签还被晚风轻轻压在杯沿下。"
+        ],
+        "backdropColor": "transparent",
+        "backdropOpacity": 0
+      }
+    }
+  ],
+  "name": "段落 · 暮色手账"
+}

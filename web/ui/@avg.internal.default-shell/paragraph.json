@@ -1,0 +1,112 @@
+{
+  "version": 2,
+  "canvas": {
+    "width": 1920,
+    "height": 1080
+  },
+  "elements": [
+    {
+      "id": "background-mask",
+      "type": "background-mask",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "anchor": "c",
+      "selectorId": "vui-d0282856fd45563baa1a0b63f6b1ca56",
+      "name": "背景遮罩",
+      "refId": "background-mask",
+      "style": {
+        "fill": "#000000a1",
+        "opacity": 56
+      }
+    },
+    {
+      "id": "paragraph",
+      "type": "paragraph",
+      "rect": {
+        "x": 384,
+        "y": 80,
+        "w": 1152,
+        "h": 960
+      },
+      "anchor": "t",
+      "selectorId": "vui-5c5693acbd5b521bb54b39c77972f28a",
+      "name": "整屏段落",
+      "refId": "paragraph",
+      "style": {
+        "fontSize": 35,
+        "fontWeight": 400,
+        "color": "#f2ede4",
+        "fill": "transparent",
+        "borderColor": "transparent",
+        "borderWidth": 0,
+        "radius": 0,
+        "backdropBlur": 0,
+        "letterSpacing": 0,
+        "textAlign": "left",
+        "opacity": 100,
+        "textStroke": {
+          "mode": "outer",
+          "width": 0.5,
+          "color": "#56657a"
+        },
+        "textShadows": [
+          {
+            "offsetX": 0,
+            "offsetY": 2,
+            "blur": 5,
+            "color": "rgba(62, 74, 94, 0.28)"
+          }
+        ]
+      },
+      "props": {
+        "layoutMode": "native-fluid",
+        "gap": 19,
+        "inactiveColor": "#808080",
+        "textPadding": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "backgroundImage": "",
+        "backgroundImageFit": "cover",
+        "backgroundImagePosition": "center",
+        "backgroundImageRepeat": "no-repeat",
+        "linearGradient": {
+          "enabled": false,
+          "angle": 180,
+          "startColor": "transparent",
+          "endColor": "transparent"
+        },
+        "frameDecoration": {
+          "borderTop": "",
+          "borderRight": "",
+          "borderBottom": "",
+          "borderLeft": "",
+          "borderRadius": "",
+          "boxShadow": ""
+        },
+        "textShadows": [
+          {
+            "offsetX": 0,
+            "offsetY": 2,
+            "blur": 5,
+            "color": "rgba(62, 74, 94, 0.28)"
+          }
+        ],
+        "previewParagraphs": [
+          "有些故事，会从一个看似普通的夜晚开始。",
+          "而我们，刚好站在它的入口。",
+          "那一刻，远处的钟声正好响起。"
+        ],
+        "backdropColor": "transparent",
+        "backdropOpacity": 0
+      }
+    }
+  ],
+  "name": "段落"
+}

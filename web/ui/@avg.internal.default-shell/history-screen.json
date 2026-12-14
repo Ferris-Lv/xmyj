@@ -1,0 +1,427 @@
+{
+  "version": 2,
+  "canvas": {
+    "width": 1920,
+    "height": 1080
+  },
+  "elements": [
+    {
+      "id": "mask",
+      "type": "rect",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "anchor": "c",
+      "selectorId": "vui-1343ab692a6f5a6db36ffda7e92f4abe",
+      "name": "遮罩",
+      "style": {
+        "fill": "rgba(8, 13, 20, 0.88)",
+        "radius": 0,
+        "backdropBlur": 28,
+        "opacity": 100,
+        "customCss": ""
+      },
+      "animation": {
+        "enter": {
+          "preset": "fade",
+          "durationMs": 420,
+          "delayMs": 0
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 260,
+          "delayMs": 80
+        }
+      }
+    },
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "rect": {
+        "x": 120,
+        "y": 96,
+        "w": 560,
+        "h": 24
+      },
+      "anchor": "tl",
+      "selectorId": "vui-b19619a0afbf5da580c8d585a7893e51",
+      "name": "文字_Narrative_Log",
+      "style": {
+        "fontSize": 15,
+        "color": "#7fd4c8",
+        "letterSpacing": 5,
+        "fontFamily": "\"JetBrains Mono\", \"SF Mono\", \"Menlo\", monospace",
+        "opacity": 100,
+        "customCss": "text-transform: uppercase; text-shadow: 0 0 12px rgba(127,212,200,0.4);"
+      },
+      "animation": {
+        "enter": {
+          "preset": "slide-left",
+          "durationMs": 360,
+          "delayMs": 80
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 160,
+          "delayMs": 60
+        }
+      },
+      "props": {
+        "text": "Narrative Log"
+      }
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "rect": {
+        "x": 118,
+        "y": 122,
+        "w": 800,
+        "h": 80
+      },
+      "anchor": "tl",
+      "selectorId": "vui-e96ccc83fb555e3282f3c3afff1e33af",
+      "name": "文字_历史记录",
+      "style": {
+        "fontSize": 56,
+        "color": "#e8edf2",
+        "letterSpacing": 2,
+        "fontFamily": "\"M PLUS Rounded 1c\", \"Plus Jakarta Sans\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "rise",
+          "durationMs": 460,
+          "delayMs": 120
+        },
+        "exit": {
+          "preset": "sink",
+          "durationMs": 220,
+          "delayMs": 40
+        }
+      },
+      "props": {
+        "text": "历史记录"
+      }
+    },
+    {
+      "id": "title-accent",
+      "type": "rect",
+      "rect": {
+        "x": 120,
+        "y": 212,
+        "w": 72,
+        "h": 4
+      },
+      "anchor": "tl",
+      "selectorId": "vui-54a07f85b3c3581b9d10210827e758ce",
+      "name": "玉青短横线",
+      "style": {
+        "fill": "#7fd4c8",
+        "radius": 999,
+        "opacity": 100,
+        "customCss": " box-shadow: 0 0 14px rgba(94,184,212,0.5);"
+      },
+      "animation": {
+        "enter": {
+          "preset": "slide-left",
+          "durationMs": 420,
+          "delayMs": 190
+        },
+        "exit": {
+          "preset": "shrink",
+          "durationMs": 180,
+          "delayMs": 20
+        }
+      }
+    },
+    {
+      "id": "hint",
+      "type": "text",
+      "rect": {
+        "x": 1320,
+        "y": 172,
+        "w": 360,
+        "h": 28
+      },
+      "anchor": "tr",
+      "selectorId": "vui-2df176ac3b825fe7b0bb21213285ca58",
+      "name": "文字_回看说明",
+      "style": {
+        "fontSize": 14,
+        "color": "rgba(232,237,242,0.46)",
+        "letterSpacing": 2,
+        "textAlign": "right",
+        "fontFamily": "\"JetBrains Mono\", \"SF Mono\", monospace",
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "fade",
+          "durationMs": 360,
+          "delayMs": 220
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 140,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "text": "SCROLL TO REVIEW  ·  ▶ REPLAY"
+      }
+    },
+    {
+      "id": "close-btn",
+      "type": "button",
+      "rect": {
+        "x": 1748,
+        "y": 118,
+        "w": 52,
+        "h": 52
+      },
+      "anchor": "tr",
+      "selectorId": "vui-1e1dd31fb8165286bb3188e865b8c151",
+      "name": "按钮_关闭当前界面",
+      "style": {
+        "fontSize": 22,
+        "color": "#dce8f2",
+        "fill": "rgba(120, 150, 180, 0.06)",
+        "borderColor": "rgba(150, 180, 210, 0.14)",
+        "borderWidth": 1,
+        "radius": 12,
+        "backdropBlur": 10,
+        "opacity": 100,
+        "customCss": "box-shadow: inset 0 1px 0 rgba(200,225,245,0.06), 0 4px 14px rgba(4,10,18,0.4); transition: transform 180ms cubic-bezier(0.22,1,0.36,1), background 180ms, border-color 180ms, box-shadow 180ms; &:hover { background: rgba(127,212,200,0.12); border-color: rgba(127,212,200,0.55); box-shadow: 0 0 22px rgba(94,184,212,0.3); transform: rotate(90deg); }"
+      },
+      "animation": {
+        "enter": {
+          "preset": "scale",
+          "durationMs": 320,
+          "delayMs": 200
+        },
+        "exit": {
+          "preset": "shrink",
+          "durationMs": 180,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "text": "✕"
+      },
+      "events": {
+        "onClick": {
+          "type": "ui.close"
+        }
+      }
+    },
+    {
+      "id": "history-list",
+      "type": "history-list",
+      "rect": {
+        "x": 300,
+        "y": 264,
+        "w": 1320,
+        "h": 718
+      },
+      "anchor": "c",
+      "selectorId": "vui-39ab7118d11b5fb99c11ff99e0c8be9e",
+      "name": "历史记录_对话",
+      "style": {
+        "fontSize": 22,
+        "color": "#e8edf2",
+        "fill": "rgba(9, 16, 24, 0.58)",
+        "borderColor": "rgba(127, 212, 200, 0.22)",
+        "borderWidth": 1,
+        "radius": 18,
+        "letterSpacing": 0.6,
+        "opacity": 100,
+        "customCss": "filter: drop-shadow(0 26px 68px rgba(0,0,0,0.26));"
+      },
+      "animation": {
+        "enter": {
+          "preset": "rise",
+          "durationMs": 540,
+          "delayMs": 230
+        },
+        "exit": {
+          "preset": "sink",
+          "durationMs": 260,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "maxEntries": 200,
+        "gap": 12,
+        "showSpeaker": true,
+        "showVoiceButton": true,
+        "showTimeline": true,
+        "emptyText": "还没有可以回看的对话",
+        "accentColor": "#7fd4c8"
+      },
+      "children": [
+        {
+          "id": "group-mxly3ucc-4249",
+          "type": "group",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 720,
+            "h": 112
+          },
+          "anchor": "c",
+          "selectorId": "vui-25f09484a5714d3fb3927dfed959fad3",
+          "name": "历史条目模板",
+          "style": {
+            "opacity": 100
+          },
+          "props": {
+            "__smartTemplateKind": "history-item",
+            "__smartTemplateAppearance": "dark",
+            "__smartTemplateSchema": 1
+          },
+          "events": {},
+          "children": [
+            {
+              "id": "rect-mxly3ucc-4250",
+              "type": "rect",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "w": 720,
+                "h": 112
+              },
+              "anchor": "c",
+              "selectorId": "vui-abbb174c52204a21b502d49e61ca0c62",
+              "name": "条目背景",
+              "style": {
+                "fill": "rgba(7, 12, 18, 0.54)",
+                "borderColor": "rgba(150, 180, 210, 0.14)",
+                "borderWidth": 1,
+                "radius": 10,
+                "opacity": 100
+              },
+              "props": {
+                "__smartTemplateRole": "surface"
+              },
+              "events": {}
+            },
+            {
+              "id": "text-mxly3ucd-4251",
+              "type": "text",
+              "rect": {
+                "x": 14,
+                "y": 39,
+                "w": 52,
+                "h": 28
+              },
+              "anchor": "c",
+              "selectorId": "vui-74356d2054324e799191c7dfa5beb9f4",
+              "name": "记录序号",
+              "style": {
+                "fontSize": 12,
+                "color": "rgba(232,237,242,0.52)",
+                "textAlign": "center",
+                "opacity": 100
+              },
+              "props": {
+                "text": "{{entry.index}}",
+                "__smartTemplateRole": "history-index"
+              },
+              "events": {}
+            },
+            {
+              "id": "text-mxly3ucd-4252",
+              "type": "text",
+              "rect": {
+                "x": 86,
+                "y": 16,
+                "w": 548,
+                "h": 22
+              },
+              "anchor": "c",
+              "selectorId": "vui-4414404629ec41588639d7dc15deadea",
+              "name": "说话人",
+              "style": {
+                "fontSize": 12,
+                "color": "#7fd4c8",
+                "textAlign": "left",
+                "opacity": 100,
+                "fontWeight": 700
+              },
+              "props": {
+                "text": "{{entry.speaker}}",
+                "__smartTemplateRole": "history-speaker"
+              },
+              "events": {}
+            },
+            {
+              "id": "text-mxly3ucd-4253",
+              "type": "text",
+              "rect": {
+                "x": 86,
+                "y": 43,
+                "w": 548,
+                "h": 52
+              },
+              "anchor": "c",
+              "selectorId": "vui-f6289e6f06044a07b94f66cdde59a490",
+              "name": "对话内容",
+              "style": {
+                "fontSize": 17,
+                "fontWeight": 650,
+                "color": "#e8edf2",
+                "textAlign": "left",
+                "opacity": 100
+              },
+              "props": {
+                "text": "{{entry.text}}",
+                "__smartTemplateRole": "history-text"
+              },
+              "events": {}
+            },
+            {
+              "id": "button-mxly3ucd-4254",
+              "type": "button",
+              "rect": {
+                "x": 656,
+                "y": 35,
+                "w": 42,
+                "h": 42
+              },
+              "anchor": "c",
+              "selectorId": "vui-08a3cb4740c4463aa9bd9b4d44e8f565",
+              "name": "语音重播",
+              "style": {
+                "fill": "rgba(7, 12, 18, 0.54)",
+                "borderColor": "rgba(150, 180, 210, 0.14)",
+                "borderWidth": 1,
+                "radius": 999,
+                "opacity": 100,
+                "fontSize": 16,
+                "color": "#7fd4c8"
+              },
+              "props": {
+                "text": "▶",
+                "__smartTemplateRole": "history-voice"
+              },
+              "events": {}
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "transition": {
+    "exit": {
+      "preset": "fade",
+      "durationMs": 280,
+      "delayMs": 0
+    }
+  },
+  "name": "历史记录"
+}

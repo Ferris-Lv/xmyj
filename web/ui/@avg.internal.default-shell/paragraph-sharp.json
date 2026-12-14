@@ -1,0 +1,128 @@
+{
+  "version": 2,
+  "canvas": {
+    "width": 1920,
+    "height": 1080
+  },
+  "elements": [
+    {
+      "id": "background-mask",
+      "type": "background-mask",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "anchor": "c",
+      "selectorId": "vui-1833259f02245245b65fd9b6e4582697",
+      "name": "背景遮罩",
+      "refId": "background-mask",
+      "style": {
+        "fill": "transparent",
+        "opacity": 0
+      }
+    },
+    {
+      "id": "paragraph",
+      "type": "paragraph",
+      "rect": {
+        "x": 320,
+        "y": 72,
+        "w": 1280,
+        "h": 936
+      },
+      "anchor": "t",
+      "selectorId": "vui-ca4ac1a4a26b533f993aa61f277ae756",
+      "name": "整屏段落",
+      "refId": "paragraph",
+      "style": {
+        "fontFamily": "'PingFang SC', 'Microsoft YaHei', Arial, sans-serif",
+        "fontSize": 29,
+        "fontWeight": 500,
+        "color": "#eaf7ff",
+        "fill": "transparent",
+        "borderColor": "rgba(91, 207, 255, 0.18)",
+        "borderWidth": 0,
+        "radius": 4,
+        "backdropBlur": 0,
+        "letterSpacing": 0.6,
+        "textAlign": "left",
+        "opacity": 100
+      },
+      "props": {
+        "gap": 24,
+        "lineHeight": 1.68,
+        "inactiveColor": "#9fb9c8",
+        "readBehavior": {
+          "mode": "dim",
+          "followMode": "overflow"
+        },
+        "readStyle": {
+          "color": "#9fb9c8",
+          "opacity": 58,
+          "filter": {
+            "grayscale": 18,
+            "brightness": 84
+          },
+          "transform": {
+            "x": -4,
+            "scale": 100
+          },
+          "transition": {
+            "preset": "settle",
+            "durationMs": 200,
+            "delayMs": 0,
+            "easing": "ease-out"
+          }
+        },
+        "textPadding": {
+          "top": 52,
+          "right": 68,
+          "bottom": 52,
+          "left": 68
+        },
+        "backgroundImage": "",
+        "backgroundImageFit": "cover",
+        "backgroundImagePosition": "center",
+        "backgroundImageRepeat": "no-repeat",
+        "linearGradient": {
+          "enabled": false,
+          "angle": 180,
+          "startColor": "transparent",
+          "endColor": "transparent"
+        },
+        "frameDecoration": {
+          "borderTop": "",
+          "borderRight": "",
+          "borderBottom": "",
+          "borderLeft": "",
+          "borderRadius": "",
+          "boxShadow": ""
+        },
+        "textShadows": [
+          {
+            "offsetX": 0,
+            "offsetY": 1,
+            "blur": 2,
+            "color": "rgba(0, 0, 0, 0.85)"
+          },
+          {
+            "offsetX": 0,
+            "offsetY": 0,
+            "blur": 8,
+            "color": "rgba(81, 194, 255, 0.22)"
+          }
+        ],
+        "previewParagraphs": [
+          "记录编号 07：城区照明在凌晨三点十七分同时熄灭。",
+          "唯一仍在运转的终端，反复显示着同一句尚未解密的留言。",
+          "我按下确认键，冷光里终于浮出了一个名字。"
+        ],
+        "backdropColor": "transparent",
+        "backdropOpacity": 0
+      }
+    }
+  ],
+  "name": "段落 · 冷光档案"
+}

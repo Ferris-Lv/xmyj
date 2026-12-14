@@ -1,0 +1,636 @@
+{
+  "version": 1,
+  "buildId": "2026-12-13T15:54:36.931Z-9f0b40",
+  "engineVersion": "1.0.0",
+  "title": "小命要紧-生活经验模拟器",
+  "gameId": "7241a4c2-8434-416c-b533-f2a487aa69e8",
+  "entryChapter": "开始",
+  "chapters": [
+    {
+      "id": "开始",
+      "sourceId": "3218521f-9bf3-424b-9148-38c5214579d0",
+      "name": "开始",
+      "file": "chapters/942848dad995.json",
+      "size": 8962,
+      "hash": "942848dad995b5a4807a9eac1d46bf5b",
+      "scheduleRole": "event"
+    },
+    {
+      "id": "第1章 异地高烧",
+      "sourceId": "ch-bb183cb1-ecbe-4954-a7db-2182f0a51239",
+      "name": "第1章 异地高烧",
+      "file": "chapters/6d2875052f4e.json",
+      "size": 23359,
+      "hash": "6d2875052f4ead989e648fe76d772431",
+      "scheduleRole": "event"
+    },
+    {
+      "id": "第2章 退租押金",
+      "sourceId": "ch-b7eb05df-391f-4956-87eb-7a78e96320d1",
+      "name": "第2章 退租押金",
+      "file": "chapters/4025ec858273.json",
+      "size": 40740,
+      "hash": "4025ec8582733f71d953d9c252dd4a9f",
+      "scheduleRole": "event"
+    },
+    {
+      "id": "第3章 末班地铁",
+      "sourceId": "ch-707f636d-e1a6-4f22-a238-0e82726f992f",
+      "name": "第3章 末班地铁",
+      "file": "chapters/72f5e722a4ab.json",
+      "size": 20289,
+      "hash": "72f5e722a4ab866d12fbb210f77d4428",
+      "scheduleRole": "event"
+    },
+    {
+      "id": "第4章 手机丢失",
+      "sourceId": "ch-4b6107cf-7a6e-46f1-abed-aeab90f1ad18",
+      "name": "第4章 手机丢失",
+      "file": "chapters/ff8a5ce35211.json",
+      "size": 21267,
+      "hash": "ff8a5ce3521188059faa1e95ce93423d",
+      "scheduleRole": "event"
+    },
+    {
+      "id": "终章",
+      "sourceId": "ch-b373bbb1-8614-4dac-a53b-63a7985df5ca",
+      "name": "终章",
+      "file": "chapters/dc6e83893670.json",
+      "size": 1706,
+      "hash": "dc6e83893670eb155aafdeb970cd8cf3",
+      "scheduleRole": "event"
+    },
+    {
+      "id": "章节前处理",
+      "sourceId": "schedule-preprocessing",
+      "name": "章节前处理",
+      "file": "chapters/a04b8f7d3a95.json",
+      "size": 165,
+      "hash": "a04b8f7d3a95b0de80c0e8118eee5181",
+      "scheduleRole": "preprocessing"
+    }
+  ],
+  "preprocessingChapterId": "章节前处理",
+  "schedule": {
+    "id": "root",
+    "entryChapterIds": [],
+    "scheduledChapterIds": [
+      "开始",
+      "第1章 异地高烧",
+      "第2章 退租押金",
+      "第3章 末班地铁",
+      "第4章 手机丢失",
+      "终章"
+    ],
+    "strategy": {
+      "type": "graph"
+    },
+    "graph": {
+      "version": 1,
+      "nodes": [
+        {
+          "id": "flow-start",
+          "kind": "start",
+          "x": 48,
+          "y": 83
+        },
+        {
+          "id": "flow-chapter-1",
+          "kind": "chapter",
+          "chapterId": "开始",
+          "x": 412,
+          "y": 48
+        },
+        {
+          "id": "flow-chapter-2",
+          "kind": "chapter",
+          "chapterId": "第1章 异地高烧",
+          "x": 818,
+          "y": 48
+        },
+        {
+          "id": "flow-chapter-3",
+          "kind": "chapter",
+          "chapterId": "第2章 退租押金",
+          "x": 1224,
+          "y": 48
+        },
+        {
+          "id": "flow-end",
+          "kind": "end",
+          "x": 2848,
+          "y": 83
+        },
+        {
+          "id": "node-a19aa81c-62c5-4b2d-a457-29e6c1ca6db6",
+          "x": 1630,
+          "y": 48,
+          "kind": "chapter",
+          "chapterId": "第3章 末班地铁"
+        },
+        {
+          "id": "node-53280f6c-4afc-4372-9b2b-13fb6f97d802",
+          "x": 2036,
+          "y": 48,
+          "kind": "chapter",
+          "chapterId": "第4章 手机丢失"
+        },
+        {
+          "id": "node-dde12105-fc3a-461b-84d1-e58de56a847e",
+          "x": 2442,
+          "y": 48,
+          "kind": "chapter",
+          "chapterId": "终章"
+        }
+      ],
+      "edges": [
+        {
+          "id": "flow-edge-1",
+          "source": "flow-start",
+          "port": "next",
+          "target": "flow-chapter-1"
+        },
+        {
+          "id": "flow-edge-2",
+          "source": "flow-chapter-1",
+          "port": "next",
+          "target": "flow-chapter-2"
+        },
+        {
+          "id": "flow-edge-3",
+          "source": "flow-chapter-2",
+          "port": "next",
+          "target": "flow-chapter-3"
+        },
+        {
+          "id": "flow-edge-4",
+          "source": "flow-chapter-3",
+          "port": "next",
+          "target": "node-a19aa81c-62c5-4b2d-a457-29e6c1ca6db6"
+        },
+        {
+          "id": "edge-e5241af3-0a09-471e-80a7-895540f1a8a6",
+          "source": "node-a19aa81c-62c5-4b2d-a457-29e6c1ca6db6",
+          "port": "next",
+          "target": "node-53280f6c-4afc-4372-9b2b-13fb6f97d802"
+        },
+        {
+          "id": "edge-15209796-ac3f-4ae4-ab6f-ec322a7c9cfc",
+          "source": "node-53280f6c-4afc-4372-9b2b-13fb6f97d802",
+          "port": "next",
+          "target": "node-dde12105-fc3a-461b-84d1-e58de56a847e"
+        },
+        {
+          "id": "edge-f144ab05-0f88-4ba1-9bdc-7f79265da92f",
+          "source": "node-dde12105-fc3a-461b-84d1-e58de56a847e",
+          "port": "next",
+          "target": "flow-end"
+        }
+      ]
+    }
+  },
+  "meta": {
+    "file": "meta.json",
+    "size": 659832,
+    "hash": "76c193ac71e93007ef2d0ee5c293776b"
+  },
+  "assets": {
+    "52cbd0625822abede40320b9e80e1645": {
+      "type": "audio",
+      "originalName": "Soundroll - Trouble Maker.flac",
+      "file": "audio/52cbd0625822abede40320b9e80e1645.flac",
+      "size": 22882815,
+      "mime": "application/octet-stream"
+    },
+    "9058d668d38a735b50d443cd65e6d745": {
+      "type": "audio",
+      "originalName": "コーコーヤ - 特別な一日.mp3",
+      "file": "audio/9058d668d38a735b50d443cd65e6d745.mp3",
+      "size": 4653876,
+      "mime": "audio/mpeg"
+    },
+    "2e4eccce1cac22449e2e7f5deb790cd6": {
+      "type": "audio",
+      "originalName": "Porkkana - 雾　缀じた街　ふたつのかげ.flac",
+      "file": "audio/2e4eccce1cac22449e2e7f5deb790cd6.flac",
+      "size": 21296664,
+      "mime": "application/octet-stream"
+    },
+    "74244d47fadc953a4a5b439b6c99519c": {
+      "type": "image",
+      "originalName": "截屏2026-12-13 23.01.14.png",
+      "file": "images/74244d47fadc953a4a5b439b6c99519c.png",
+      "size": 24305,
+      "mime": "image/png"
+    },
+    "52cc92ea30eef9c678f78de829b381ff": {
+      "type": "image",
+      "originalName": "截屏2026-12-13 23.10.25.png",
+      "file": "images/52cc92ea30eef9c678f78de829b381ff.png",
+      "size": 17014,
+      "mime": "image/png"
+    },
+    "475c0c758b615fd93ef72ed82cf2ab08": {
+      "type": "image",
+      "originalName": "F70970368529C48E1EA2FFBC3689A030_1746536340775.w.jpg",
+      "file": "images/475c0c758b615fd93ef72ed82cf2ab08.jpg",
+      "size": 40658,
+      "mime": "image/jpeg"
+    },
+    "a12040e730f0717cc81a74b5360d7ac0": {
+      "type": "image",
+      "originalName": "生活-公寓走廊-1早.png",
+      "file": "images/a12040e730f0717cc81a74b5360d7ac0.png",
+      "size": 4246557,
+      "mime": "image/png"
+    },
+    "f54a7351c59bd7ac46d0c2354b48f5a9": {
+      "type": "image",
+      "originalName": "56bbc8c1447555c2abcacdb9a24c6d4ce81aa26d3c737d40.jpg",
+      "file": "images/f54a7351c59bd7ac46d0c2354b48f5a9.jpg",
+      "size": 751629,
+      "mime": "image/jpeg"
+    },
+    "dc159b2d514d6b5f1cce229eb3cde778": {
+      "type": "image",
+      "originalName": "f9998e04bd0fd7c4e754abb3.webp",
+      "file": "images/dc159b2d514d6b5f1cce229eb3cde778.webp",
+      "size": 145404,
+      "mime": "image/webp"
+    },
+    "05f672832010508c78a1a621328c08f6": {
+      "type": "image",
+      "originalName": "miaocut-jimeng-2026-12-01-5274-将图中人物表情分别改成难过，惊讶，平静的样子，分别输出三张图-original.png",
+      "file": "images/05f672832010508c78a1a621328c08f6.png",
+      "size": 1107854,
+      "mime": "image/png"
+    },
+    "a12c865853e69b97a41c10c2fd6a77c8": {
+      "type": "image",
+      "originalName": "e5509cb11e3640e6659ed3ee.webp",
+      "file": "images/a12c865853e69b97a41c10c2fd6a77c8.webp",
+      "size": 74018,
+      "mime": "image/webp"
+    },
+    "2cbc87f4a2c5a4d7938aa6ebd0a22e74": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-01-1438-将图中人物表情分别改成难过，惊讶，平静的样子，分别输出三张图_transparent.png",
+      "file": "images/2cbc87f4a2c5a4d7938aa6ebd0a22e74.png",
+      "size": 976960,
+      "mime": "image/png"
+    },
+    "85ae9161050010b1c479dcbd2a49d863": {
+      "type": "image",
+      "originalName": "7c86e8ae935aa3a3e03755fd.webp",
+      "file": "images/85ae9161050010b1c479dcbd2a49d863.webp",
+      "size": 74152,
+      "mime": "image/webp"
+    },
+    "baa9f4f7fc1820d025afcdf9188206da": {
+      "type": "image",
+      "originalName": "fimg-1b1bb60f_transparent.png",
+      "file": "images/baa9f4f7fc1820d025afcdf9188206da.png",
+      "size": 480416,
+      "mime": "image/png"
+    },
+    "20140a104dbdfb445d34764a3de87711": {
+      "type": "image",
+      "originalName": "f9fc975374776073f6a35d3d.webp",
+      "file": "images/20140a104dbdfb445d34764a3de87711.webp",
+      "size": 110778,
+      "mime": "image/webp"
+    },
+    "e9f2004c7680eeb776884eab8a10cf81": {
+      "type": "image",
+      "originalName": "e0fc6890dad849d2badd668016ba3862_transparent.png",
+      "file": "images/e9f2004c7680eeb776884eab8a10cf81.png",
+      "size": 1292720,
+      "mime": "image/png"
+    },
+    "7874d3c6fee6beff8b844647ac97e79b": {
+      "type": "image",
+      "originalName": "5d2b82ffe54caef9ac00562c.webp",
+      "file": "images/7874d3c6fee6beff8b844647ac97e79b.webp",
+      "size": 128136,
+      "mime": "image/webp"
+    },
+    "af22f5cef47ffb65408b4dfa0866935c": {
+      "type": "image",
+      "originalName": "5fff4f1c8711c059f9cdc4fc9b205ef20eb8a16a295dc306.jpg",
+      "file": "images/af22f5cef47ffb65408b4dfa0866935c.jpg",
+      "size": 874564,
+      "mime": "image/jpeg"
+    },
+    "6f8b79c471e1ca7343e69c8ec53769b0": {
+      "type": "image",
+      "originalName": "4704ab0fc8601b5465f79664.webp",
+      "file": "images/6f8b79c471e1ca7343e69c8ec53769b0.webp",
+      "size": 125592,
+      "mime": "image/webp"
+    },
+    "a35a4198975d73b13fb262ec15c5ddf4": {
+      "type": "image",
+      "originalName": "bf8861801e09ed7845921257.webp",
+      "file": "images/a35a4198975d73b13fb262ec15c5ddf4.webp",
+      "size": 63302,
+      "mime": "image/webp"
+    },
+    "733797b57835c438ab77c08981c50c90": {
+      "type": "image",
+      "originalName": "IMG_0729.jpg",
+      "file": "images/733797b57835c438ab77c08981c50c90.jpg",
+      "size": 12288946,
+      "mime": "image/jpeg"
+    },
+    "a548c25450e4005c287885dafd243c7a": {
+      "type": "image",
+      "originalName": "家庭-男0男生房间_1早.png",
+      "file": "images/a548c25450e4005c287885dafd243c7a.png",
+      "size": 4311972,
+      "mime": "image/png"
+    },
+    "6cb5eb242c17d3bda53c367cdb83bb4c": {
+      "type": "image",
+      "originalName": "家庭-男0男生房间_4夜_开灯.png",
+      "file": "images/6cb5eb242c17d3bda53c367cdb83bb4c.png",
+      "size": 3628187,
+      "mime": "image/png"
+    },
+    "35eceaca82493aee8635e84adbea72fd": {
+      "type": "image",
+      "originalName": "功能-医院.png",
+      "file": "images/35eceaca82493aee8635e84adbea72fd.png",
+      "size": 11064199,
+      "mime": "image/png"
+    },
+    "75bd442fe0eb65f5585ccb051a9082c1": {
+      "type": "image",
+      "originalName": "IMG_20261129_204029.jpg",
+      "file": "images/75bd442fe0eb65f5585ccb051a9082c1.jpg",
+      "size": 6704012,
+      "mime": "image/jpeg"
+    },
+    "22ea8b009e1011eefccb0aaf266bce17": {
+      "type": "image",
+      "originalName": "IMG_20261129_204156.jpg",
+      "file": "images/22ea8b009e1011eefccb0aaf266bce17.jpg",
+      "size": 3842817,
+      "mime": "image/jpeg"
+    },
+    "9b437ada0116c5fecf8bdc20df3e0cff": {
+      "type": "image",
+      "originalName": "IMG_20261129_205752.jpg",
+      "file": "images/9b437ada0116c5fecf8bdc20df3e0cff.jpg",
+      "size": 2786483,
+      "mime": "image/jpeg"
+    },
+    "fabb27d920a0d0adbddf7eccdba08a46": {
+      "type": "image",
+      "originalName": "dji_mimo_20251128_154940_0_1764410572290_photo_e.jpg",
+      "file": "images/fabb27d920a0d0adbddf7eccdba08a46.jpg",
+      "size": 3536288,
+      "mime": "image/jpeg"
+    },
+    "ed65ecbe33b11619166c69e56aa7785f": {
+      "type": "image",
+      "originalName": "IMG_0855.jpg",
+      "file": "images/ed65ecbe33b11619166c69e56aa7785f.jpg",
+      "size": 19413664,
+      "mime": "image/jpeg"
+    },
+    "a108a763cb4a7f20c97706dfcfcf6a0b": {
+      "type": "image",
+      "originalName": "yishuzi-art.png",
+      "file": "images/a108a763cb4a7f20c97706dfcfcf6a0b.png",
+      "size": 45608,
+      "mime": "image/png"
+    },
+    "de3183cba539ab09740843d35b024ad5": {
+      "type": "image",
+      "originalName": "IMG_20261213_221610.jpg",
+      "file": "images/de3183cba539ab09740843d35b024ad5.jpg",
+      "size": 3355854,
+      "mime": "image/jpeg"
+    },
+    "80beb99be4a0b2e98d1a9cc82ebf3f6c": {
+      "type": "image",
+      "originalName": "IMG_20261213_221543.jpg",
+      "file": "images/80beb99be4a0b2e98d1a9cc82ebf3f6c.jpg",
+      "size": 3015465,
+      "mime": "image/jpeg"
+    },
+    "4599b215d0a26e52f827c2175b3d5269": {
+      "type": "image",
+      "originalName": "IMG_20261213_221359.jpg",
+      "file": "images/4599b215d0a26e52f827c2175b3d5269.jpg",
+      "size": 6133359,
+      "mime": "image/jpeg"
+    },
+    "292723c39939d0c9a3a1a8ccfad293e4": {
+      "type": "image",
+      "originalName": "IMG_20261213_221107.jpg",
+      "file": "images/292723c39939d0c9a3a1a8ccfad293e4.jpg",
+      "size": 6967781,
+      "mime": "image/jpeg"
+    },
+    "29aa2b344be869fb7b4af49ea296ac72": {
+      "type": "image",
+      "originalName": "IMG_20251203_225637.jpg",
+      "file": "images/29aa2b344be869fb7b4af49ea296ac72.jpg",
+      "size": 3511086,
+      "mime": "image/jpeg"
+    },
+    "31a9f386ffe4b8f298d90709f9af1727": {
+      "type": "image",
+      "originalName": "IMG_20261129_204547.jpg",
+      "file": "images/31a9f386ffe4b8f298d90709f9af1727.jpg",
+      "size": 4708632,
+      "mime": "image/jpeg"
+    },
+    "8e36b993274a3446b34b217e8886041d": {
+      "type": "image",
+      "originalName": "IMG_20261129_204643.jpg",
+      "file": "images/8e36b993274a3446b34b217e8886041d.jpg",
+      "size": 6291671,
+      "mime": "image/jpeg"
+    },
+    "11c46d6b0739036bff02034b22b5fac5": {
+      "type": "image",
+      "originalName": "IMG_20261213_221641.jpg",
+      "file": "images/11c46d6b0739036bff02034b22b5fac5.jpg",
+      "size": 3847676,
+      "mime": "image/jpeg"
+    },
+    "98a341cd7783fb4d69e9b831d9d70482": {
+      "type": "font",
+      "originalName": "alimama-shuhei-bold.ttf",
+      "file": "fonts/98a341cd7783fb4d69e9b831d9d70482.ttf",
+      "size": 1360412,
+      "mime": "font/ttf"
+    },
+    "fdd991014a49c8793ff6e5b0cdeb1100": {
+      "type": "font",
+      "originalName": "noto-serif-sc-noto-serif-sc-license-notice.txt",
+      "file": "fonts/fdd991014a49c8793ff6e5b0cdeb1100.txt",
+      "size": 4840,
+      "mime": "application/octet-stream"
+    },
+    "8e36cb696f12912ce993c59169827f6d": {
+      "type": "font",
+      "originalName": "NotoSerifSC-Variable.ttf",
+      "file": "fonts/8e36cb696f12912ce993c59169827f6d.ttf",
+      "size": 25053412,
+      "mime": "font/ttf"
+    }
+  },
+  "pathToHash": {
+    "bgm/soundroll - trouble maker.flac": "audio/52cbd0625822abede40320b9e80e1645.flac",
+    "52cbd0625822abede40320b9e80e1645": "audio/52cbd0625822abede40320b9e80e1645.flac",
+    "bgm/コーコーヤ - 特別な一日.mp3": "audio/9058d668d38a735b50d443cd65e6d745.mp3",
+    "9058d668d38a735b50d443cd65e6d745": "audio/9058d668d38a735b50d443cd65e6d745.mp3",
+    "bgm/porkkana - 雾　缀じた街　ふたつのかげ.flac": "audio/2e4eccce1cac22449e2e7f5deb790cd6.flac",
+    "2e4eccce1cac22449e2e7f5deb790cd6": "audio/2e4eccce1cac22449e2e7f5deb790cd6.flac",
+    "ui/截屏2026-12-13 23.01.14.png": "images/74244d47fadc953a4a5b439b6c99519c.png",
+    "74244d47fadc953a4a5b439b6c99519c": "images/74244d47fadc953a4a5b439b6c99519c.png",
+    "ui/截屏2026-12-13 23.10.25.png": "images/52cc92ea30eef9c678f78de829b381ff.png",
+    "52cc92ea30eef9c678f78de829b381ff": "images/52cc92ea30eef9c678f78de829b381ff.png",
+    "ui/f70970368529c48e1ea2ffbc3689a030_1746536340775.w.jpg": "images/475c0c758b615fd93ef72ed82cf2ab08.jpg",
+    "475c0c758b615fd93ef72ed82cf2ab08": "images/475c0c758b615fd93ef72ed82cf2ab08.jpg",
+    "backgrounds/生活-公寓走廊-1早.png": "images/a12040e730f0717cc81a74b5360d7ac0.png",
+    "a12040e730f0717cc81a74b5360d7ac0": "images/a12040e730f0717cc81a74b5360d7ac0.png",
+    "characters/56bbc8c1447555c2abcacdb9a24c6d4ce81aa26d3c737d40.jpg": "images/f54a7351c59bd7ac46d0c2354b48f5a9.jpg",
+    "f54a7351c59bd7ac46d0c2354b48f5a9": "images/f54a7351c59bd7ac46d0c2354b48f5a9.jpg",
+    "characters/.generated/dialogue-portraits/f9998e04bd0fd7c4e754abb3.webp": "images/dc159b2d514d6b5f1cce229eb3cde778.webp",
+    "dc159b2d514d6b5f1cce229eb3cde778": "images/dc159b2d514d6b5f1cce229eb3cde778.webp",
+    "characters/miaocut-jimeng-2026-12-01-5274-将图中人物表情分别改成难过，惊讶，平静的样子，分别输出三张图-original.png": "images/05f672832010508c78a1a621328c08f6.png",
+    "05f672832010508c78a1a621328c08f6": "images/05f672832010508c78a1a621328c08f6.png",
+    "characters/.generated/dialogue-portraits/e5509cb11e3640e6659ed3ee.webp": "images/a12c865853e69b97a41c10c2fd6a77c8.webp",
+    "a12c865853e69b97a41c10c2fd6a77c8": "images/a12c865853e69b97a41c10c2fd6a77c8.webp",
+    "characters/jimeng-2026-12-01-1438-将图中人物表情分别改成难过，惊讶，平静的样子，分别输出三张图_transparent.png": "images/2cbc87f4a2c5a4d7938aa6ebd0a22e74.png",
+    "2cbc87f4a2c5a4d7938aa6ebd0a22e74": "images/2cbc87f4a2c5a4d7938aa6ebd0a22e74.png",
+    "characters/.generated/dialogue-portraits/7c86e8ae935aa3a3e03755fd.webp": "images/85ae9161050010b1c479dcbd2a49d863.webp",
+    "85ae9161050010b1c479dcbd2a49d863": "images/85ae9161050010b1c479dcbd2a49d863.webp",
+    "characters/fimg-1b1bb60f_transparent.png": "images/baa9f4f7fc1820d025afcdf9188206da.png",
+    "baa9f4f7fc1820d025afcdf9188206da": "images/baa9f4f7fc1820d025afcdf9188206da.png",
+    "characters/.generated/dialogue-portraits/f9fc975374776073f6a35d3d.webp": "images/20140a104dbdfb445d34764a3de87711.webp",
+    "20140a104dbdfb445d34764a3de87711": "images/20140a104dbdfb445d34764a3de87711.webp",
+    "characters/e0fc6890dad849d2badd668016ba3862_transparent.png": "images/e9f2004c7680eeb776884eab8a10cf81.png",
+    "e9f2004c7680eeb776884eab8a10cf81": "images/e9f2004c7680eeb776884eab8a10cf81.png",
+    "characters/.generated/dialogue-portraits/5d2b82ffe54caef9ac00562c.webp": "images/7874d3c6fee6beff8b844647ac97e79b.webp",
+    "7874d3c6fee6beff8b844647ac97e79b": "images/7874d3c6fee6beff8b844647ac97e79b.webp",
+    "characters/5fff4f1c8711c059f9cdc4fc9b205ef20eb8a16a295dc306.jpg": "images/af22f5cef47ffb65408b4dfa0866935c.jpg",
+    "af22f5cef47ffb65408b4dfa0866935c": "images/af22f5cef47ffb65408b4dfa0866935c.jpg",
+    "characters/.generated/dialogue-portraits/4704ab0fc8601b5465f79664.webp": "images/6f8b79c471e1ca7343e69c8ec53769b0.webp",
+    "6f8b79c471e1ca7343e69c8ec53769b0": "images/6f8b79c471e1ca7343e69c8ec53769b0.webp",
+    "characters/.generated/dialogue-portraits/bf8861801e09ed7845921257.webp": "images/a35a4198975d73b13fb262ec15c5ddf4.webp",
+    "a35a4198975d73b13fb262ec15c5ddf4": "images/a35a4198975d73b13fb262ec15c5ddf4.webp",
+    "backgrounds/img_0729.jpg": "images/733797b57835c438ab77c08981c50c90.jpg",
+    "733797b57835c438ab77c08981c50c90": "images/733797b57835c438ab77c08981c50c90.jpg",
+    "backgrounds/家庭-男0男生房间_1早.png": "images/a548c25450e4005c287885dafd243c7a.png",
+    "a548c25450e4005c287885dafd243c7a": "images/a548c25450e4005c287885dafd243c7a.png",
+    "backgrounds/家庭-男0男生房间_4夜_开灯.png": "images/6cb5eb242c17d3bda53c367cdb83bb4c.png",
+    "6cb5eb242c17d3bda53c367cdb83bb4c": "images/6cb5eb242c17d3bda53c367cdb83bb4c.png",
+    "backgrounds/功能-医院.png": "images/35eceaca82493aee8635e84adbea72fd.png",
+    "35eceaca82493aee8635e84adbea72fd": "images/35eceaca82493aee8635e84adbea72fd.png",
+    "backgrounds/img_20261129_204029.jpg": "images/75bd442fe0eb65f5585ccb051a9082c1.jpg",
+    "75bd442fe0eb65f5585ccb051a9082c1": "images/75bd442fe0eb65f5585ccb051a9082c1.jpg",
+    "backgrounds/img_20261129_204156.jpg": "images/22ea8b009e1011eefccb0aaf266bce17.jpg",
+    "22ea8b009e1011eefccb0aaf266bce17": "images/22ea8b009e1011eefccb0aaf266bce17.jpg",
+    "backgrounds/img_20261129_205752.jpg": "images/9b437ada0116c5fecf8bdc20df3e0cff.jpg",
+    "9b437ada0116c5fecf8bdc20df3e0cff": "images/9b437ada0116c5fecf8bdc20df3e0cff.jpg",
+    "backgrounds/dji_mimo_20251128_154940_0_1764410572290_photo_e.jpg": "images/fabb27d920a0d0adbddf7eccdba08a46.jpg",
+    "fabb27d920a0d0adbddf7eccdba08a46": "images/fabb27d920a0d0adbddf7eccdba08a46.jpg",
+    "backgrounds/img_0855.jpg": "images/ed65ecbe33b11619166c69e56aa7785f.jpg",
+    "ed65ecbe33b11619166c69e56aa7785f": "images/ed65ecbe33b11619166c69e56aa7785f.jpg",
+    "backgrounds/yishuzi-art.png": "images/a108a763cb4a7f20c97706dfcfcf6a0b.png",
+    "a108a763cb4a7f20c97706dfcfcf6a0b": "images/a108a763cb4a7f20c97706dfcfcf6a0b.png",
+    "backgrounds/img_20261213_221610.jpg": "images/de3183cba539ab09740843d35b024ad5.jpg",
+    "de3183cba539ab09740843d35b024ad5": "images/de3183cba539ab09740843d35b024ad5.jpg",
+    "backgrounds/img_20261213_221543.jpg": "images/80beb99be4a0b2e98d1a9cc82ebf3f6c.jpg",
+    "80beb99be4a0b2e98d1a9cc82ebf3f6c": "images/80beb99be4a0b2e98d1a9cc82ebf3f6c.jpg",
+    "backgrounds/img_20261213_221359.jpg": "images/4599b215d0a26e52f827c2175b3d5269.jpg",
+    "4599b215d0a26e52f827c2175b3d5269": "images/4599b215d0a26e52f827c2175b3d5269.jpg",
+    "backgrounds/img_20261213_221107.jpg": "images/292723c39939d0c9a3a1a8ccfad293e4.jpg",
+    "292723c39939d0c9a3a1a8ccfad293e4": "images/292723c39939d0c9a3a1a8ccfad293e4.jpg",
+    "backgrounds/img_20251203_225637.jpg": "images/29aa2b344be869fb7b4af49ea296ac72.jpg",
+    "29aa2b344be869fb7b4af49ea296ac72": "images/29aa2b344be869fb7b4af49ea296ac72.jpg",
+    "backgrounds/img_20261129_204547.jpg": "images/31a9f386ffe4b8f298d90709f9af1727.jpg",
+    "31a9f386ffe4b8f298d90709f9af1727": "images/31a9f386ffe4b8f298d90709f9af1727.jpg",
+    "backgrounds/img_20261129_204643.jpg": "images/8e36b993274a3446b34b217e8886041d.jpg",
+    "8e36b993274a3446b34b217e8886041d": "images/8e36b993274a3446b34b217e8886041d.jpg",
+    "backgrounds/img_20261213_221641.jpg": "images/11c46d6b0739036bff02034b22b5fac5.jpg",
+    "11c46d6b0739036bff02034b22b5fac5": "images/11c46d6b0739036bff02034b22b5fac5.jpg",
+    "fonts/alimama-shuhei-bold.ttf": "fonts/98a341cd7783fb4d69e9b831d9d70482.ttf",
+    "98a341cd7783fb4d69e9b831d9d70482": "fonts/98a341cd7783fb4d69e9b831d9d70482.ttf",
+    "fonts/licenses/noto-serif-sc-noto-serif-sc-license-notice.txt": "fonts/fdd991014a49c8793ff6e5b0cdeb1100.txt",
+    "fdd991014a49c8793ff6e5b0cdeb1100": "fonts/fdd991014a49c8793ff6e5b0cdeb1100.txt",
+    "fonts/notoserifsc-variable.ttf": "fonts/8e36cb696f12912ce993c59169827f6d.ttf",
+    "8e36cb696f12912ce993c59169827f6d": "fonts/8e36cb696f12912ce993c59169827f6d.ttf",
+    "soundroll - trouble maker.flac": "audio/52cbd0625822abede40320b9e80e1645.flac",
+    "コーコーヤ - 特別な一日.mp3": "audio/9058d668d38a735b50d443cd65e6d745.mp3",
+    "porkkana - 雾　缀じた街　ふたつのかげ.flac": "audio/2e4eccce1cac22449e2e7f5deb790cd6.flac",
+    "截屏2026-12-13 23.01.14.png": "images/74244d47fadc953a4a5b439b6c99519c.png",
+    "截屏2026-12-13 23.10.25.png": "images/52cc92ea30eef9c678f78de829b381ff.png",
+    "f70970368529c48e1ea2ffbc3689a030_1746536340775.w.jpg": "images/475c0c758b615fd93ef72ed82cf2ab08.jpg",
+    "生活-公寓走廊-1早.png": "images/a12040e730f0717cc81a74b5360d7ac0.png",
+    "56bbc8c1447555c2abcacdb9a24c6d4ce81aa26d3c737d40.jpg": "images/f54a7351c59bd7ac46d0c2354b48f5a9.jpg",
+    "f9998e04bd0fd7c4e754abb3.webp": "images/dc159b2d514d6b5f1cce229eb3cde778.webp",
+    "miaocut-jimeng-2026-12-01-5274-将图中人物表情分别改成难过，惊讶，平静的样子，分别输出三张图-original.png": "images/05f672832010508c78a1a621328c08f6.png",
+    "e5509cb11e3640e6659ed3ee.webp": "images/a12c865853e69b97a41c10c2fd6a77c8.webp",
+    "jimeng-2026-12-01-1438-将图中人物表情分别改成难过，惊讶，平静的样子，分别输出三张图_transparent.png": "images/2cbc87f4a2c5a4d7938aa6ebd0a22e74.png",
+    "7c86e8ae935aa3a3e03755fd.webp": "images/85ae9161050010b1c479dcbd2a49d863.webp",
+    "fimg-1b1bb60f_transparent.png": "images/baa9f4f7fc1820d025afcdf9188206da.png",
+    "f9fc975374776073f6a35d3d.webp": "images/20140a104dbdfb445d34764a3de87711.webp",
+    "e0fc6890dad849d2badd668016ba3862_transparent.png": "images/e9f2004c7680eeb776884eab8a10cf81.png",
+    "5d2b82ffe54caef9ac00562c.webp": "images/7874d3c6fee6beff8b844647ac97e79b.webp",
+    "5fff4f1c8711c059f9cdc4fc9b205ef20eb8a16a295dc306.jpg": "images/af22f5cef47ffb65408b4dfa0866935c.jpg",
+    "4704ab0fc8601b5465f79664.webp": "images/6f8b79c471e1ca7343e69c8ec53769b0.webp",
+    "bf8861801e09ed7845921257.webp": "images/a35a4198975d73b13fb262ec15c5ddf4.webp",
+    "img_0729.jpg": "images/733797b57835c438ab77c08981c50c90.jpg",
+    "家庭-男0男生房间_1早.png": "images/a548c25450e4005c287885dafd243c7a.png",
+    "家庭-男0男生房间_4夜_开灯.png": "images/6cb5eb242c17d3bda53c367cdb83bb4c.png",
+    "功能-医院.png": "images/35eceaca82493aee8635e84adbea72fd.png",
+    "img_20261129_204029.jpg": "images/75bd442fe0eb65f5585ccb051a9082c1.jpg",
+    "img_20261129_204156.jpg": "images/22ea8b009e1011eefccb0aaf266bce17.jpg",
+    "img_20261129_205752.jpg": "images/9b437ada0116c5fecf8bdc20df3e0cff.jpg",
+    "dji_mimo_20251128_154940_0_1764410572290_photo_e.jpg": "images/fabb27d920a0d0adbddf7eccdba08a46.jpg",
+    "img_0855.jpg": "images/ed65ecbe33b11619166c69e56aa7785f.jpg",
+    "yishuzi-art.png": "images/a108a763cb4a7f20c97706dfcfcf6a0b.png",
+    "img_20261213_221610.jpg": "images/de3183cba539ab09740843d35b024ad5.jpg",
+    "img_20261213_221543.jpg": "images/80beb99be4a0b2e98d1a9cc82ebf3f6c.jpg",
+    "img_20261213_221359.jpg": "images/4599b215d0a26e52f827c2175b3d5269.jpg",
+    "img_20261213_221107.jpg": "images/292723c39939d0c9a3a1a8ccfad293e4.jpg",
+    "img_20251203_225637.jpg": "images/29aa2b344be869fb7b4af49ea296ac72.jpg",
+    "img_20261129_204547.jpg": "images/31a9f386ffe4b8f298d90709f9af1727.jpg",
+    "img_20261129_204643.jpg": "images/8e36b993274a3446b34b217e8886041d.jpg",
+    "img_20261213_221641.jpg": "images/11c46d6b0739036bff02034b22b5fac5.jpg",
+    "alimama-shuhei-bold.ttf": "fonts/98a341cd7783fb4d69e9b831d9d70482.ttf",
+    "noto-serif-sc-noto-serif-sc-license-notice.txt": "fonts/fdd991014a49c8793ff6e5b0cdeb1100.txt",
+    "notoserifsc-variable.ttf": "fonts/8e36cb696f12912ce993c59169827f6d.ttf"
+  },
+  "galleryThumbnails": {
+    "version": 1,
+    "maxEdge": 512,
+    "variants": {
+      "images/6cb5eb242c17d3bda53c367cdb83bb4c.png": "gallery-thumbnails/6cb5eb242c17d3bda53c367cdb83bb4c.webp",
+      "images/35eceaca82493aee8635e84adbea72fd.png": "gallery-thumbnails/35eceaca82493aee8635e84adbea72fd.webp",
+      "images/a548c25450e4005c287885dafd243c7a.png": "gallery-thumbnails/a548c25450e4005c287885dafd243c7a.webp",
+      "images/a12040e730f0717cc81a74b5360d7ac0.png": "gallery-thumbnails/a12040e730f0717cc81a74b5360d7ac0.webp",
+      "images/733797b57835c438ab77c08981c50c90.jpg": "gallery-thumbnails/733797b57835c438ab77c08981c50c90.webp",
+      "images/fabb27d920a0d0adbddf7eccdba08a46.jpg": "gallery-thumbnails/fabb27d920a0d0adbddf7eccdba08a46.webp",
+      "images/ed65ecbe33b11619166c69e56aa7785f.jpg": "gallery-thumbnails/ed65ecbe33b11619166c69e56aa7785f.webp",
+      "images/29aa2b344be869fb7b4af49ea296ac72.jpg": "gallery-thumbnails/29aa2b344be869fb7b4af49ea296ac72.webp",
+      "images/75bd442fe0eb65f5585ccb051a9082c1.jpg": "gallery-thumbnails/75bd442fe0eb65f5585ccb051a9082c1.webp",
+      "images/22ea8b009e1011eefccb0aaf266bce17.jpg": "gallery-thumbnails/22ea8b009e1011eefccb0aaf266bce17.webp",
+      "images/8e36b993274a3446b34b217e8886041d.jpg": "gallery-thumbnails/8e36b993274a3446b34b217e8886041d.webp",
+      "images/31a9f386ffe4b8f298d90709f9af1727.jpg": "gallery-thumbnails/31a9f386ffe4b8f298d90709f9af1727.webp",
+      "images/9b437ada0116c5fecf8bdc20df3e0cff.jpg": "gallery-thumbnails/9b437ada0116c5fecf8bdc20df3e0cff.webp",
+      "images/292723c39939d0c9a3a1a8ccfad293e4.jpg": "gallery-thumbnails/292723c39939d0c9a3a1a8ccfad293e4.webp",
+      "images/4599b215d0a26e52f827c2175b3d5269.jpg": "gallery-thumbnails/4599b215d0a26e52f827c2175b3d5269.webp",
+      "images/80beb99be4a0b2e98d1a9cc82ebf3f6c.jpg": "gallery-thumbnails/80beb99be4a0b2e98d1a9cc82ebf3f6c.webp",
+      "images/de3183cba539ab09740843d35b024ad5.jpg": "gallery-thumbnails/de3183cba539ab09740843d35b024ad5.webp",
+      "images/a108a763cb4a7f20c97706dfcfcf6a0b.png": "gallery-thumbnails/a108a763cb4a7f20c97706dfcfcf6a0b.webp",
+      "images/11c46d6b0739036bff02034b22b5fac5.jpg": "gallery-thumbnails/11c46d6b0739036bff02034b22b5fac5.webp"
+    }
+  }
+}

@@ -1,0 +1,1252 @@
+{
+  "version": 2,
+  "canvas": {
+    "width": 1920,
+    "height": 1080
+  },
+  "elements": [
+    {
+      "id": "toolbar",
+      "type": "rect",
+      "rect": {
+        "x": 360,
+        "y": 1027,
+        "w": 1200,
+        "h": 48
+      },
+      "anchor": "b",
+      "selectorId": "vui-671cb5b343f856e3b947937d94eccb99",
+      "name": "工具栏底图",
+      "style": {
+        "fontSize": 18,
+        "color": "#e8edf2",
+        "fill": "transparent",
+        "borderColor": "rgba(127, 212, 200, 0.28)",
+        "borderWidth": 0,
+        "radius": 27,
+        "letterSpacing": 1,
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "rise",
+          "durationMs": 420,
+          "delayMs": 30
+        },
+        "exit": {
+          "preset": "sink",
+          "durationMs": 220,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "toolbarBackdrop": true,
+        "toolbarOriginId": "toolbar"
+      }
+    },
+    {
+      "id": "toolbar-part-1",
+      "type": "toolbar-button",
+      "rect": {
+        "x": 384,
+        "y": 1031,
+        "w": 128,
+        "h": 40
+      },
+      "anchor": "b",
+      "selectorId": "vui-2a35315837b3515ba7fcabd93efd9483",
+      "name": "跳过按钮",
+      "style": {
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "rise",
+          "durationMs": 420,
+          "delayMs": 30
+        },
+        "exit": {
+          "preset": "sink",
+          "durationMs": 220,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "__smartTemplateRole": "toolbar-button",
+        "toolbarAction": "skip",
+        "toolbarLabel": "跳过",
+        "toolbarOriginId": "toolbar",
+        "toolbarStandalone": true,
+        "accentColor": "#7fd4c8"
+      },
+      "children": [
+        {
+          "id": "toolbar-part-1-0",
+          "type": "rect",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 128,
+            "h": 40
+          },
+          "anchor": "c",
+          "selectorId": "vui-1f040549d41456ddb24b44c53fe546fb",
+          "name": "跳过按钮",
+          "style": {
+            "fill": "transparent",
+            "borderColor": "transparent",
+            "borderWidth": 1,
+            "radius": 17,
+            "color": "#e8edf2",
+            "opacity": 100
+          },
+          "props": {
+            "text": "",
+            "__smartTemplateAction": "skip",
+            "__smartTemplateRole": "toolbar-surface"
+          },
+          "events": {}
+        },
+        {
+          "id": "toolbar-part-1-1",
+          "type": "image",
+          "rect": {
+            "x": 20,
+            "y": 8,
+            "w": 24,
+            "h": 24
+          },
+          "anchor": "c",
+          "selectorId": "vui-a1d15cedc5d15421955302fd71d115a2",
+          "name": "跳过图标",
+          "style": {
+            "opacity": 100
+          },
+          "props": {
+            "__smartTemplateRole": "toolbar-icon",
+            "asset": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23e8edf2%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m4%206%206%206-6%206V6Zm8%200%206%206-6%206V6Zm8%200v12%22%20%2F%3E%3C%2Fsvg%3E",
+            "fit": "contain",
+            "imageHover": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%237fd4c8%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m4%206%206%206-6%206V6Zm8%200%206%206-6%206V6Zm8%200v12%22%20%2F%3E%3C%2Fsvg%3E",
+            "imageOn": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%237fd4c8%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m4%206%206%206-6%206V6Zm8%200%206%206-6%206V6Zm8%200v12%22%20%2F%3E%3C%2Fsvg%3E"
+          },
+          "events": {}
+        },
+        {
+          "id": "toolbar-part-1-2",
+          "type": "text",
+          "rect": {
+            "x": 52,
+            "y": 8,
+            "w": 56,
+            "h": 24
+          },
+          "anchor": "c",
+          "selectorId": "vui-14549b22cd195de2b217c12f60edbb2f",
+          "name": "跳过文字",
+          "style": {
+            "fontSize": 18,
+            "fontWeight": 400,
+            "color": "#e8edf2",
+            "letterSpacing": 1,
+            "textAlign": "center",
+            "opacity": 100
+          },
+          "props": {
+            "text": "跳过",
+            "__smartTemplateRole": "toolbar-label"
+          },
+          "events": {}
+        },
+        {
+          "id": "toolbar-part-1-3",
+          "type": "rect",
+          "rect": {
+            "x": 127,
+            "y": 11,
+            "w": 1,
+            "h": 18
+          },
+          "anchor": "c",
+          "selectorId": "vui-2faa98da1df9586498ac8b0e11d56f42",
+          "name": "跳过分隔线",
+          "style": {
+            "fill": "rgba(170,210,204,.28)",
+            "opacity": 100
+          },
+          "props": {
+            "__smartTemplateRole": "toolbar-separator"
+          },
+          "events": {}
+        }
+      ]
+    },
+    {
+      "id": "toolbar-part-2",
+      "type": "toolbar-button",
+      "rect": {
+        "x": 512,
+        "y": 1031,
+        "w": 128,
+        "h": 40
+      },
+      "anchor": "b",
+      "selectorId": "vui-d9734b2a659b5bec9286670eaabfd49c",
+      "name": "自动按钮",
+      "style": {
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "rise",
+          "durationMs": 420,
+          "delayMs": 30
+        },
+        "exit": {
+          "preset": "sink",
+          "durationMs": 220,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "__smartTemplateRole": "toolbar-button",
+        "toolbarAction": "auto",
+        "toolbarLabel": "自动",
+        "toolbarOriginId": "toolbar",
+        "toolbarStandalone": true,
+        "accentColor": "#7fd4c8"
+      },
+      "children": [
+        {
+          "id": "toolbar-part-2-0",
+          "type": "rect",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 128,
+            "h": 40
+          },
+          "anchor": "c",
+          "selectorId": "vui-f20246f0cde25b19be8f33ca1798a324",
+          "name": "自动按钮",
+          "style": {
+            "fill": "transparent",
+            "borderColor": "transparent",
+            "borderWidth": 1,
+            "radius": 17,
+            "color": "#e8edf2",
+            "opacity": 100
+          },
+          "props": {
+            "text": "",
+            "__smartTemplateAction": "auto",
+            "__smartTemplateRole": "toolbar-surface"
+          },
+          "events": {}
+        },
+        {
+          "id": "toolbar-part-2-1",
+          "type": "image",
+          "rect": {
+            "x": 20,
+            "y": 8,
+            "w": 24,
+            "h": 24
+          },
+          "anchor": "c",
+          "selectorId": "vui-133937b893f35edda149eecb6e20845a",
+          "name": "自动图标",
+          "style": {
+            "opacity": 100
+          },
+          "props": {
+            "__smartTemplateRole": "toolbar-icon",
+            "asset": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23e8edf2%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M7%205.5%2018%2012%207%2018.5v-13Z%22%20%2F%3E%3C%2Fsvg%3E",
+            "fit": "contain",
+            "imageHover": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%237fd4c8%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M7%205.5%2018%2012%207%2018.5v-13Z%22%20%2F%3E%3C%2Fsvg%3E",
+            "imageOn": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%237fd4c8%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M7%205.5%2018%2012%207%2018.5v-13Z%22%20%2F%3E%3C%2Fsvg%3E"
+          },
+          "events": {}
+        },
+        {
+          "id": "toolbar-part-2-2",
+          "type": "text",
+          "rect": {
+            "x": 52,
+            "y": 8,
+            "w": 56,
+            "h": 24
+          },
+          "anchor": "c",
+          "selectorId": "vui-0fc549172ae450bf92d288052f84c204",
+          "name": "自动文字",
+          "style": {
+            "fontSize": 18,
+            "fontWeight": 400,
+            "color": "#e8edf2",
+            "letterSpacing": 1,
+            "textAlign": "center",
+            "opacity": 100
+          },
+          "props": {
+            "text": "自动",
+            "__smartTemplateRole": "toolbar-label"
+          },
+          "events": {}
+        },
+        {
+          "id": "toolbar-part-2-3",
+          "type": "rect",
+          "rect": {
+            "x": 127,
+            "y": 11,
+            "w": 1,
+            "h": 18
+          },
+          "anchor": "c",
+          "selectorId": "vui-47a48b8fe6c7522082186969cd4c6ee8",
+          "name": "自动分隔线",
+          "style": {
+            "fill": "rgba(170,210,204,.28)",
+            "opacity": 100
+          },
+          "props": {
+            "__smartTemplateRole": "toolbar-separator"
+          },
+          "events": {}
+        }
+      ]
+    },
+    {
+      "id": "toolbar-part-3",
+      "type": "toolbar-button",
+      "rect": {
+        "x": 640,
+        "y": 1031,
+        "w": 128,
+        "h": 40
+      },
+      "anchor": "b",
+      "selectorId": "vui-75d1b722e2cc5a768999ea7749ae73e5",
+      "name": "存档按钮",
+      "style": {
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "rise",
+          "durationMs": 420,
+          "delayMs": 30
+        },
+        "exit": {
+          "preset": "sink",
+          "durationMs": 220,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "__smartTemplateRole": "toolbar-button",
+        "toolbarAction": "save",
+        "toolbarLabel": "存档",
+        "toolbarOriginId": "toolbar",
+        "toolbarStandalone": true,
+        "accentColor": "#7fd4c8"
+      },
+      "children": [
+        {
+          "id": "toolbar-part-3-0",
+          "type": "rect",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 128,
+            "h": 40
+          },
+          "anchor": "c",
+          "selectorId": "vui-58f58dd19b465fe5b54c51e5f33ff707",
+          "name": "存档按钮",
+          "style": {
+            "fill": "transparent",
+            "borderColor": "transparent",
+            "borderWidth": 1,
+            "radius": 17,
+            "color": "#e8edf2",
+            "opacity": 100
+          },
+          "props": {
+            "text": "",
+            "__smartTemplateAction": "save",
+            "__smartTemplateRole": "toolbar-surface"
+          },
+          "events": {}
+        },
+        {
+          "id": "toolbar-part-3-1",
+          "type": "image",
+          "rect": {
+            "x": 20,
+            "y": 8,
+            "w": 24,
+            "h": 24
+          },
+          "anchor": "c",
+          "selectorId": "vui-b49d199c69b75fe19e9cb4eb50fa1fc2",
+          "name": "存档图标",
+          "style": {
+            "opacity": 100
+          },
+          "props": {
+            "__smartTemplateRole": "toolbar-icon",
+            "asset": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23e8edf2%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%204h11l3%203v13H5V4Z%22%20%2F%3E%3Cpath%20d%3D%22M8%204v6h8V5M8%2020v-6h8v6%22%20%2F%3E%3C%2Fsvg%3E",
+            "fit": "contain",
+            "imageHover": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%237fd4c8%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%204h11l3%203v13H5V4Z%22%20%2F%3E%3Cpath%20d%3D%22M8%204v6h8V5M8%2020v-6h8v6%22%20%2F%3E%3C%2Fsvg%3E",
+            "imageOn": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%237fd4c8%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%204h11l3%203v13H5V4Z%22%20%2F%3E%3Cpath%20d%3D%22M8%204v6h8V5M8%2020v-6h8v6%22%20%2F%3E%3C%2Fsvg%3E"
+          },
+          "events": {}
+        },
+        {
+          "id": "toolbar-part-3-2",
+          "type": "text",
+          "rect": {
+            "x": 52,
+            "y": 8,
+            "w": 56,
+            "h": 24
+          },
+          "anchor": "c",
+          "selectorId": "vui-1dfa1deef6885b3a948b12f259fb7028",
+          "name": "存档文字",
+          "style": {
+            "fontSize": 18,
+            "fontWeight": 400,
+            "color": "#e8edf2",
+            "letterSpacing": 1,
+            "textAlign": "center",
+            "opacity": 100
+          },
+          "props": {
+            "text": "存档",
+            "__smartTemplateRole": "toolbar-label"
+          },
+          "events": {}
+        },
+        {
+          "id": "toolbar-part-3-3",
+          "type": "rect",
+          "rect": {
+            "x": 127,
+            "y": 11,
+            "w": 1,
+            "h": 18
+          },
+          "anchor": "c",
+          "selectorId": "vui-f292b4f484425b2c839ad903b2b6b4fe",
+          "name": "存档分隔线",
+          "style": {
+            "fill": "rgba(170,210,204,.28)",
+            "opacity": 100
+          },
+          "props": {
+            "__smartTemplateRole": "toolbar-separator"
+          },
+          "events": {}
+        }
+      ]
+    },
+    {
+      "id": "toolbar-part-4",
+      "type": "toolbar-button",
+      "rect": {
+        "x": 768,
+        "y": 1031,
+        "w": 128,
+        "h": 40
+      },
+      "anchor": "b",
+      "selectorId": "vui-76beb595ed1b590191535860fd8f3cd2",
+      "name": "读档按钮",
+      "style": {
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "rise",
+          "durationMs": 420,
+          "delayMs": 30
+        },
+        "exit": {
+          "preset": "sink",
+          "durationMs": 220,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "__smartTemplateRole": "toolbar-button",
+        "toolbarAction": "load",
+        "toolbarLabel": "读档",
+        "toolbarOriginId": "toolbar",
+        "toolbarStandalone": true,
+        "accentColor": "#7fd4c8"
+      },
+      "children": [
+        {
+          "id": "toolbar-part-4-0",
+          "type": "rect",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 128,
+            "h": 40
+          },
+          "anchor": "c",
+          "selectorId": "vui-52c982b3760558fba3368393a5162566",
+          "name": "读档按钮",
+          "style": {
+            "fill": "transparent",
+            "borderColor": "transparent",
+            "borderWidth": 1,
+            "radius": 17,
+            "color": "#e8edf2",
+            "opacity": 100
+          },
+          "props": {
+            "text": "",
+            "__smartTemplateAction": "load",
+            "__smartTemplateRole": "toolbar-surface"
+          },
+          "events": {}
+        },
+        {
+          "id": "toolbar-part-4-1",
+          "type": "image",
+          "rect": {
+            "x": 20,
+            "y": 8,
+            "w": 24,
+            "h": 24
+          },
+          "anchor": "c",
+          "selectorId": "vui-bddd80d0a84450e08fc5b5541eef835c",
+          "name": "读档图标",
+          "style": {
+            "opacity": 100
+          },
+          "props": {
+            "__smartTemplateRole": "toolbar-icon",
+            "asset": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23e8edf2%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%204h11l3%203v13H5V4Z%22%20%2F%3E%3Cpath%20d%3D%22M12%2016V8m-3%203%203-3%203%203%22%20%2F%3E%3C%2Fsvg%3E",
+            "fit": "contain",
+            "imageHover": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%237fd4c8%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%204h11l3%203v13H5V4Z%22%20%2F%3E%3Cpath%20d%3D%22M12%2016V8m-3%203%203-3%203%203%22%20%2F%3E%3C%2Fsvg%3E",
+            "imageOn": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%237fd4c8%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%204h11l3%203v13H5V4Z%22%20%2F%3E%3Cpath%20d%3D%22M12%2016V8m-3%203%203-3%203%203%22%20%2F%3E%3C%2Fsvg%3E"
+          },
+          "events": {}
+        },
+        {
+          "id": "toolbar-part-4-2",
+          "type": "text",
+          "rect": {
+            "x": 52,
+            "y": 8,
+            "w": 56,
+            "h": 24
+          },
+          "anchor": "c",
+          "selectorId": "vui-ab4380541a525a4fa587b45fc8ce92fb",
+          "name": "读档文字",
+          "style": {
+            "fontSize": 18,
+            "fontWeight": 400,
+            "color": "#e8edf2",
+            "letterSpacing": 1,
+            "textAlign": "center",
+            "opacity": 100
+          },
+          "props": {
+            "text": "读档",
+            "__smartTemplateRole": "toolbar-label"
+          },
+          "events": {}
+        },
+        {
+          "id": "toolbar-part-4-3",
+          "type": "rect",
+          "rect": {
+            "x": 127,
+            "y": 11,
+            "w": 1,
+            "h": 18
+          },
+          "anchor": "c",
+          "selectorId": "vui-b1fac646cc25539ab5e53220d7f763d5",
+          "name": "读档分隔线",
+          "style": {
+            "fill": "rgba(170,210,204,.28)",
+            "opacity": 100
+          },
+          "props": {
+            "__smartTemplateRole": "toolbar-separator"
+          },
+          "events": {}
+        }
+      ]
+    },
+    {
+      "id": "toolbar-part-5",
+      "type": "toolbar-button",
+      "rect": {
+        "x": 896,
+        "y": 1031,
+        "w": 128,
+        "h": 40
+      },
+      "anchor": "b",
+      "selectorId": "vui-2f1c43301acc515896622819669dae45",
+      "name": "快存按钮",
+      "style": {
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "rise",
+          "durationMs": 420,
+          "delayMs": 30
+        },
+        "exit": {
+          "preset": "sink",
+          "durationMs": 220,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "__smartTemplateRole": "toolbar-button",
+        "toolbarAction": "quickSave",
+        "toolbarLabel": "快存",
+        "toolbarOriginId": "toolbar",
+        "toolbarStandalone": true,
+        "accentColor": "#7fd4c8"
+      },
+      "children": [
+        {
+          "id": "toolbar-part-5-0",
+          "type": "rect",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 128,
+            "h": 40
+          },
+          "anchor": "c",
+          "selectorId": "vui-c58a3a272d095c51a9a571f7c81ce53d",
+          "name": "快存按钮",
+          "style": {
+            "fill": "transparent",
+            "borderColor": "transparent",
+            "borderWidth": 1,
+            "radius": 17,
+            "color": "#e8edf2",
+            "opacity": 100
+          },
+          "props": {
+            "text": "",
+            "__smartTemplateAction": "quickSave",
+            "__smartTemplateRole": "toolbar-surface"
+          },
+          "events": {}
+        },
+        {
+          "id": "toolbar-part-5-1",
+          "type": "image",
+          "rect": {
+            "x": 20,
+            "y": 8,
+            "w": 24,
+            "h": 24
+          },
+          "anchor": "c",
+          "selectorId": "vui-57dd80e404e65c46a3d3700f9a6a7142",
+          "name": "快存图标",
+          "style": {
+            "opacity": 100
+          },
+          "props": {
+            "__smartTemplateRole": "toolbar-icon",
+            "asset": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23e8edf2%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m13%202-7%2012h6l-1%208%207-12h-6l1-8Z%22%20%2F%3E%3C%2Fsvg%3E",
+            "fit": "contain",
+            "imageHover": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%237fd4c8%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m13%202-7%2012h6l-1%208%207-12h-6l1-8Z%22%20%2F%3E%3C%2Fsvg%3E",
+            "imageOn": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%237fd4c8%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m13%202-7%2012h6l-1%208%207-12h-6l1-8Z%22%20%2F%3E%3C%2Fsvg%3E"
+          },
+          "events": {}
+        },
+        {
+          "id": "toolbar-part-5-2",
+          "type": "text",
+          "rect": {
+            "x": 52,
+            "y": 8,
+            "w": 56,
+            "h": 24
+          },
+          "anchor": "c",
+          "selectorId": "vui-e55d615a4c455872ba9b7de54a0a700c",
+          "name": "快存文字",
+          "style": {
+            "fontSize": 18,
+            "fontWeight": 400,
+            "color": "#e8edf2",
+            "letterSpacing": 1,
+            "textAlign": "center",
+            "opacity": 100
+          },
+          "props": {
+            "text": "快存",
+            "__smartTemplateRole": "toolbar-label"
+          },
+          "events": {}
+        },
+        {
+          "id": "toolbar-part-5-3",
+          "type": "rect",
+          "rect": {
+            "x": 127,
+            "y": 11,
+            "w": 1,
+            "h": 18
+          },
+          "anchor": "c",
+          "selectorId": "vui-371d0a0684a054c7816b4eaee8b6cb32",
+          "name": "快存分隔线",
+          "style": {
+            "fill": "rgba(170,210,204,.28)",
+            "opacity": 100
+          },
+          "props": {
+            "__smartTemplateRole": "toolbar-separator"
+          },
+          "events": {}
+        }
+      ]
+    },
+    {
+      "id": "toolbar-part-6",
+      "type": "toolbar-button",
+      "rect": {
+        "x": 1024,
+        "y": 1031,
+        "w": 128,
+        "h": 40
+      },
+      "anchor": "b",
+      "selectorId": "vui-ca800d163a1b53ce8bfe40d7acc912f6",
+      "name": "快读按钮",
+      "style": {
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "rise",
+          "durationMs": 420,
+          "delayMs": 30
+        },
+        "exit": {
+          "preset": "sink",
+          "durationMs": 220,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "__smartTemplateRole": "toolbar-button",
+        "toolbarAction": "quickLoad",
+        "toolbarLabel": "快读",
+        "toolbarOriginId": "toolbar",
+        "toolbarStandalone": true,
+        "accentColor": "#7fd4c8"
+      },
+      "children": [
+        {
+          "id": "toolbar-part-6-0",
+          "type": "rect",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 128,
+            "h": 40
+          },
+          "anchor": "c",
+          "selectorId": "vui-5d2b6490ebb159e0a653f74772e642e2",
+          "name": "快读按钮",
+          "style": {
+            "fill": "transparent",
+            "borderColor": "transparent",
+            "borderWidth": 1,
+            "radius": 17,
+            "color": "#e8edf2",
+            "opacity": 100
+          },
+          "props": {
+            "text": "",
+            "__smartTemplateAction": "quickLoad",
+            "__smartTemplateRole": "toolbar-surface"
+          },
+          "events": {}
+        },
+        {
+          "id": "toolbar-part-6-1",
+          "type": "image",
+          "rect": {
+            "x": 20,
+            "y": 8,
+            "w": 24,
+            "h": 24
+          },
+          "anchor": "c",
+          "selectorId": "vui-a5de742ac0b0502e9a68add3d06e62db",
+          "name": "快读图标",
+          "style": {
+            "opacity": 100
+          },
+          "props": {
+            "__smartTemplateRole": "toolbar-icon",
+            "asset": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23e8edf2%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M6%2010%2012%204l6%206M12%204v11%22%20%2F%3E%3Cpath%20d%3D%22M5%2015v5h14v-5%22%20%2F%3E%3C%2Fsvg%3E",
+            "fit": "contain",
+            "imageHover": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%237fd4c8%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M6%2010%2012%204l6%206M12%204v11%22%20%2F%3E%3Cpath%20d%3D%22M5%2015v5h14v-5%22%20%2F%3E%3C%2Fsvg%3E",
+            "imageOn": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%237fd4c8%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M6%2010%2012%204l6%206M12%204v11%22%20%2F%3E%3Cpath%20d%3D%22M5%2015v5h14v-5%22%20%2F%3E%3C%2Fsvg%3E"
+          },
+          "events": {}
+        },
+        {
+          "id": "toolbar-part-6-2",
+          "type": "text",
+          "rect": {
+            "x": 52,
+            "y": 8,
+            "w": 56,
+            "h": 24
+          },
+          "anchor": "c",
+          "selectorId": "vui-75b467a08abb511f82afb56d138413ff",
+          "name": "快读文字",
+          "style": {
+            "fontSize": 18,
+            "fontWeight": 400,
+            "color": "#e8edf2",
+            "letterSpacing": 1,
+            "textAlign": "center",
+            "opacity": 100
+          },
+          "props": {
+            "text": "快读",
+            "__smartTemplateRole": "toolbar-label"
+          },
+          "events": {}
+        },
+        {
+          "id": "toolbar-part-6-3",
+          "type": "rect",
+          "rect": {
+            "x": 127,
+            "y": 11,
+            "w": 1,
+            "h": 18
+          },
+          "anchor": "c",
+          "selectorId": "vui-c385635503845d4f92d7f9013233c9cc",
+          "name": "快读分隔线",
+          "style": {
+            "fill": "rgba(170,210,204,.28)",
+            "opacity": 100
+          },
+          "props": {
+            "__smartTemplateRole": "toolbar-separator"
+          },
+          "events": {}
+        }
+      ]
+    },
+    {
+      "id": "toolbar-part-7",
+      "type": "toolbar-button",
+      "rect": {
+        "x": 1152,
+        "y": 1031,
+        "w": 128,
+        "h": 40
+      },
+      "anchor": "b",
+      "selectorId": "vui-e16ce885a48d54019be0c198dabf0e59",
+      "name": "历史按钮",
+      "style": {
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "rise",
+          "durationMs": 420,
+          "delayMs": 30
+        },
+        "exit": {
+          "preset": "sink",
+          "durationMs": 220,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "__smartTemplateRole": "toolbar-button",
+        "toolbarAction": "history",
+        "toolbarLabel": "历史",
+        "toolbarOriginId": "toolbar",
+        "toolbarStandalone": true,
+        "accentColor": "#7fd4c8"
+      },
+      "children": [
+        {
+          "id": "toolbar-part-7-0",
+          "type": "rect",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 128,
+            "h": 40
+          },
+          "anchor": "c",
+          "selectorId": "vui-246306155d7f52d2a6199489e84ceafc",
+          "name": "历史按钮",
+          "style": {
+            "fill": "transparent",
+            "borderColor": "transparent",
+            "borderWidth": 1,
+            "radius": 17,
+            "color": "#e8edf2",
+            "opacity": 100
+          },
+          "props": {
+            "text": "",
+            "__smartTemplateAction": "history",
+            "__smartTemplateRole": "toolbar-surface"
+          },
+          "events": {}
+        },
+        {
+          "id": "toolbar-part-7-1",
+          "type": "image",
+          "rect": {
+            "x": 20,
+            "y": 8,
+            "w": 24,
+            "h": 24
+          },
+          "anchor": "c",
+          "selectorId": "vui-5ef4265843f85c98b47d2a57022a31bd",
+          "name": "历史图标",
+          "style": {
+            "opacity": 100
+          },
+          "props": {
+            "__smartTemplateRole": "toolbar-icon",
+            "asset": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23e8edf2%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M4%2012a8%208%200%201%200%202.2-5.5L4%208.7%22%20%2F%3E%3Cpath%20d%3D%22M4%204v4.7h4.7M12%208v4l3%202%22%20%2F%3E%3C%2Fsvg%3E",
+            "fit": "contain",
+            "imageHover": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%237fd4c8%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M4%2012a8%208%200%201%200%202.2-5.5L4%208.7%22%20%2F%3E%3Cpath%20d%3D%22M4%204v4.7h4.7M12%208v4l3%202%22%20%2F%3E%3C%2Fsvg%3E",
+            "imageOn": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%237fd4c8%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M4%2012a8%208%200%201%200%202.2-5.5L4%208.7%22%20%2F%3E%3Cpath%20d%3D%22M4%204v4.7h4.7M12%208v4l3%202%22%20%2F%3E%3C%2Fsvg%3E"
+          },
+          "events": {}
+        },
+        {
+          "id": "toolbar-part-7-2",
+          "type": "text",
+          "rect": {
+            "x": 52,
+            "y": 8,
+            "w": 56,
+            "h": 24
+          },
+          "anchor": "c",
+          "selectorId": "vui-18d1b80ad4015ffeb728af1a3eb72cb5",
+          "name": "历史文字",
+          "style": {
+            "fontSize": 18,
+            "fontWeight": 400,
+            "color": "#e8edf2",
+            "letterSpacing": 1,
+            "textAlign": "center",
+            "opacity": 100
+          },
+          "props": {
+            "text": "历史",
+            "__smartTemplateRole": "toolbar-label"
+          },
+          "events": {}
+        },
+        {
+          "id": "toolbar-part-7-3",
+          "type": "rect",
+          "rect": {
+            "x": 127,
+            "y": 11,
+            "w": 1,
+            "h": 18
+          },
+          "anchor": "c",
+          "selectorId": "vui-12ca13dde29e5d97bc06865cf4e15337",
+          "name": "历史分隔线",
+          "style": {
+            "fill": "rgba(170,210,204,.28)",
+            "opacity": 100
+          },
+          "props": {
+            "__smartTemplateRole": "toolbar-separator"
+          },
+          "events": {}
+        }
+      ]
+    },
+    {
+      "id": "toolbar-part-8",
+      "type": "toolbar-button",
+      "rect": {
+        "x": 1280,
+        "y": 1031,
+        "w": 128,
+        "h": 40
+      },
+      "anchor": "b",
+      "selectorId": "vui-02f218d72e465d34b728723c13cc3e97",
+      "name": "设置按钮",
+      "style": {
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "rise",
+          "durationMs": 420,
+          "delayMs": 30
+        },
+        "exit": {
+          "preset": "sink",
+          "durationMs": 220,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "__smartTemplateRole": "toolbar-button",
+        "toolbarAction": "settings",
+        "toolbarLabel": "设置",
+        "toolbarOriginId": "toolbar",
+        "toolbarStandalone": true,
+        "accentColor": "#7fd4c8"
+      },
+      "children": [
+        {
+          "id": "toolbar-part-8-0",
+          "type": "rect",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 128,
+            "h": 40
+          },
+          "anchor": "c",
+          "selectorId": "vui-b6aef341e99c57688cb0cef6a205e32b",
+          "name": "设置按钮",
+          "style": {
+            "fill": "transparent",
+            "borderColor": "transparent",
+            "borderWidth": 1,
+            "radius": 17,
+            "color": "#e8edf2",
+            "opacity": 100
+          },
+          "props": {
+            "text": "",
+            "__smartTemplateAction": "settings",
+            "__smartTemplateRole": "toolbar-surface"
+          },
+          "events": {}
+        },
+        {
+          "id": "toolbar-part-8-1",
+          "type": "image",
+          "rect": {
+            "x": 20,
+            "y": 8,
+            "w": 24,
+            "h": 24
+          },
+          "anchor": "c",
+          "selectorId": "vui-84820aaa6a2d5c078f88c6361b4e2139",
+          "name": "设置图标",
+          "style": {
+            "opacity": 100
+          },
+          "props": {
+            "__smartTemplateRole": "toolbar-icon",
+            "asset": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23e8edf2%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M9.8%203.6%2010.5%202h3l.7%201.6%201.9.8%201.6-.6%202.1%202.1-.6%201.6.8%201.9%201.6.7v3l-1.6.7-.8%201.9.6%201.6-2.1%202.1-1.6-.6-1.9.8-.7%201.6h-3l-.7-1.6-1.9-.8-1.6.6-2.1-2.1.6-1.6-.8-1.9-1.6-.7v-3l1.6-.7.8-1.9-.6-1.6%202.1-2.1%201.6.6%201.9-.8Z%22%20%2F%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%223%22%20%2F%3E%3C%2Fsvg%3E",
+            "fit": "contain",
+            "imageHover": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%237fd4c8%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M9.8%203.6%2010.5%202h3l.7%201.6%201.9.8%201.6-.6%202.1%202.1-.6%201.6.8%201.9%201.6.7v3l-1.6.7-.8%201.9.6%201.6-2.1%202.1-1.6-.6-1.9.8-.7%201.6h-3l-.7-1.6-1.9-.8-1.6.6-2.1-2.1.6-1.6-.8-1.9-1.6-.7v-3l1.6-.7.8-1.9-.6-1.6%202.1-2.1%201.6.6%201.9-.8Z%22%20%2F%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%223%22%20%2F%3E%3C%2Fsvg%3E",
+            "imageOn": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%237fd4c8%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M9.8%203.6%2010.5%202h3l.7%201.6%201.9.8%201.6-.6%202.1%202.1-.6%201.6.8%201.9%201.6.7v3l-1.6.7-.8%201.9.6%201.6-2.1%202.1-1.6-.6-1.9.8-.7%201.6h-3l-.7-1.6-1.9-.8-1.6.6-2.1-2.1.6-1.6-.8-1.9-1.6-.7v-3l1.6-.7.8-1.9-.6-1.6%202.1-2.1%201.6.6%201.9-.8Z%22%20%2F%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%223%22%20%2F%3E%3C%2Fsvg%3E"
+          },
+          "events": {}
+        },
+        {
+          "id": "toolbar-part-8-2",
+          "type": "text",
+          "rect": {
+            "x": 52,
+            "y": 8,
+            "w": 56,
+            "h": 24
+          },
+          "anchor": "c",
+          "selectorId": "vui-a4e8ec08cf3f55198c2236b68783e025",
+          "name": "设置文字",
+          "style": {
+            "fontSize": 18,
+            "fontWeight": 400,
+            "color": "#e8edf2",
+            "letterSpacing": 1,
+            "textAlign": "center",
+            "opacity": 100
+          },
+          "props": {
+            "text": "设置",
+            "__smartTemplateRole": "toolbar-label"
+          },
+          "events": {}
+        },
+        {
+          "id": "toolbar-part-8-3",
+          "type": "rect",
+          "rect": {
+            "x": 127,
+            "y": 11,
+            "w": 1,
+            "h": 18
+          },
+          "anchor": "c",
+          "selectorId": "vui-9591611f2a7d54dbae21eaebde990c70",
+          "name": "设置分隔线",
+          "style": {
+            "fill": "rgba(170,210,204,.28)",
+            "opacity": 100
+          },
+          "props": {
+            "__smartTemplateRole": "toolbar-separator"
+          },
+          "events": {}
+        }
+      ]
+    },
+    {
+      "id": "toolbar-part-9",
+      "type": "toolbar-button",
+      "rect": {
+        "x": 1408,
+        "y": 1031,
+        "w": 128,
+        "h": 40
+      },
+      "anchor": "b",
+      "selectorId": "vui-fbb2e18252985253a7594be509babd61",
+      "name": "隐藏按钮",
+      "style": {
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "rise",
+          "durationMs": 420,
+          "delayMs": 30
+        },
+        "exit": {
+          "preset": "sink",
+          "durationMs": 220,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "__smartTemplateRole": "toolbar-button",
+        "toolbarAction": "hide",
+        "toolbarLabel": "隐藏",
+        "toolbarOriginId": "toolbar",
+        "toolbarStandalone": true,
+        "accentColor": "#7fd4c8"
+      },
+      "children": [
+        {
+          "id": "toolbar-part-9-0",
+          "type": "rect",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 128,
+            "h": 40
+          },
+          "anchor": "c",
+          "selectorId": "vui-4b44f9cfdecd56519ad7c9911bb5fbae",
+          "name": "隐藏按钮",
+          "style": {
+            "fill": "transparent",
+            "borderColor": "transparent",
+            "borderWidth": 1,
+            "radius": 17,
+            "color": "#e8edf2",
+            "opacity": 100
+          },
+          "props": {
+            "text": "",
+            "__smartTemplateAction": "hide",
+            "__smartTemplateRole": "toolbar-surface"
+          },
+          "events": {}
+        },
+        {
+          "id": "toolbar-part-9-1",
+          "type": "image",
+          "rect": {
+            "x": 20,
+            "y": 8,
+            "w": 24,
+            "h": 24
+          },
+          "anchor": "c",
+          "selectorId": "vui-e8c3450fdfbc506f8dc73c196d5c2621",
+          "name": "隐藏图标",
+          "style": {
+            "opacity": 100
+          },
+          "props": {
+            "__smartTemplateRole": "toolbar-icon",
+            "asset": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23e8edf2%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%203%2021%2021M10.6%2010.6a2%202%200%200%200%202.8%202.8M9.8%205.2A10.8%2010.8%200%200%201%2012%205c5.2%200%209%207%209%207a16.5%2016.5%200%200%201-2.3%203.2M6.1%206.1C4.1%207.6%203%2012%203%2012s3.8%207%209%207c1.1%200%202.1-.2%203-.5%22%20%2F%3E%3C%2Fsvg%3E",
+            "fit": "contain",
+            "imageHover": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%237fd4c8%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%203%2021%2021M10.6%2010.6a2%202%200%200%200%202.8%202.8M9.8%205.2A10.8%2010.8%200%200%201%2012%205c5.2%200%209%207%209%207a16.5%2016.5%200%200%201-2.3%203.2M6.1%206.1C4.1%207.6%203%2012%203%2012s3.8%207%209%207c1.1%200%202.1-.2%203-.5%22%20%2F%3E%3C%2Fsvg%3E",
+            "imageOn": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%237fd4c8%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%203%2021%2021M10.6%2010.6a2%202%200%200%200%202.8%202.8M9.8%205.2A10.8%2010.8%200%200%201%2012%205c5.2%200%209%207%209%207a16.5%2016.5%200%200%201-2.3%203.2M6.1%206.1C4.1%207.6%203%2012%203%2012s3.8%207%209%207c1.1%200%202.1-.2%203-.5%22%20%2F%3E%3C%2Fsvg%3E"
+          },
+          "events": {}
+        },
+        {
+          "id": "toolbar-part-9-2",
+          "type": "text",
+          "rect": {
+            "x": 52,
+            "y": 8,
+            "w": 56,
+            "h": 24
+          },
+          "anchor": "c",
+          "selectorId": "vui-5b062cb412385dc9b2771261783cb1c4",
+          "name": "隐藏文字",
+          "style": {
+            "fontSize": 18,
+            "fontWeight": 400,
+            "color": "#e8edf2",
+            "letterSpacing": 1,
+            "textAlign": "center",
+            "opacity": 100
+          },
+          "props": {
+            "text": "隐藏",
+            "__smartTemplateRole": "toolbar-label"
+          },
+          "events": {}
+        }
+      ]
+    }
+  ],
+  "name": "对话工具栏"
+}
