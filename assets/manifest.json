@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "buildId": "2026-12-13T15:54:36.931Z-9f0b40",
+  "buildId": "2026-12-14T13:18:36.835Z-8df61e",
   "engineVersion": "1.0.0",
   "title": "小命要紧-生活经验模拟器",
   "gameId": "7241a4c2-8434-416c-b533-f2a487aa69e8",
@@ -19,18 +19,18 @@
       "id": "第1章 异地高烧",
       "sourceId": "ch-bb183cb1-ecbe-4954-a7db-2182f0a51239",
       "name": "第1章 异地高烧",
-      "file": "chapters/6d2875052f4e.json",
-      "size": 23359,
-      "hash": "6d2875052f4ead989e648fe76d772431",
+      "file": "chapters/99d14c12494f.json",
+      "size": 23693,
+      "hash": "99d14c12494f50a0e358dbfdf1ea2401",
       "scheduleRole": "event"
     },
     {
       "id": "第2章 退租押金",
       "sourceId": "ch-b7eb05df-391f-4956-87eb-7a78e96320d1",
       "name": "第2章 退租押金",
-      "file": "chapters/4025ec858273.json",
-      "size": 40740,
-      "hash": "4025ec8582733f71d953d9c252dd4a9f",
+      "file": "chapters/a3ea3295dc9c.json",
+      "size": 41274,
+      "hash": "a3ea3295dc9cee37d63797f005711154",
       "scheduleRole": "event"
     },
     {
@@ -214,6 +214,13 @@
       "originalName": "Porkkana - 雾　缀じた街　ふたつのかげ.flac",
       "file": "audio/2e4eccce1cac22449e2e7f5deb790cd6.flac",
       "size": 21296664,
+      "mime": "application/octet-stream"
+    },
+    "f44d28e69ed35e801b6e24b3be0efa65": {
+      "type": "audio",
+      "originalName": "(K)NoW_NAME - Second Son.flac",
+      "file": "audio/f44d28e69ed35e801b6e24b3be0efa65.flac",
+      "size": 10691125,
       "mime": "application/octet-stream"
     },
     "74244d47fadc953a4a5b439b6c99519c": {
@@ -490,6 +497,8 @@
     "9058d668d38a735b50d443cd65e6d745": "audio/9058d668d38a735b50d443cd65e6d745.mp3",
     "bgm/porkkana - 雾　缀じた街　ふたつのかげ.flac": "audio/2e4eccce1cac22449e2e7f5deb790cd6.flac",
     "2e4eccce1cac22449e2e7f5deb790cd6": "audio/2e4eccce1cac22449e2e7f5deb790cd6.flac",
+    "bgm/(k)now_name - second son.flac": "audio/f44d28e69ed35e801b6e24b3be0efa65.flac",
+    "f44d28e69ed35e801b6e24b3be0efa65": "audio/f44d28e69ed35e801b6e24b3be0efa65.flac",
     "ui/截屏2026-12-13 23.01.14.png": "images/74244d47fadc953a4a5b439b6c99519c.png",
     "74244d47fadc953a4a5b439b6c99519c": "images/74244d47fadc953a4a5b439b6c99519c.png",
     "ui/截屏2026-12-13 23.10.25.png": "images/52cc92ea30eef9c678f78de829b381ff.png",
@@ -569,6 +578,7 @@
     "soundroll - trouble maker.flac": "audio/52cbd0625822abede40320b9e80e1645.flac",
     "コーコーヤ - 特別な一日.mp3": "audio/9058d668d38a735b50d443cd65e6d745.mp3",
     "porkkana - 雾　缀じた街　ふたつのかげ.flac": "audio/2e4eccce1cac22449e2e7f5deb790cd6.flac",
+    "(k)now_name - second son.flac": "audio/f44d28e69ed35e801b6e24b3be0efa65.flac",
     "截屏2026-12-13 23.01.14.png": "images/74244d47fadc953a4a5b439b6c99519c.png",
     "截屏2026-12-13 23.10.25.png": "images/52cc92ea30eef9c678f78de829b381ff.png",
     "f70970368529c48e1ea2ffbc3689a030_1746536340775.w.jpg": "images/475c0c758b615fd93ef72ed82cf2ab08.jpg",
@@ -612,8 +622,8 @@
     "version": 1,
     "maxEdge": 512,
     "variants": {
-      "images/6cb5eb242c17d3bda53c367cdb83bb4c.png": "gallery-thumbnails/6cb5eb242c17d3bda53c367cdb83bb4c.webp",
       "images/35eceaca82493aee8635e84adbea72fd.png": "gallery-thumbnails/35eceaca82493aee8635e84adbea72fd.webp",
+      "images/6cb5eb242c17d3bda53c367cdb83bb4c.png": "gallery-thumbnails/6cb5eb242c17d3bda53c367cdb83bb4c.webp",
       "images/a548c25450e4005c287885dafd243c7a.png": "gallery-thumbnails/a548c25450e4005c287885dafd243c7a.webp",
       "images/a12040e730f0717cc81a74b5360d7ac0.png": "gallery-thumbnails/a12040e730f0717cc81a74b5360d7ac0.webp",
       "images/733797b57835c438ab77c08981c50c90.jpg": "gallery-thumbnails/733797b57835c438ab77c08981c50c90.webp",
@@ -622,15 +632,15 @@
       "images/29aa2b344be869fb7b4af49ea296ac72.jpg": "gallery-thumbnails/29aa2b344be869fb7b4af49ea296ac72.webp",
       "images/75bd442fe0eb65f5585ccb051a9082c1.jpg": "gallery-thumbnails/75bd442fe0eb65f5585ccb051a9082c1.webp",
       "images/22ea8b009e1011eefccb0aaf266bce17.jpg": "gallery-thumbnails/22ea8b009e1011eefccb0aaf266bce17.webp",
-      "images/8e36b993274a3446b34b217e8886041d.jpg": "gallery-thumbnails/8e36b993274a3446b34b217e8886041d.webp",
       "images/31a9f386ffe4b8f298d90709f9af1727.jpg": "gallery-thumbnails/31a9f386ffe4b8f298d90709f9af1727.webp",
+      "images/8e36b993274a3446b34b217e8886041d.jpg": "gallery-thumbnails/8e36b993274a3446b34b217e8886041d.webp",
       "images/9b437ada0116c5fecf8bdc20df3e0cff.jpg": "gallery-thumbnails/9b437ada0116c5fecf8bdc20df3e0cff.webp",
-      "images/292723c39939d0c9a3a1a8ccfad293e4.jpg": "gallery-thumbnails/292723c39939d0c9a3a1a8ccfad293e4.webp",
       "images/4599b215d0a26e52f827c2175b3d5269.jpg": "gallery-thumbnails/4599b215d0a26e52f827c2175b3d5269.webp",
+      "images/292723c39939d0c9a3a1a8ccfad293e4.jpg": "gallery-thumbnails/292723c39939d0c9a3a1a8ccfad293e4.webp",
       "images/80beb99be4a0b2e98d1a9cc82ebf3f6c.jpg": "gallery-thumbnails/80beb99be4a0b2e98d1a9cc82ebf3f6c.webp",
       "images/de3183cba539ab09740843d35b024ad5.jpg": "gallery-thumbnails/de3183cba539ab09740843d35b024ad5.webp",
-      "images/a108a763cb4a7f20c97706dfcfcf6a0b.png": "gallery-thumbnails/a108a763cb4a7f20c97706dfcfcf6a0b.webp",
-      "images/11c46d6b0739036bff02034b22b5fac5.jpg": "gallery-thumbnails/11c46d6b0739036bff02034b22b5fac5.webp"
+      "images/11c46d6b0739036bff02034b22b5fac5.jpg": "gallery-thumbnails/11c46d6b0739036bff02034b22b5fac5.webp",
+      "images/a108a763cb4a7f20c97706dfcfcf6a0b.png": "gallery-thumbnails/a108a763cb4a7f20c97706dfcfcf6a0b.webp"
     }
   }
 }
