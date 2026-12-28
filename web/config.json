@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "assetsUrl": "../assets/",
+  "assetsUrl": "./assets/",
   "title": "小命要紧-生活经验模拟器",
   "gameId": "7241a4c2-8434-416c-b533-f2a487aa69e8",
   "resolution": {
